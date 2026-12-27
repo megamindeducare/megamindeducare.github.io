@@ -1,0 +1,150 @@
+{
+ "answer_key_pages": null,
+ "batch": "খ্রিষ্টধর্ম শিক্ষা শেষ batch সম্পন্ন 2026-12-27: অধ্যায় ১০, ৬ lesson, MCQ ১৫, ছোট ৮, সৃজনশীল ৩, অনুশীলনী ১০, svg-spec ৬; বই qc সম্পূর্ণ ১০/১০ অধ্যায় (৬০ lesson, MCQ ১৫০); status qc, verified নয়।",
+ "chapters": [
+  {
+   "creative_questions": 3,
+   "file": "chapter-01-pobitro-atto.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 1,
+   "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; বই পৃ.১–১০৮ reported)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "পবিত্র আত্মা"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-02-ishshorer-srishtir-lalon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 2,
+   "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; বই পৃ.১–১০৮ reported)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "ঈশ্বরের সৃষ্টির লালন"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-03-ishshor-o-manush.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 3,
+   "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; বই পৃ.১–১০৮ reported)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "ঈশ্বর ও মানুষ"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-04-manusher-potoner-fol.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 4,
+   "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; বই পৃ.১–১০৮ reported)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "মানুষের পতনের ফল"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-05-jishur-bani-procharer-mulbhab.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 5,
+   "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; বই পৃ.১–১০৮ reported)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "যীশুর বাণী প্রচারের মূলভাব"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-06-jishur-ahbane-pitorer-saradan.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 6,
+   "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; বই পৃ.১–১০৮ reported)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "যীশুর আহ্বানে পিতরের সাড়াদান"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-07-jishur-ashchorjo-kaj-o-oishorajyo.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 7,
+   "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; বই পৃ.১–১০৮ reported)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "যীশুর আশ্চর্য কাজ ও ঐশরাজ্য"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-08-khristomondoli.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 8,
+   "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; বই পৃ.১–১০৮ reported)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "খ্রিষ্টমণ্ডলী"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-09-nyayyota-shanti-o-attoshongjom.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 9,
+   "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; বই পৃ.১–১০৮ reported)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "ন্যায্যতা, শান্তি ও আত্মসংযম"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-10-ishshorer-sebok-theotonius-amol-ganguli.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 10,
+   "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; বই পৃ.১–১০৮ reported)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "ঈশ্বরের সেবক থিওটোনিয়াস অমল গাঙ্গুলী"
+  }
+ ],
+ "class": 8,
+ "edition": "২০২৬ শিক্ষাবর্ষ, পরিমার্জিত অক্টোবর ২০২৫ (১০ অধ্যায়, পৃ.১–১০৮ reported; সূচি rehmanahmad, boisomogro, accessiblebookbd-এ মিলেছে; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+ "group": null,
+ "publisher": "NCTB",
+ "slug": "class-8/christian-dhormo-bv",
+ "status": "qc সম্পূর্ণ ১০/১০ অধ্যায় (৬০ lesson, MCQ ১৫০); verified নয় — rendered পেজ ও সাকিবের দেখা বাকি",
+ "subject": "খ্রিষ্টধর্ম শিক্ষা",
+ "title": "খ্রিষ্টধর্ম শিক্ষা",
+ "toc_source": "rehmanahmad Class 8 Christian Religion chapter guide, boisomogro, accessiblebookbd (১০ অধ্যায়ের নাম/ক্রম মিলেছে); allbook.bd-তে ভিন্ন অধ্যায় তালিকা আছে",
+ "totals": {
+  "chapters": 10,
+  "creative_questions": 30,
+  "lessons": 60,
+  "mcq": 150,
+  "practice": 100,
+  "short_questions": 80,
+  "svg_spec": 60
+ },
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি (বই পৃ.১–১০৮ reported)",
+  "allbook.bd-তে ভিন্ন অধ্যায় তালিকা (ঈশ্বরের সৃষ্টি মানুষ, যিশু নারী অধিকার প্রতিষ্ঠায় ইত্যাদি)",
+  "lesson নাম/ক্রম সম্পাদকীয় সাজানো"
+ ],
+ "version": "Bangla"
+}

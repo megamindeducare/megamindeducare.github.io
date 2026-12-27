@@ -1,0 +1,148 @@
+{
+  "class": 8,
+  "version": "Bangla",
+  "subject": "বাংলা ব্যাকরণ",
+  "book": "বাংলা ব্যাকরণ ও নির্মিতি",
+  "queue": 163,
+  "status": "qc সম্পূর্ণ (অধ্যায় ১৫/১৫)",
+  "lessons_qc": 90,
+  "mcq_qc": 225,
+  "toc_source": "zntext, sattacademy, allbook.bd, bikalpaclassroom (2026) — ১৫ অধ্যায়ের নাম/ক্রম মিলেছে; ছাপা পৃষ্ঠা reported, সরাসরি যাচাই হয়নি (unverified)",
+  "chapters": [
+    {
+      "no": 1,
+      "title": "ভাষা",
+      "file": "chapter-01-bhasha.md",
+      "reported_pages": "১–৮",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 2,
+      "title": "ধ্বনি ও বর্ণ",
+      "file": "chapter-02-dhoni-o-borno.md",
+      "reported_pages": "৯–১৫",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 3,
+      "title": "সন্ধি",
+      "file": "chapter-03-shondhi.md",
+      "reported_pages": "১৬–২৪",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 4,
+      "title": "শব্দ ও পদ",
+      "file": "chapter-04-shobdo-o-podo.md",
+      "reported_pages": "২৫–৪৭",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 5,
+      "title": "শব্দগঠন",
+      "file": "chapter-05-shobdogothon.md",
+      "reported_pages": "৪৮–৫৪",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 6,
+      "title": "বাক্য",
+      "file": "chapter-06-bakko.md",
+      "reported_pages": "৫৫–৬০",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 7,
+      "title": "বিরামচিহ্ন",
+      "file": "chapter-07-biramchinho.md",
+      "reported_pages": "৬১–৬৫",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 8,
+      "title": "বানান",
+      "file": "chapter-08-banan.md",
+      "reported_pages": "৬৬–৭০",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 9,
+      "title": "অভিধান",
+      "file": "chapter-09-obhidhan.md",
+      "reported_pages": "৭১–৭৩",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 10,
+      "title": "শব্দার্থ",
+      "file": "chapter-10-shobdartho.md",
+      "reported_pages": "৭৪–৯১",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 11,
+      "title": "অনুধাবন শক্তি",
+      "file": "chapter-11-onudhabon-shokti.md",
+      "reported_pages": "৯২",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 12,
+      "title": "সারাংশ ও সারমর্ম",
+      "file": "chapter-12-sharangsho-o-sharmormo.md",
+      "reported_pages": "৯৩–৯৬",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 13,
+      "title": "ভাব-সম্প্রসারণ",
+      "file": "chapter-13-bhab-somprosaron.md",
+      "reported_pages": "৯৭–১০১",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 14,
+      "title": "পত্র রচনা",
+      "file": "chapter-14-potro-rochona.md",
+      "reported_pages": "১০২–১১১",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 15,
+      "title": "প্রবন্ধ রচনা",
+      "file": "chapter-15-probondho-rochona.md",
+      "reported_pages": "১১২–১৩৬",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    }
+  ]
+}
