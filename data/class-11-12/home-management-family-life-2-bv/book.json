@@ -1,0 +1,106 @@
+{
+ "title": "গৃহ ব্যবস্থাপনা ও পারিবারিক জীবন ২য় পত্র",
+ "class": "11-12",
+ "version": "Bangla Version",
+ "subject": "গৃহ ব্যবস্থাপনা ও পারিবারিক জীবন",
+ "group": "Humanities",
+ "queue": 419,
+ "status": "qc",
+ "verified": false,
+ "batch": "গৃহ ব্যবস্থাপনা ও পারিবারিক জীবন ২য় পত্র পুরো বই এক বড় parallel batch সম্পন্ন 2026-12-27: ৬ অধ্যায় × ৬ lesson = ৩৬ lesson, MCQ ৯০, ছোট ৪৮, সৃজনশীল ১৮, অনুশীলনী ৬০, svg-spec ৩৬; বই qc সম্পূর্ণ ৬/৬ অধ্যায়, শেষ অধ্যায়ে পুরো বই revision; queue #419; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "shikhibo HSC গৃহ ব্যবস্থাপনা ও পারিবারিক জীবন ২য় পত্র সিলেবাস (কোড ২৮৩): ৬ অধ্যায় — পরিবার ও পারিবারিক জীবন, পারিবারিক জীবনচক্র ও বিকাশমূলক কাজ, পরিবর্তনশীল সমাজ এবং পারিবারিক জীবন, পারিবারিক জীবনে আবেগীয় ব্যবস্থাপনা, পারিবারিক জীবনে বাসগৃহ ব্যবস্থাপনা, গৃহের অভ্যন্তরীণ সজ্জা; বিষয়বস্তু ও শিখনফলসহ",
+  "gamatrain Barishal Board Home Management and Family Life 282/283: ২য় পত্রে ৯ topic (Family Life Cycle, Stages, Changing Society, Decision Making, Emotional Management, Family Resources, Housing, Family Financial, Interior Decoration) — রূপভেদ নোটে রেখে সিলেবাসের ৬ অধ্যায় গৃহীত",
+  "nctbguide Home Management 2 প্রশ্ন ব্যাংক: ভিন্ন ৭ অধ্যায়ের সম্পাদকীয় সাজানো — সরকারি সূচি হিসেবে নেওয়া হয়নি, নোটে রাখা"
+ ],
+ "unverified_notes": "HSC গৃহ ব্যবস্থাপনা ও পারিবারিক জীবন NCTB সিলেবাসভিত্তিক অনুমোদিত লেখকের বই (বিষয় কোড ২৮২/২৮৩); নির্দিষ্ট লেখক/সংস্করণ/ছাপা পৃষ্ঠা unverified। অধ্যায় কাঠামো পুনর্বিন্যাসকৃত সিলেবাসের ৬ অধ্যায় অনুসরণে; পূর্ণ বইয়ে অতিরিক্ত অধ্যায় (গৃহ ব্যবস্থাপনার ধাপ, সিদ্ধান্ত গ্রহণ, পারিবারিক সম্পদ, পারিবারিক অর্থ ব্যবস্থাপনা ইত্যাদি topic) থাকতে পারে — যাচাই বাকি। সব সংখ্যা fictional practice; বানানো পরিসংখ্যান/দাম/আইনের ধারা/ওষুধের মাত্রা নেই। Lesson নাম/ক্রম সম্পাদকীয়।",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "অধ্যায় 1: পরিবার ও পারিবারিক জীবন",
+   "file": "chapter-01.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc",
+   "pages": "unverified"
+  },
+  {
+   "number": 2,
+   "title": "অধ্যায় 2: পারিবারিক জীবনচক্র ও বিকাশমূলক কাজ",
+   "file": "chapter-02.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc",
+   "pages": "unverified"
+  },
+  {
+   "number": 3,
+   "title": "অধ্যায় 3: পরিবর্তনশীল সমাজ এবং পারিবারিক জীবন",
+   "file": "chapter-03.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc",
+   "pages": "unverified"
+  },
+  {
+   "number": 4,
+   "title": "অধ্যায় 4: পারিবারিক জীবনে আবেগীয় ব্যবস্থাপনা",
+   "file": "chapter-04.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc",
+   "pages": "unverified"
+  },
+  {
+   "number": 5,
+   "title": "অধ্যায় 5: পারিবারিক জীবনে বাসগৃহ ব্যবস্থাপনা",
+   "file": "chapter-05.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc",
+   "pages": "unverified"
+  },
+  {
+   "number": 6,
+   "title": "অধ্যায় 6: গৃহের অভ্যন্তরীণ সজ্জা",
+   "file": "chapter-06.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc",
+   "pages": "unverified"
+  }
+ ],
+ "totals": {
+  "chapters": 6,
+  "lessons": 36,
+  "mcq": 90,
+  "short_questions": 48,
+  "creative_questions": 18,
+  "practice": 60,
+  "svg_spec": 36
+ }
+}

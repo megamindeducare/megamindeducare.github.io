@@ -1,0 +1,104 @@
+{
+ "title": "Information and Communication Technology",
+ "class": "11-12",
+ "version": "English Version",
+ "subject": "Information and Communication Technology",
+ "queue": 288,
+ "status": "qc",
+ "verified": false,
+ "batch": "Information and Communication Technology (English Version) পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ৬ অধ্যায় × ৬ lesson = ৩৬ lesson, MCQ ৯০, ছোট ৪৮, সৃজনশীল ১৮, অনুশীলনী ৬০, svg-spec ৩৬; বই qc সম্পূর্ণ ৬/৬ অধ্যায়, শেষ অধ্যায়ে পুরো বই revision; queue #288; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "rehmanahmad Class 11 ICT English Version NCTB: ৬ অধ্যায়, reported পৃ.১-২১২, revised 3rd edition September 2025",
+  "minibd HSC ICT English Version contents: একই ৬ অধ্যায় নাম/ক্রম",
+  "syntiqco/aski.study HSC ICT syllabus 2026: একই ৬ অধ্যায়"
+ ],
+ "unverified_notes": "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি (reported পৃ.১-২১২); অধ্যায় ১-এর নামরূপভেদ (ICT: World... বনাম Information and Communication Technology: World...) unverified নোটে রাখা।",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Chapter 1: Information and Communication Technology: World and Bangladesh Perspective",
+   "file": "chapter-01-world-bangladesh-perspective.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc",
+   "pages": "1-42 reported, unverified"
+  },
+  {
+   "number": 2,
+   "title": "Chapter 2: Communication Systems and Networking",
+   "file": "chapter-02-communication-networking.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc",
+   "pages": "43-78 reported, unverified"
+  },
+  {
+   "number": 3,
+   "title": "Chapter 3: Number Systems and Digital Devices",
+   "file": "chapter-03-number-systems-digital-devices.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc",
+   "pages": "79-113 reported, unverified"
+  },
+  {
+   "number": 4,
+   "title": "Chapter 4: Introduction to Web Design and HTML",
+   "file": "chapter-04-web-design-html.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc",
+   "pages": "114-144 reported, unverified"
+  },
+  {
+   "number": 5,
+   "title": "Chapter 5: Programming Language",
+   "file": "chapter-05-programming-language.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc",
+   "pages": "145-189 reported, unverified"
+  },
+  {
+   "number": 6,
+   "title": "Chapter 6: Database Management System",
+   "file": "chapter-06-database-management.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc",
+   "pages": "190-212 reported, unverified"
+  }
+ ],
+ "totals": {
+  "lessons": 36,
+  "mcq": 90,
+  "short_questions": 48,
+  "creative_questions": 18,
+  "practice": 60,
+  "svg_spec": 36
+ }
+}
