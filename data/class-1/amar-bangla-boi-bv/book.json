@@ -1,0 +1,143 @@
+{
+ "book": "আমার বাংলা বই",
+ "class": "1",
+ "version": "Bangla Version",
+ "subject": "Bangla",
+ "inventory_no": 1,
+ "status": "qc",
+ "batch": "Class 1–5 পর্যায় শুরু, 2026-12-27: ৯ অধ্যায় (সম্পাদকীয় ভাগ), ৫৪ পাঠ = ৫৪ lesson, MCQ ১৩৫, ছোট ৭২, অনুশীলনী ৯০, svg-spec ৫৪; status qc",
+ "totals": {
+  "chapters": 9,
+  "path_lessons": 54,
+  "lessons": 54,
+  "mcq": 135,
+  "short_questions": 72,
+  "exercises": 90,
+  "svg_specs": 54
+ },
+ "sources": [
+  "sattacademy.com Class 1 আমার বাংলা বই পাঠ তালিকা",
+  "ovikkha.app সূচিপত্র (৫৪ পাঠ)",
+  "sib.gov.bd ২০২৫ প্রথম শ্রেণির পাঠ্যসূচি",
+  "rehmanahmad.com NCTB chapter guide (৫৪ পাঠ, revised edition Oct 2024)"
+ ],
+ "unverified_notes": [
+  "NCTB প্রাথমিক বই; নির্দিষ্ট লেখক/সংস্করণ/ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি",
+  "৯ অধ্যায়ের ভাগ সম্পাদকীয়; মূল বইয়ে ৫৪টি পাঠ, অধ্যায় নয়",
+  "পুরনো ৫৬ পাঠের সংস্করণ (bdeducontent) নেওয়া হয়নি; হালনাগাদ ৫৪ পাঠের সংস্করণ গৃহীত",
+  "পাঠ ৫২-এর শিরোনামে সূত্রভেদ: আমাদের মুক্তিযুদ্ধ / মুক্তিযুদ্ধ ও বিজয়",
+  "পাঠ ৩৪-এ ঁ আছে কি না সূত্রভেদ (ং ঃ / ং ঃ ঁ) — ং ঃ ঁ গৃহীত",
+  "সৃজনশীল প্রশ্ন বয়স-উপযোগী নয় বলে দেওয়া হয়নি; অনুশীলনী/MCQ/ছোট প্রশ্ন আছে",
+  "rendered পেজ ও Sakib-এর দেখা বাকি — verified নয়"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "আমার পরিচয় ও আমার বিদ্যালয়",
+   "path_range": "১–৬",
+   "file": "chapter-01.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "exercises": 10,
+   "svg_specs": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "ছড়া, গল্প ও প্রথম স্বরবর্ণ",
+   "path_range": "৭–১২",
+   "file": "chapter-02.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "exercises": 10,
+   "svg_specs": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "স্বরবর্ণ শেষ ও কারচিহ্ন পরিচিতি",
+   "path_range": "১৩–১৮",
+   "file": "chapter-03.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "exercises": 10,
+   "svg_specs": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "বর্ণ ও কারচিহ্নের শুরু",
+   "path_range": "১৯–২৪",
+   "file": "chapter-04.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "exercises": 10,
+   "svg_specs": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "ট্রেন, আরও বর্ণ ও কারচিহ্ন",
+   "path_range": "২৫–৩০",
+   "file": "chapter-05.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "exercises": 10,
+   "svg_specs": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "শেষ বর্ণ ও শব্দ গড়া",
+   "path_range": "৩১–৩৬",
+   "file": "chapter-06.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "exercises": 10,
+   "svg_specs": 6,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "পড়া, লেখা আর ভোরের আলো",
+   "path_range": "৩৭–৪২",
+   "file": "chapter-07.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "exercises": 10,
+   "svg_specs": 6,
+   "status": "qc"
+  },
+  {
+   "number": 8,
+   "title": "দিন, গল্প আর ছুটি",
+   "path_range": "৪৩–৪৮",
+   "file": "chapter-08.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "exercises": 10,
+   "svg_specs": 6,
+   "status": "qc"
+  },
+  {
+   "number": 9,
+   "title": "আমাদের দেশ ও আমার পরিচয়",
+   "path_range": "৪৯–৫৪",
+   "file": "chapter-09.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "exercises": 10,
+   "svg_specs": 6,
+   "status": "qc"
+  }
+ ]
+}
