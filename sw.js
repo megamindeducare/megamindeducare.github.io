@@ -2,7 +2,7 @@
    কৌশল: app shell cache-first; books-index ও অধ্যায়ের .md network-first,
    সফল হলে cache-এ রাখা হয় যাতে একবার খোলা অধ্যায় offline-এও পড়া যায়।
    Version বদলালে পুরনো cache মুছে যায়। */
-var CACHE = "megamind-book-design-2026-12-28c";
+var CACHE = "megamind-lesson-pictures-2026-12-28d";
 var SHELL = ["./", "./index.html", "./manifest.webmanifest", "./assets/megamind-logo.png"];
 self.addEventListener("install", function (e) {
   e.waitUntil(
