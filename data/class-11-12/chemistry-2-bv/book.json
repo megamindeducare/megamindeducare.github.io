@@ -1,0 +1,26 @@
+{
+ "title": "রসায়ন ২য় পত্র",
+ "class": "11-12",
+ "version": "Bangla Version",
+ "subject": "রসায়ন",
+ "group": "Science",
+ "queue": 295,
+ "status": "qc",
+ "verified": false,
+ "batch": "রসায়ন ২য় পত্র পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ৫ অধ্যায় × ৬ lesson = ৩০ lesson, MCQ ৭৫, ছোট ৪০, সৃজনশীল ১৫, অনুশীলনী ৫০, svg-spec ৩০; বই qc সম্পূর্ণ ৫/৫ অধ্যায়, শেষ অধ্যায়ে পুরো বই revision; queue #295; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "oriole.com.bd HSC Chemistry 2nd Paper 2026: ৫ অধ্যায় নাম/ক্রম",
+  "syntiqco NCTB 2026 syllabus: 5 chapters",
+  "aski.study HSC Chemistry: ২য় পত্র ৫ অধ্যায়",
+  "talimit HSC 2026-2027 Chemistry 2nd Paper: ৫ অধ্যায়"
+ ],
+ "unverified_notes": "HSC রসায়ন NCTB সিলেবাসভিত্তিক অনুমোদিত লেখকের বই (NCTB নিজে ছাপে না); নির্দিষ্ট লেখক/সংস্করণ/ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; গ্যাসক্ষেত্রের মজুদ/শিল্প পরিসংখ্যান দাবি করা হয়নি; বিস্ফোরক/মাদক প্রস্তুতির কোনো পদ্ধতি দেওয়া হয়নি।",
+ "chapters": [
+  {"number":1,"title":"অধ্যায় ১: পরিবেশ রসায়ন","file":"chapter-01.md","lessons":6,"mcq":15,"short_questions":8,"creative_questions":3,"practice":10,"svg_spec":6,"status":"qc","pages":"unverified"},
+  {"number":2,"title":"অধ্যায় ২: জৈব রসায়ন","file":"chapter-02.md","lessons":6,"mcq":15,"short_questions":8,"creative_questions":3,"practice":10,"svg_spec":6,"status":"qc","pages":"unverified"},
+  {"number":3,"title":"অধ্যায় ৩: পরিমাণগত রসায়ন","file":"chapter-03.md","lessons":6,"mcq":15,"short_questions":8,"creative_questions":3,"practice":10,"svg_spec":6,"status":"qc","pages":"unverified"},
+  {"number":4,"title":"অধ্যায় ৪: তড়িৎ রসায়ন","file":"chapter-04.md","lessons":6,"mcq":15,"short_questions":8,"creative_questions":3,"practice":10,"svg_spec":6,"status":"qc","pages":"unverified"},
+  {"number":5,"title":"অধ্যায় ৫: অর্থনৈতিক রসায়ন","file":"chapter-05.md","lessons":6,"mcq":15,"short_questions":8,"creative_questions":3,"practice":10,"svg_spec":6,"status":"qc","pages":"unverified"}
+ ],
+ "totals": {"chapters":5,"lessons":30,"mcq":75,"short_questions":40,"creative_questions":15,"practice":50,"svg_spec":30}
+}

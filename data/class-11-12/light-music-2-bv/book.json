@@ -1,0 +1,132 @@
+{
+ "batch": "লঘু সংগীত ২য় পত্র পুরো বই এক বড় parallel batch সম্পন্ন 2026-12-27: ৮ অধ্যায় × ৬ lesson = ৪৮ lesson, MCQ ১২০, ছোট ৬৪, সৃজনশীল ২৪, অনুশীলনী ৮০, svg-spec ৪৮; বই qc সম্পূর্ণ ৮/৮ অধ্যায়, শেষ অধ্যায়ের শেষ lesson-এ পুরো বই revision; queue #399; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক বন্ধ। Parallel batch বলে PROJECT_PROGRESS.md/PRODUCTION-QUEUE.md এই coordinator edit করেনি।",
+ "chapters": [
+  {
+   "creative_questions": 3,
+   "file": "chapter-01.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 1,
+   "pages": "unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_spec": 6,
+   "title": "অধ্যায় ১: রবীন্দ্রসংগীত: পর্যায়, সুর ও স্বরলিপি পাঠ"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-02.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 2,
+   "pages": "unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_spec": 6,
+   "title": "অধ্যায় ২: নজরুলসংগীত: ধারা ও বৈচিত্র্য"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-03.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 3,
+   "pages": "unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_spec": 6,
+   "title": "অধ্যায় ৩: পঞ্চকবি, আধুনিক বাংলা গান ও গণসংগীত"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-04.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 4,
+   "pages": "unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_spec": 6,
+   "title": "অধ্যায় ৪: লোকসংগীত: অঞ্চল, ধারা ও যন্ত্র"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-05.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 5,
+   "pages": "unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_spec": 6,
+   "title": "অধ্যায় ৫: স্বরলিপি, তাল ও লয়: প্রয়োগ অনুশীলন"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-06.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 6,
+   "pages": "unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_spec": 6,
+   "title": "অধ্যায় ৬: রাগভিত্তিক লঘু গান ও কণ্ঠের অলংকার"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-07.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 7,
+   "pages": "unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_spec": 6,
+   "title": "অধ্যায় ৭: দলগত পরিবেশনা, সংগীত পরিচালনা ও রেকর্ডিং"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-08.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 8,
+   "pages": "unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_spec": 6,
+   "title": "অধ্যায় ৮: সংগীতগুণী, প্রতিষ্ঠান ও সংরক্ষণ"
+  }
+ ],
+ "class": "11-12",
+ "group": "Humanities",
+ "queue": 399,
+ "sources": [
+  "HSC রুটিন/বিষয় কোড তালিকা (photocardbd/students.bd, HSC 2026): লঘু সংগীত (তত্ত্বীয়) ১ম পত্র 216, ২য় পত্র 217 — inventory/queue-র সঙ্গে মিলেছে",
+  "প্রথম আলো (NCTB একাদশ-দ্বাদশ সংশোধিত বিষয় কাঠামো): মানবিক শাখায় ঐচ্ছিক বিষয় হিসেবে লঘু সংগীত এবং সংগীত শাখায় নৈর্বাচনিক লঘু সংগীত/উচ্চাঙ্গ সংগীত",
+  "বাংলা গানের ধারা বিষয়ক্ষেত্র যাচাই: nctbguide.online Class 9-10 সংগীত অধ্যায় ৪ (রবীন্দ্রসংগীতের পর্যায়, নজরুলসংগীতের ধারা, লোকগানের অঞ্চলভেদ) — HSC অধ্যায়সূচি নয়, শুধু বিষয়ক্ষেত্র যাচাইয়ে ব্যবহৃত; sattacademy HSC লঘু সংগীত ২য় পত্র MCQ পেজে অধ্যায়ভিত্তিক প্রশ্ন পাওয়া যায়নি"
+ ],
+ "status": "qc",
+ "subject": "লঘু সংগীত",
+ "title": "লঘু সংগীত ২য় পত্র",
+ "totals": {
+  "chapters": 8,
+  "creative_questions": 24,
+  "lessons": 48,
+  "mcq": 120,
+  "practice": 80,
+  "short_questions": 64,
+  "svg_spec": 48
+ },
+ "unverified_notes": "HSC লঘু সংগীত (বিষয় কোড 216/217) NCTB সিলেবাসভিত্তিক অনুমোদিত লেখকের বই; নির্দিষ্ট লেখক/সংস্করণ/ছাপা পৃষ্ঠা ও বইয়ের হুবহু অধ্যায়সূচি যাচাই করা সূত্রে পাওয়া যায়নি। ৮ অধ্যায় সম্পাদকীয়ভাবে সাজানো (রবীন্দ্রসংগীত, নজরুলসংগীত, পঞ্চকবি/আধুনিক/গণসংগীত, লোকসংগীত, স্বরলিপি-তাল-লয়, রাগভিত্তিক লঘু গান ও অলংকার, দলগত পরিবেশনা ও রেকর্ডিং, সংগীতগুণী ও সংরক্ষণ); পূর্ণ বইয়ের সূচি ভিন্ন হতে পারে — যাচাই বাকি। lesson নাম/ক্রম সম্পাদকীয়। গানের দীর্ঘ কথা হুবহু নয়, শুধু নাম/মূলভাব; স্বরবিন্যাস ও বোলের উদাহরণ নিজে বানানো practice চিহ্নিত; গানের সংখ্যা/সাল অনিশ্চিত ক্ষেত্রে সংযত ভাষা।",
+ "verified": false,
+ "version": "Bangla Version"
+}

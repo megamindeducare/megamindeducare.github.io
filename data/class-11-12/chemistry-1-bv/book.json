@@ -1,0 +1,94 @@
+{
+ "title": "রসায়ন ১ম পত্র",
+ "class": "11-12",
+ "version": "Bangla Version",
+ "subject": "রসায়ন",
+ "group": "Science",
+ "queue": 293,
+ "status": "qc",
+ "verified": false,
+ "batch": "রসায়ন ১ম পত্র পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ৫ অধ্যায় × ৬ lesson = ৩০ lesson, MCQ ৭৫, ছোট ৪০, সৃজনশীল ১৫, অনুশীলনী ৫০, svg-spec ৩০; বই qc সম্পূর্ণ ৫/৫ অধ্যায়, শেষ অধ্যায়ে পুরো বই revision; queue #293; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "oriole.com.bd HSC Chemistry 1st Paper: ৫ অধ্যায় নাম/ক্রম",
+  "syntiqco NCTB 2026 syllabus: 5 chapters",
+  "talimit HSC 2026-2027 Chemistry 1st Paper: ৫ অধ্যায়",
+  "aski.study HSC Chemistry: ১ম পত্র ৫ অধ্যায়"
+ ],
+ "unverified_notes": "HSC রসায়ন NCTB সিলেবাসভিত্তিক অনুমোদিত লেখকের বই (NCTB নিজে ছাপে না); নির্দিষ্ট লেখক/সংস্করণ/ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; প্রিজারভেটিভের অনুমোদিত মাত্রা ও ম্যাক্রো/মাইক্রো বিশ্লেষণের নির্দিষ্ট সীমা দাবি করা হয়নি।",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "অধ্যায় ১: ল্যাবরেটরির নিরাপদ ব্যবহার",
+   "file": "chapter-01.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc",
+   "pages": "unverified"
+  },
+  {
+   "number": 2,
+   "title": "অধ্যায় ২: গুণগত রসায়ন",
+   "file": "chapter-02.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc",
+   "pages": "unverified"
+  },
+  {
+   "number": 3,
+   "title": "অধ্যায় ৩: মৌলের পর্যায়বৃত্ত ধর্ম ও রাসায়নিক বন্ধন",
+   "file": "chapter-03.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc",
+   "pages": "unverified"
+  },
+  {
+   "number": 4,
+   "title": "অধ্যায় ৪: রাসায়নিক পরিবর্তন",
+   "file": "chapter-04.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc",
+   "pages": "unverified"
+  },
+  {
+   "number": 5,
+   "title": "অধ্যায় ৫: কর্মমুখী রসায়ন",
+   "file": "chapter-05.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc",
+   "pages": "unverified"
+  }
+ ],
+ "totals": {
+  "chapters": 5,
+  "lessons": 30,
+  "mcq": 75,
+  "short_questions": 40,
+  "creative_questions": 15,
+  "practice": 50,
+  "svg_spec": 30
+ }
+}
