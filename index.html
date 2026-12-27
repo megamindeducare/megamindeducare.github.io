@@ -5562,6 +5562,7 @@ mgStampPages();
 <style>
 .mgFig{margin:18px auto;max-width:640px;background:#fff;border:2px solid #ead9c2;border-radius:18px;padding:12px;box-shadow:0 8px 22px rgba(90,60,20,.12)}
 .mgFig svg{width:100%;height:auto;display:block;border-radius:12px}
+.mgFig img{width:100%;aspect-ratio:8/5;object-fit:cover;display:block;border-radius:12px;background:#f3ead9}
 .mgFig figcaption{text-align:center;font-weight:800;color:#7a1f4d;font-size:15.5px;padding:8px 4px 2px}
 figure.figSpec,div.figNote{background:none;border:0;padding:0}
 .mgReaderBar .mgGroup{display:inline-flex;gap:8px;align-items:center;flex-wrap:nowrap;white-space:nowrap}
@@ -5721,8 +5722,121 @@ function sceneSVG(spec){
  }
  return '<svg viewBox="0 0 640 360" role="img" aria-label="পাঠের ছবি" xmlns="http://www.w3.org/2000/svg">'+body+'</svg>';
 }
+/* Real lesson photos (licence-safe, Wikimedia Commons) matched by concept.
+   Drawn SVG kept only for geometry/chart/diagram specs. */
+var MG_PHOTOS=[
+ ["shaheed-minar","শহিদ মিনার",["শহিদ মিনার","shaheed minar","shahid minar"]],
+ ["parliament","জাতীয় সংসদ ভবন",["সংসদ ভবন","জাতীয় সংসদ","parliament"]],
+ ["bangladesh-flag","বাংলাদেশের পতাকা",["পতাকা","flag","লাল-সবুজ"]],
+ ["bangladesh-map","বাংলাদেশের মানচিত্র",["বাংলাদেশের মানচিত্র","মানচিত্র","map of bangladesh"]],
+ ["mosque","মসজিদ",["মসজিদ","mosque","masjid"]],
+ ["temple","মন্দির",["মন্দির","temple","mandir"]],
+ ["church","গির্জা",["গির্জা","church","cathedral"]],
+ ["pagoda","বৌদ্ধ বিহার",["বিহার","প্যাগোডা","pagoda","monastery","বুদ্ধমূর্তি"]],
+ ["prayer","প্রার্থনা",["প্রার্থনা","prayer","দোয়া","মুনাজাত","নামাজ","উপাসনা","বন্দনা","ধ্যান"]],
+ ["festival","উৎসব",["উৎসব","festival","ঈদ","পূজা","পার্বণ","মেলা","বৈশাখ","celebration"]],
+ ["sunrise","সূর্যোদয়ের সকাল",["সূর্যোদয়","উদীয়মান সূর্য","ভোর","সকাল","sunrise","morning","সূর্যাস্ত","sunset"]],
+ ["night-moon","রাতের আকাশ",["রাত","চাঁদ","তারা","moon","night","star"]],
+ ["rain","বৃষ্টি",["বৃষ্টি","rain","মেঘ","বজ্র"]],
+ ["monsoon","বর্ষাকাল",["বর্ষা","monsoon"]],
+ ["winter","শীতের সকাল",["শীত","কুয়াশা","winter","fog"]],
+ ["seasons-autumn","শরৎকাল",["শরৎ","autumn","কাশফুল"]],
+ ["seasons","ঋতু",["ঋতু","season","ছয় ঋতু"]],
+ ["weather-sky","আকাশ ও আবহাওয়া",["আবহাওয়া","weather","মেঘলা আকাশ"]],
+ ["school","স্কুল",["স্কুল","বিদ্যালয়","school","শ্রেণিকক্ষ","classroom","শিক্ষক","teacher"]],
+ ["children-reading","শিশুদের পড়াশোনা",["শিশু","ছাত্র","child","student","children","হাত নাড়া","খেলার মাঠে শিশু"]],
+ ["playground","খেলার মাঠ",["খেলা","মাঠে খেলা","playground","ফুটবল","ক্রিকেট","sports","খেলাধুলা"]],
+ ["library","গ্রন্থাগার",["গ্রন্থাগার","library","বইয়ের তাক"]],
+ ["book-stack","বই",["খোলা বই","বই","book","খাতা","প্রদীপ ও জ্ঞান"]],
+ ["writing","লেখালেখি",["লেখা","writing","কলম","পেনসিল","হাতের লেখা","রচনা","চিঠি","letter"]],
+ ["alphabet","বর্ণমালা",["বর্ণ","অক্ষর","alphabet","letter","শব্দ-বেলুন","বেলুনে বর্ণ"]],
+ ["counting-objects","গণনা",["গণনা","counting","সংখ্যা","নামতা","যোগ","বিয়োগ"]],
+ ["mathematics","গণিত",["গণিত","mathematics","math","অঙ্ক","হিসাব"]],
+ ["clock-time","সময়",["ঘড়ি","clock","সময়","time"]],
+ ["calendar","ক্যালেন্ডার",["ক্যালেন্ডার","calendar","তারিখ","মাসের নাম"]],
+ ["science-lab","বিজ্ঞান পরীক্ষা",["পরীক্ষা","experiment","laboratory","বিজ্ঞান","science","রসায়ন","chemistry","পদার্থ","physics"]],
+ ["microscope","অণুবীক্ষণ যন্ত্র",["অণুবীক্ষণ","microscope","কোষ","cell","জীবাণু"]],
+ ["electricity","বিদ্যুৎ",["বিদ্যুৎ","electric","বর্তনী","circuit","বাল্ব"]],
+ ["solar-system-photo","দূরবীক্ষণ যন্ত্র",["দূরবীক্ষণ","telescope","মানমন্দির"]],
+ ["space-earth","মহাকাশ ও পৃথিবী",["মহাকাশ","পৃথিবী","গ্রহ","space","earth","planet","সৌরজগৎ","solar","উপগ্রহ","satellite"]],
+ ["computer","কম্পিউটার প্রযুক্তি",["কম্পিউটার","computer","ইন্টারনেট","internet","প্রযুক্তি","technology","মোবাইল"]],
+ ["river-boat","নদীতে নৌকা",["নৌকা","boat","নদী","river"]],
+ ["river-fisherman","জেলে ও মাছ ধরা",["জেলে","মাছ ধরা","fisherman","fishing"]],
+ ["fish","মাছ",["মাছ","fish"]],
+ ["sea-beach","সমুদ্র সৈকত",["সমুদ্র","সৈকত","সাগর","sea","beach","ocean","উপকূল"]],
+ ["mountain","পাহাড়",["পাহাড়","mountain","hill","পর্বত"]],
+ ["forest","বন",["বন","forest","সুন্দরবন","ম্যানগ্রোভ","জঙ্গল"]],
+ ["tree","গাছ",["গাছ","tree","বৃক্ষ","ছায়া"]],
+ ["seedling","চারা গাছ",["চারা","seedling","বীজ","seed","রোপণ","planting"]],
+ ["flowers","ফুল",["ফুল","flower","শাপলা","পদ্ম","বাগান","garden"]],
+ ["birds","পাখি",["পাখি","bird","কবুতর","পায়রা","দোয়েল"]],
+ ["butterfly","প্রজাপতি",["প্রজাপতি","butterfly","মৌমাছি","bee"]],
+ ["animals","প্রাণী",["প্রাণী","animal","বাঘ","হরিণ","সিংহ","খরগোশ","কুকুর","বিড়াল"]],
+ ["cow","গরু",["গরু","cow","গবাদি"]],
+ ["elephant","হাতি",["হাতি","elephant"]],
+ ["mango-tree","আমগাছ",["আমগাছ","mango tree"]],
+ ["fruits","ফল",["ফল","fruit","আম","mango","কলা","banana","আপেল","apple"]],
+ ["vegetables","শাকসবজি",["সবজি","vegetable","শাক"]],
+ ["green-field","সবুজ মাঠ ও ধানক্ষেত",["মাঠ","ধান","ক্ষেত","field","ফসল","crop","সবুজ"]],
+ ["farmer","কৃষক",["কৃষক","farmer","কৃষি","agriculture","চাষ"]],
+ ["harvest","ফসল কাটা",["ফসল কাটা","harvest","ধান কাটা"]],
+ ["tea-garden","চা বাগান",["চা বাগান","tea garden","চা"]],
+ ["village","গ্রাম",["গ্রাম","village","পল্লি"]],
+ ["city-dhaka","ঢাকা শহর",["ঢাকা","শহর","city","dhaka","নগর"]],
+ ["home-house","বাড়ি",["বাড়ি","ঘর","house","home","পরিবার","family"]],
+ ["family","পরিবার",["পরিবার","family","মা ও শিশু","বাবা-মা"]],
+ ["market","বাজার",["বাজার","market","দোকান","shop","হাট"]],
+ ["money","টাকা ও ব্যাংক",["টাকা","money","ব্যাংক","bank","মুদ্রা","সঞ্চয়","ঋণ","সমবায়"]],
+ ["train","ট্রেন",["ট্রেন","train","রেল","railway"]],
+ ["bus","বাস ও যানবাহন",["বাস","bus","যানবাহন","গাড়ি","vehicle","পরিবহন","transport"]],
+ ["rickshaw","রিকশা",["রিকশা","rickshaw"]],
+ ["bridge","সেতু",["সেতু","bridge","পদ্মা সেতু"]],
+ ["road-safety","সড়ক নিরাপত্তা",["সড়ক","রাস্তা পার","road safety","ট্রাফিক","traffic"]],
+ ["health","স্বাস্থ্য ও চিকিৎসা",["স্বাস্থ্য","health","ডাক্তার","doctor","হাসপাতাল","hospital","রোগ","চিকিৎসা"]],
+ ["body-health","হাত ধোয়া ও পরিচ্ছন্নতা",["হাত ধোয়া","পরিচ্ছন্ন","hand wash","সাবান","শরীর","body"]],
+ ["first-aid","প্রাথমিক চিকিৎসা",["প্রাথমিক চিকিৎসা","first aid","আঘাত","ব্যান্ডেজ"]],
+ ["fire-safety","অগ্নি নিরাপত্তা",["আগুন","fire","অগ্নি"]],
+ ["drinking-water","বিশুদ্ধ পানি",["পানি","water","জল","পানীয়","কলস","নলকূপ"]],
+ ["food","খাবার",["খাবার","food","ভাত","পুষ্টি","nutrition","আহার"]],
+ ["clean-environment","পরিষ্কার পরিবেশ",["পরিবেশ","environment","পরিষ্কার","দূষণ","pollution"]],
+ ["recycling","পুনর্ব্যবহার",["পুনর্ব্যবহার","recycling","বর্জ্য","waste"]],
+ ["flood","বন্যা",["বন্যা","flood","দুর্যোগ","disaster","ঘূর্ণিঝড়","cyclone"]],
+ ["crafts","কারুশিল্প",["কারু","craft","হস্তশিল্প","নকশা","আলপনা","শিল্পকলা","art"]],
+ ["pottery","মৃৎশিল্প",["মৃৎ","pottery","কুমার","মাটির পাত্র"]],
+ ["weaving","তাঁত ও বুনন",["তাঁত","বুনন","weaving","সুতা","পোশাক","বস্ত্র","কাপড়"]],
+ ["music","সংগীত",["সংগীত","গান","music","বাঁশি","তবলা","হারমোনিয়াম","একতারা","দোতারা","song"]],
+ ["kite","ঘুড়ি",["ঘুড়ি","kite"]],
+ ["umbrella-rain","ছাতা",["ছাতা","umbrella"]],
+ ["liberation-war-memorial","মুক্তিযুদ্ধের স্মৃতি",["মুক্তিযুদ্ধ","স্মৃতিসৌধ","liberation","শহিদ","স্বাধীনতা","বিজয়"]],
+ ["national-monument","জাতীয় স্মৃতিস্তম্ভ",["স্মৃতিস্তম্ভ","monument","ঐতিহাসিক","heritage","প্রত্ন"]],
+ ["sports","খেলাধুলা",["খেলাধুলা","sports","ব্যায়াম","exercise","শারীরিক শিক্ষা"]]
+];
+function mgIsDiagram(t){
+ return has(t,["ক্যানভাস","canvas","chart","Chart","graph","Graph","লেখচিত্র","স্থানাঙ্ক","তীর চিহ্ন","arrow","খোপে","বাক্সে ভাগ","panel","Panel","তালিকা","table","Table","লেবেল","label","Label","কোণ ∠","ত্রিভুজের প্রকার","চতুর্ভুজ","সমান্তরাল","লম্ব রেখা","বিন্দু-রেখা","রেখাংশ","ব্যাসার্ধ","পরিধি","জ্যা","স্পর্শক","সমীকরণের","সংখ্যারেখা","number line","ভগ্নাংশের চিত্র","দাঁড়িপাল্লা","scale diagram","প্রতীকী ছক","ধাপে ধাপে ছক","flowchart"]);
+}
+function mgPhotoFor(spec){
+ var t=String(spec||""),low=t.toLowerCase();
+ for(var i=0;i<MG_PHOTOS.length;i++){
+  var words=MG_PHOTOS[i][2];
+  for(var j=0;j<words.length;j++){
+   if(low.indexOf(words[j].toLowerCase())>=0)return MG_PHOTOS[i];
+  }
+ }
+ var defaults=[["children-reading","শিশুদের পড়াশোনা"],["book-stack","বই"],["green-field","সবুজ মাঠ"],["school","স্কুল"]];
+ return defaults[hash(t)%defaults.length];
+}
+
+function mgFigureInner(spec){
+ if(mgIsDiagram(String(spec||"")))return sceneSVG(spec)+'<figcaption>চিত্র</figcaption>';
+ var ph=mgPhotoFor(spec);
+ return '<img src="assets/lesson-images/'+ph[0]+'.jpg" alt="'+esc(ph[1])+'" loading="lazy" decoding="async" data-spec="'+esc(String(spec||""))+'" onerror="mgImgFallback(this)"><figcaption>'+esc(ph[1])+'</figcaption>';
+}
+window.mgImgFallback=function(img){
+ var fig=img.closest("figure");if(!fig)return;
+ fig.innerHTML=sceneSVG(img.getAttribute("data-spec")||"")+'<figcaption>ছবি</figcaption>';
+};
 function figureHTML(spec){
- return '<figure class="mgFig">'+sceneSVG(spec)+'<figcaption>ছবি</figcaption></figure>';
+ return '<figure class="mgFig">'+mgFigureInner(spec)+'</figure>';
 }
 window.mgFigureHTML=figureHTML;
 /* --- all 308 books: intercept markdown before rendering --- */
@@ -5754,7 +5868,7 @@ function processNode(root){
   if(el.dataset.mgDone)return;el.dataset.mgDone="1";
   var spec=el.textContent||"";
   var fig=document.createElement("figure");fig.className="mgFig";
-  fig.innerHTML=sceneSVG(spec)+"<figcaption>ছবি</figcaption>";
+  fig.innerHTML=mgFigureInner(spec);
   el.replaceWith(fig);
  });
  root.querySelectorAll("p,li,pre,blockquote,td").forEach(function(el){
@@ -5763,7 +5877,7 @@ function processNode(root){
   if(/^svg-spec\s*:/.test(txt)){
    el.dataset.mgDone="1";
    var fig=document.createElement("figure");fig.className="mgFig";
-   fig.innerHTML=sceneSVG(txt.replace(/^svg-spec\s*:/,""))+"<figcaption>ছবি</figcaption>";
+   fig.innerHTML=mgFigureInner(txt.replace(/^svg-spec\s*:/,""));
    el.replaceWith(fig);
   }else if(txt.indexOf("svg-spec")>=0){
    el.dataset.mgDone="1";
@@ -5801,6 +5915,6 @@ if(window.MutationObserver){
 scan();
 })();
 </script>
-<!-- megamind build 2026-12-28 lesson pictures rendered, toolbar + duplicate home fix -->
+<!-- megamind build 2026-12-28 real lesson photos matched by concept, diagrams kept as SVG -->
 </body>
 </html>
