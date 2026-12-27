@@ -1,0 +1,88 @@
+{
+ "title": "Chemistry First Paper",
+ "class": "11-12",
+ "version": "English Version",
+ "subject": "Chemistry",
+ "group": "Science",
+ "queue": 294,
+ "status": "qc",
+ "verified": false,
+ "batch": "Chemistry First Paper পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ৫ অধ্যায় × ৬ lesson = ৩০ lesson, MCQ ৭৫, ছোট ৪০, সৃজনশীল ১৫, অনুশীলনী ৫০, svg-spec ৩০; বই qc সম্পূর্ণ ৫/৫ অধ্যায়, শেষ অধ্যায়ে পুরো বই revision; queue #294; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "syntiqco NCTB 2026 HSC Chemistry 1st Paper syllabus: 5 chapters",
+  "aski.study HSC Chemistry: 1st paper 5 chapters",
+  "teachingbd24 English Version HSC Chemistry note: chapter list"
+ ],
+ "unverified_notes": "HSC Chemistry NCTB syllabus-based approved-author book (NCTB does not print it); specific author/edition/printed pages not directly verified; preservative permitted limits not claimed.",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Chapter 1: Safe Use of the Laboratory",
+   "file": "chapter-01.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "Chapter 2: Qualitative Chemistry",
+   "file": "chapter-02.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "Chapter 3: Periodic Properties of Elements and Chemical Bonding",
+   "file": "chapter-03.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "Chapter 4: Chemical Changes",
+   "file": "chapter-04.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "Chapter 5: Vocational Chemistry",
+   "file": "chapter-05.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 5,
+  "lessons": 30,
+  "mcq": 75,
+  "short_questions": 40,
+  "creative_questions": 15,
+  "practice": 50,
+  "svg_spec": 30
+ }
+}

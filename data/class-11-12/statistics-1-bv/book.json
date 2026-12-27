@@ -1,0 +1,136 @@
+{
+ "batch": "পরিসংখ্যান ১ম পত্র পুরো বই এক বড় parallel batch সম্পন্ন 2026-12-27: ৮ অধ্যায় × ৬ lesson = ৪৮ lesson, MCQ ১২০, ছোট ৬৪, সৃজনশীল ২৪, অনুশীলনী ৮০, svg-spec ৪৮; বই qc সম্পূর্ণ ৮/৮ অধ্যায়, শেষ অধ্যায়ের শেষ lesson-এ পুরো বই revision; queue #373; parallel চলায় PROJECT_PROGRESS/PRODUCTION-QUEUE এই batch-এ edit হয়নি, মূল agent আপডেট করবে; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "chapters": [
+  {
+   "creative_questions": 3,
+   "file": "chapter-01.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 1,
+   "pages": "unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_spec": 6,
+   "title": "অধ্যায় 1: পরিসংখ্যান, চলক ও বিভিন্ন প্রতীকের ধারণা"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-02.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 2,
+   "pages": "unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_spec": 6,
+   "title": "অধ্যায় 2: তথ্য সংগ্রহ, সংক্ষিপ্তকরণ ও উপস্থাপন"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-03.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 3,
+   "pages": "unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_spec": 6,
+   "title": "অধ্যায় 3: কেন্দ্রীয় প্রবণতার পরিমাপ"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-04.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 4,
+   "pages": "unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_spec": 6,
+   "title": "অধ্যায় 4: বিস্তার পরিমাপ"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-05.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 5,
+   "pages": "unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_spec": 6,
+   "title": "অধ্যায় 5: পরিঘাত, বঙ্কিমতা ও সূঁচালতা"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-06.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 6,
+   "pages": "unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_spec": 6,
+   "title": "অধ্যায় 6: সংশ্লেষণ ও নির্ভরণ"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-07.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 7,
+   "pages": "unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_spec": 6,
+   "title": "অধ্যায় 7: কালীন সারি"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-08.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 8,
+   "pages": "unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_spec": 6,
+   "title": "অধ্যায় 8: বাংলাদেশের প্রকাশিত পরিসংখ্যান"
+  }
+ ],
+ "class": "11-12",
+ "group": "Humanities",
+ "queue": 373,
+ "sources": [
+  "talimit HSC 2026-2027 Statistics 1st Paper: ৮ অধ্যায় — পরিসংখ্যান চলক ও প্রতীক, তথ্য সংগ্রহ সংক্ষিপ্তকরণ ও উপস্থাপন, কেন্দ্রীয় প্রবণতা, বিস্তার পরিমাপ, পরিঘাত বঙ্কিমতা ও সূঁচলতা, সংশ্লেষণ ও নির্ভরণ, কালীন সারি, বাংলাদেশের প্রকাশিত পরিসংখ্যান",
+  "minibd HSC Statistics 1st Paper: একই ৮ অধ্যায়ের নাম/ক্রম মিলেছে, বিষয় কোড 129",
+  "aski HSC Statistics: একই ৮ অধ্যায় (1st paper eight chapters)"
+ ],
+ "status": "qc",
+ "subject": "পরিসংখ্যান",
+ "title": "পরিসংখ্যান ১ম পত্র",
+ "totals": {
+  "chapters": 8,
+  "creative_questions": 24,
+  "lessons": 48,
+  "mcq": 120,
+  "practice": 80,
+  "short_questions": 64,
+  "svg_spec": 48
+ },
+ "unverified_notes": [
+  "HSC পরিসংখ্যান NCTB সিলেবাসভিত্তিক অনুমোদিত লেখকের বই; নির্দিষ্ট লেখক/সংস্করণ/ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি — unverified",
+  "syntiqco-তে ৭ অধ্যায়ের সংক্ষিপ্ত রূপ (Probabilityসহ, কালীন সারি ও প্রকাশিত পরিসংখ্যান ছাড়া) — রূপভেদ নোটে রেখে তিন সূত্রে মেলা ৮ অধ্যায় গৃহীত",
+  "অধ্যায় ৮-এ BBS/প্রকাশনার নির্দিষ্ট সাল বা বাস্তব সংখ্যা দেওয়া হয়নি; সব সংখ্যা fictional practice, হালনাগাদ তথ্য সরকারি সূত্রে যাচাইয়ের নোট"
+ ],
+ "verified": false,
+ "version": "Bangla Version"
+}

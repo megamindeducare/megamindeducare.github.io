@@ -1,0 +1,132 @@
+{
+  "batch": "পালি ১ম পত্র পুরো বই এক বড় parallel batch সম্পন্ন 2026-12-27: ৮ অধ্যায় × ৬ lesson = ৪৮ lesson, MCQ ১২০, ছোট ৬৪, সৃজনশীল ২৪, অনুশীলনী ৮০, svg-spec ৪৮; বই qc সম্পূর্ণ ৮/৮ অধ্যায়, শেষ অধ্যায়ে পুরো বই revision; queue #393; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক বন্ধ। Parallel batch বলে PROJECT_PROGRESS.md/PRODUCTION-QUEUE.md এই coordinator edit করেনি।",
+  "chapters": [
+    {
+      "creative_questions": 3,
+      "file": "chapter-01.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 1,
+      "pages": "unverified",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "svg_spec": 6,
+      "title": "অধ্যায় 1: জাতক"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-02.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 2,
+      "pages": "unverified",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "svg_spec": 6,
+      "title": "অধ্যায় 2: জাতক নিদান"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-03.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 3,
+      "pages": "unverified",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "svg_spec": 6,
+      "title": "অধ্যায় 3: মহাবগ্গ"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-04.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 4,
+      "pages": "unverified",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "svg_spec": 6,
+      "title": "অধ্যায় 4: অঙ্গুত্তর নিকায়"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-05.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 5,
+      "pages": "unverified",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "svg_spec": 6,
+      "title": "অধ্যায় 5: দীঘ নিকায়"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-06.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 6,
+      "pages": "unverified",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "svg_spec": 6,
+      "title": "অধ্যায় 6: মিলিন্দ পঞ্‌হ"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-07.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 7,
+      "pages": "unverified",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "svg_spec": 6,
+      "title": "অধ্যায় 7: অনুবাদ"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-08.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 8,
+      "pages": "unverified",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "svg_spec": 6,
+      "title": "অধ্যায় 8: অনুচ্ছেদ"
+    }
+  ],
+  "class": "11-12",
+  "group": "Humanities",
+  "queue": 393,
+  "sources": [
+    "inventory master-inventory.csv queue #393: পালি ১ম পত্র, বিষয় কোড 139, শিক্ষাবর্ষ ২০২৬-২৭ বিষয় কাঠামো, NCTB সিলেবাসভিত্তিক অনুমোদিত লেখকের বই",
+    "HSC বিষয় কোড তালিকা (studycenterbd): পালি ১ম পত্র ১৩৯, পালি ২য় পত্র ১৪০",
+    "HSC ২০২৩ পুনর্বিন্যাসকৃত পাঠ্যসূচি, বিষয় পালি ১ম পত্র কোড 139 (drive.google.com): প্রথম জাতক, দ্বিতীয় জাতক নিদান, তৃতীয় মহাবগ্গ (সীহ সেনাপতি), চতুর্থ অঙ্গুত্তর নিকায় (সত্ত অপরিহানিয় ধম্ম), পঞ্চম দীঘ নিকায় (বুদ্ধস্‌স অন্তিমবাণী), সপ্তম মিলিন্দ পঞ্‌হ (কন্ম, নিব্বান), বাংলা থেকে পালি অনুবাদ (সিলেকশন বই), অনুচ্ছেদ (বিজ্ঞালয়ং, পোসথো, আচরিয়স্‌স গেহং, উদ্যানং, তিরতনং, বুদ্ধপূজা, বন্দনা ও পবারণা উৎসব)"
+  ],
+  "status": "qc",
+  "subject": "পালি",
+  "title": "পালি ১ম পত্র",
+  "totals": {
+    "chapters": 8,
+    "creative_questions": 24,
+    "lessons": 48,
+    "mcq": 120,
+    "practice": 80,
+    "short_questions": 64,
+    "svg_spec": 48
+  },
+  "unverified_notes": "HSC পালি NCTB সিলেবাসভিত্তিক অনুমোদিত লেখকের বই (NCTB নিজে ছাপে না); নির্দিষ্ট লেখক/সংস্করণ/ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি। অধ্যায় কাঠামো HSC ২০২৩ পুনর্বিন্যাসকৃত (সংক্ষিপ্ত) পাঠ্যসূচির অধ্যায়/পাঠ তালিকা অনুসরণে সাজানো — পূর্ণ বইয়ের সব অধ্যায় (যেমন সংক্ষিপ্ত সূচিতে বাদ পড়া ষষ্ঠ অধ্যায়) যাচাই হয়নি, তাই ৮ অধ্যায় সম্পাদকীয়ভাবে সাজানো; জাতক অধ্যায়ের নির্দিষ্ট কাহিনির নামের বানান সূত্রে অস্পষ্ট বলে নাম দাবি না করে মূলভাব লেখা; lesson নাম/ক্রম সম্পাদকীয়। পালি পাঠের দীর্ঘ হুবহু উদ্ধৃতি নয়, গাথা/সূত্র নম্বর বানানো হয়নি, মূলভাব নিজের ভাষায়; অনুবাদ/অনুচ্ছেদের পালি বাক্য নিজের তৈরি। বানানো সাল/পরিসংখ্যান নয়।",
+  "verified": false,
+  "version": "Bangla Version"
+}
