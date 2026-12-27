@@ -1,0 +1,94 @@
+{
+  "answer_key_pages": null,
+  "batch": "ICT batch ২ (শেষ) সম্পন্ন 2026-12-26: অধ্যায় ৪–৫, ১২ lesson, MCQ ৩০, ছোট ১৬, সৃজনশীল ৬, অনুশীলনী ২০, svg-spec ১২, ব্যবহারিক কাজ ১২; বইয়ের সব ৫ অধ্যায়/৩০ lesson এখন qc, verified নয়।",
+  "chapters": [
+    {
+      "creative_questions": 3,
+      "file": "chapter-01-ict-porichiti.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 1,
+      "pages": "১–১৬",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "তথ্য ও যোগাযোগ প্রযুক্তি পরিচিতি"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-02-jontropati.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 2,
+      "pages": "১৭–৩৬",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "তথ্য ও যোগাযোগ প্রযুক্তি সংশ্লিষ্ট যন্ত্রপাতি"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-03-nirapod-byabohar.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 3,
+      "pages": "৩৭–৪৬",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ব্যবহার"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-04-word-processing.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 4,
+      "pages": "৪৭–৫৬",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "ওয়ার্ড প্রসেসিং"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-05-internet-porichiti.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 5,
+      "pages": "৫৭–",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "ইন্টারনেট পরিচিতি"
+    }
+  ],
+  "class": 6,
+  "edition": "2026 শিক্ষাবর্ষ (NCTB তালিকায় আবশ্যিক, inventory যাচাই); অধ্যায় পৃষ্ঠা চলতি সংস্করণের সূত্র অনুযায়ী, পুরনো সংস্করণে ভিন্ন (১/২০/৪৩/৫৪/৬৪) — ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি",
+  "group": null,
+  "publisher": "NCTB",
+  "slug": "class-6/ict-bv",
+  "status": "qc সম্পূর্ণ (অধ্যায় ৫/৫, ৩০ lesson); verified নয় — rendered পেজ ও সাকিবের দেখা বাকি",
+  "subject": "তথ্য ও যোগাযোগ প্রযুক্তি",
+  "title": "তথ্য ও যোগাযোগ প্রযুক্তি",
+  "toc_note": "৫ অধ্যায়ের নাম ও ক্রম বহু সূত্রে মিলেছে। পৃষ্ঠা: চলতি সূত্রে ১/১৭/৩৭/৪৭/৫৭, পুরনো NCTB সংস্করণে ১/২০/৪৩/৫৪/৬৪ — পৃষ্ঠা unverified। অধ্যায় ৩-এর অনলাইন নিরাপত্তার কিছু অংশ (বুলিং, ব্লক/রিপোর্ট, স্ক্রিন সময়) বইয়ের বাইরে বয়স-উপযোগী সম্পূরক, ফাইলে চিহ্নিত। Lesson ব্যাখ্যা original, NCTB লেখা কপি নয়।",
+  "toc_sources": [
+    "https://nctb.gov.bd/pages/static-pages/695b987ac4774958d7b7040b (NCTB অফিসিয়াল Class 6 তালিকা, inventory যাচাই; ICT আবশ্যিক)",
+    "https://kgpurhs.edu.bd/information/class-6-ict-book (৫ অধ্যায়, পৃষ্ঠা ১/১৭/৩৭/৪৭/৫৭)",
+    "https://www.mmritbd.com/2026/12/class-6-ict-book-2027-pdf.html (একই সূচি ও পৃষ্ঠা)",
+    "https://epathagar.com/wp-content/uploads/books/nctb/class-6/class-6-ict-eng.pdf (NCTB বই CONTENTS: একই ৫ অধ্যায়, পৃষ্ঠা ১/১৭/৩৭/৪৭/৫৭)",
+    "https://archive.org/stream/ebookSE18/6_E18_ICT_djvu.txt (পুরনো NCTB সংস্করণ: একই ৫ অধ্যায়, পৃষ্ঠা ১/২০/৪৩/৫৪/৬৪)",
+    "https://www.talimit.net/2025/08/class-6-ict-new-guide-pdf.html (৫ অধ্যায়ের তালিকা মিলেছে)"
+  ],
+  "toc_verified": true,
+  "version": "Bangla",
+  "totals": {
+    "chapters": 5,
+    "lessons": 30,
+    "mcq": 75,
+    "short_questions": 40,
+    "creative_questions": 15,
+    "practice": 50,
+    "svg_spec": 30
+  }
+}

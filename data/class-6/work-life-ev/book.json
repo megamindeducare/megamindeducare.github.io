@@ -1,0 +1,66 @@
+{
+  "book_title": "Work and Life Oriented Education",
+  "chapters": [
+    {
+      "creative_questions": 3,
+      "file": "chapter-01-pleasure-at-work.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 1,
+      "pages": "unverified (rehmanahmad 2026 অনুযায়ী পৃ.১–২৩; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "Pleasure at Work"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-02-our-essential-jobs.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 2,
+      "pages": "unverified (rehmanahmad 2026 অনুযায়ী পৃ.২৪–৩৮, নামভেদ Our Essential Tasks; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "Our Essential Jobs"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-03-success-in-education.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 3,
+      "pages": "unverified (rehmanahmad 2026 অনুযায়ী পৃ.৩৯–৬৪; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "Success in Education"
+    }
+  ],
+  "class": 6,
+  "note": "সব লেখা original English + বাংলা সহায়তা, BV-র অনুবাদ-কপি নয়; rendered পেজ ও সাকিবের দেখার আগে verified নয়।",
+  "queue_number": 88,
+  "status": "qc সম্পূর্ণ (৩/৩ অধ্যায়, ১৮ lesson)",
+  "subject": "Work and Life Oriented Education",
+  "toc_sources": [
+    "rehmanahmad 2026 revised edition guide (revised Oct 2025, 3 chapters pp.1-23/24-38/39-64, 70-page PDF)",
+    "archive.org NCTB Work and Life Oriented Education Class Six CONTENTS (Pleasure at work 1-23, Our Essential Jobs 24-38, Success in Education 39-64)",
+    "inventory verified"
+  ],
+  "totals_qc": {
+    "chapters": 3,
+    "creative_questions": 9,
+    "lessons": 18,
+    "mcq": 45,
+    "practice": 30,
+    "short_questions": 24,
+    "svg_spec": 18
+  },
+  "unverified": [
+    "2026 ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি",
+    "lesson নাম/ক্রম সম্পাদকীয় সাজানো",
+    "অধ্যায় ২ নামভেদ Our Essential Jobs / Our Essential Tasks"
+  ],
+  "version": "English Version"
+}

@@ -1,0 +1,121 @@
+{
+  "answer_key_pages": null,
+  "batch": "হিন্দুধর্ম শিক্ষা batch ৩ (শেষ, অধ্যায় ৭–৮) সম্পন্ন 2026-12-27: ১২ lesson, MCQ ৩০, ছোট ১৬, সৃজনশীল ৬, অনুশীলনী ২০, svg-spec ১২, নিরাপদ ব্যবহারিক ১২; বই qc সম্পূর্ণ ৮/৮, ৪৮ lesson; status qc, verified নয়।",
+  "chapters": [
+    {
+      "creative_questions": 3,
+      "file": "chapter-01-sroshta-o-srishti.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 1,
+      "pages": "unverified (২০২৬ ছাপা পৃষ্ঠা যাচাই বাকি)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "স্রষ্টা ও সৃষ্টি"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-02-dhormogrontho.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 2,
+      "pages": "unverified (২০২৬ ছাপা পৃষ্ঠা যাচাই বাকি)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "ধর্মগ্রন্থ"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-03-swarup-o-bishwas.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 3,
+      "pages": "unverified (২০২৬ ছাপা পৃষ্ঠা যাচাই বাকি)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "হিন্দুধর্মের স্বরূপ ও বিশ্বাস"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-04-nityokormo-o-jogason.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 4,
+      "pages": "unverified (২০২৬ ছাপা পৃষ্ঠা যাচাই বাকি)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "নিত্যকর্ম ও যোগাসন"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-05-deb-debi-o-puja-parbon.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 5,
+      "pages": "unverified (২০২৬ ছাপা পৃষ্ঠা যাচাই বাকি)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "দেব-দেবী ও পূজা-পার্বণ"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-06-dhormiyo-upakhane-noitik-shikkha.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 6,
+      "pages": "unverified (২০২৬ ছাপা পৃষ্ঠা যাচাই বাকি)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "ধর্মীয় উপাখ্যানে নৈতিক শিক্ষা"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-07-adorso-jibonchorit.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 7,
+      "pages": "unverified (২০২৬ ছাপা পৃষ্ঠা যাচাই বাকি; নামভেদ: অবতার ও আদর্শ জীবনচরিত)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "আদর্শ জীবনচরিত"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-08-noitik-mullyobodh.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 8,
+      "pages": "unverified (২০২৬ ছাপা পৃষ্ঠা যাচাই বাকি)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "হিন্দুধর্ম ও নৈতিক মূল্যবোধ"
+    }
+  ],
+  "class": 6,
+  "edition": "2026 শিক্ষাবর্ষ (NCTB তালিকায় ধর্ম অনুযায়ী একটি; হিন্দু শিক্ষার্থীদের জন্য — ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+  "group": null,
+  "publisher": "NCTB",
+  "slug": "class-6/hindu-dhormo-bv",
+  "status": "qc সম্পূর্ণ (৮/৮ অধ্যায়, ৪৮ lesson); verified নয় — rendered পেজ ও সাকিবের দেখা বাকি",
+  "subject": "ধর্ম শিক্ষা",
+  "title": "হিন্দুধর্ম শিক্ষা",
+  "toc_note": "অধ্যায়ের নাম ও ক্রম factual তথ্য; lesson ব্যাখ্যা নিজের ভাষায় original, NCTB বইয়ের লেখা কপি নয়, ৬ Lesson করে সম্পাদকীয় সাজানো। অধ্যায় ১-এর নাম সূত্রভেদে ‘স্রষ্টা ও সৃষ্টি’/‘ঈশ্বরের স্বরূপ’ এবং অধ্যায় ৭-এর নাম ‘আদর্শ জীবনচরিত’/‘অবতার ও আদর্শ জীবনচরিত’ — ২০২৬ ছাপা নাম, পৃষ্ঠা ও lesson নাম/ক্রম যাচাই হয়নি (unverified)। ধর্মীয় বিষয় সম্মানজনকভাবে হিন্দুধর্মের নিজের পরিভাষায়; অন্য ধর্ম নিয়ে অবমাননা বা তুলনা নয়; শ্লোক-সূত্র শুধু নিশ্চিত হলে ছোট উদ্ধৃতি/অর্থ।",
+  "toc_sources": [
+    "https://nctb.gov.bd/pages/static-pages/695b987ac4774958d7b7040b (NCTB অফিসিয়াল Class 6 বই তালিকা, inventory-তে যাচাই; ধর্ম অনুযায়ী একটি, হিন্দু শিক্ষার্থীদের জন্য)",
+    "https://www.talimit.net/2025/08/class-6-hindu-studies-new-guide-pdf-2026.html (৮ অধ্যায়ের নাম ও ক্রম; অধ্যায় ১ ‘ঈশ্বরের স্বরূপ’, ৭ ‘আদর্শ জীবনচরিত’)",
+    "https://rehmanahmad.com/textbooks/bangladesh/class-6/ (Bangla Version ৮ অধ্যায়: স্রষ্টা ও সৃষ্টি থেকে হিন্দুধর্ম ও নৈতিক মূল্যবোধ)",
+    "https://bcsjobguide.com/bcs-exam-preparation/c/2353/hindu-religion-studies-class-six-english-version/ (English Version একই ৮ অধ্যায়ের নাম ও ক্রম)",
+    "https://www.oriole.com.bd/academic/class-6/class-6-hindu (৮ অধ্যায়ের নাম ও ক্রম মিল)",
+    "https://onlinemodeltest.com/question-bank/subject/102/shshth-sreni-subject (৮ অধ্যায়; অধ্যায় ৭ ‘অবতার ও আদর্শ জীবনচরিত’ নামভেদ)"
+  ],
+  "toc_verified": true,
+  "version": "Bangla"
+}

@@ -1,0 +1,85 @@
+{
+ "answer_key_pages": null,
+ "batch": "শারীরিক শিক্ষা ও স্বাস্থ্য batch ২ (শেষ) সম্পন্ন 2026-12-26: অধ্যায় ৪–৫, ১২ lesson, MCQ ৩০, ছোট ১৬, সৃজনশীল ৬, অনুশীলনী ২০, svg-spec ১২, ব্যবহারিক ১২; বই qc সম্পূর্ণ ৫/৫, মোট ৩০ lesson; status qc, verified নয়।",
+ "chapters": [
+  {
+   "creative_questions": 3,
+   "file": "chapter-01-shorirchorcha-o-sustho-jibon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 1,
+   "pages": "১–১৫",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "শরীরচর্চা ও সুস্থ জীবন"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-02-scouting-o-girl-guiding.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 2,
+   "pages": "১৬–২৯",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "স্কাউটিং ও গার্ল গাইডিং"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-03-shasthyobiggan-o-shasthyoseba.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 3,
+   "pages": "৩০–৪১",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "স্বাস্থ্যবিজ্ঞান পরিচিতি ও স্বাস্থ্যসেবা"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-04-boyoshondhikal.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 4,
+   "pages": "৪২–৪৯",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "আমাদের জীবনে বয়ঃসন্ধিকাল"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-05-jiboner-jonno-kheladhula.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 5,
+   "pages": "৫০–৬৮",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "জীবনের জন্য খেলাধুলা"
+  }
+ ],
+ "class": 6,
+ "edition": "2026 শিক্ষাবর্ষ (NCTB তালিকায় ঐচ্ছিক/বিদ্যালয়-নির্ধারিত; ২০১৩ শিক্ষাবর্ষ থেকে নির্ধারিত, অক্টোবর ২০২৫ পরিমার্জিত বলে rehmanahmad উল্লেখ — ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+ "group": null,
+ "publisher": "NCTB",
+ "slug": "class-6/shariirik-shikkha-bv",
+ "status": "qc সম্পূর্ণ (অধ্যায় ৫/৫, ৩০ lesson); verified নয় — rendered পেজ ও সাকিবের দেখা বাকি",
+ "subject": "শারীরিক শিক্ষা ও স্বাস্থ্য",
+ "title": "শারীরিক শিক্ষা ও স্বাস্থ্য",
+ "toc_note": "অধ্যায়ের নাম, ক্রম ও পৃষ্ঠা factual তথ্য; lesson ব্যাখ্যা আমাদের নিজের ভাষায় original, NCTB বইয়ের লেখা কপি নয়। Lesson ভাগ/নাম সম্পাদকীয় সাজানো (৬ করে), বইয়ের হুবহু lesson নাম দাবি নয়। একটি গাইড সূত্রে ব্যবহারিক অংশকে ৬ষ্ঠ অধ্যায় বলা হয়েছে — মূল বই ৫ অধ্যায়, ব্যবহারিক গাইডের সংযোজন বলে ধরা হয়েছে (unverified)।",
+ "toc_sources": [
+  "https://nctb.gov.bd/pages/static-pages/695b987ac4774958d7b7040b (NCTB অফিসিয়াল Class 6 বই তালিকা, inventory-তে যাচাই)",
+  "https://kgpurhs.edu.bd/information/class-6-physical-education-book (৫ অধ্যায়, নাম ও পৃষ্ঠা ১–১৫/১৬–২৯/৩০–৪১/৪২–৪৯/৫০–৬৮)",
+  "https://www.talimit.net/2025/08/class-6-physical-education-new-guide-pdf.html (৫ অধ্যায়ের নাম মিলেছে)",
+  "https://boisomogro.com/product/physical-education-class-6-2026/ (২০২৬ সংস্করণ, ৫ অধ্যায়, পাঠ শেষ ৬৮ পৃষ্ঠায়)",
+  "https://rehmanahmad.com/textbooks/bangladesh/class-6/physical-education/ (৫ অধ্যায়, পৃষ্ঠা ১–৬৮, ৭৪ পৃষ্ঠার বই)",
+  "https://archive.org/stream/ebookSE18/6_E18_Physical_education_Health_djvu.txt (NCTB English Version পুরনো সংস্করণের CONTENTS — ৫ অধ্যায়ের নাম/ক্রম মিল)"
+ ],
+ "toc_verified": true,
+ "version": "Bangla"
+}

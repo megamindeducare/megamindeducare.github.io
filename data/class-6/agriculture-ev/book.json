@@ -1,0 +1,102 @@
+{
+  "book_title": "Agriculture Studies",
+  "chapters": [
+    {
+      "creative_questions": 3,
+      "file": "chapter-01-agriculture-in-our-life.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 1,
+      "pages": "unverified (archive.org NCTB CONTENTS ও rehmanahmad 2026 অনুযায়ী পৃ.১–৯; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "Agriculture in Our Life"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-02-agricultural-technology-and-equipment.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 2,
+      "pages": "unverified (archive.org NCTB CONTENTS ও rehmanahmad 2026 অনুযায়ী পৃ.১০–২৮, নামভেদ Agricultural Technology & Equipments; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "Agricultural Technology and Equipment"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-03-agricultural-inputs.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 3,
+      "pages": "unverified (archive.org NCTB CONTENTS ও rehmanahmad 2026 অনুযায়ী পৃ.২৯–৪৬; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "Agricultural Inputs"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-04-agriculture-and-climate.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 4,
+      "pages": "unverified (archive.org NCTB CONTENTS ও rehmanahmad 2026 অনুযায়ী পৃ.৪৭–৫৯; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "Agriculture and Climate"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-05-agricultural-production.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 5,
+      "pages": "unverified (archive.org NCTB CONTENTS ও rehmanahmad 2026 অনুযায়ী পৃ.৬০–৯১; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "Agricultural Production"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-06-afforestation.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 6,
+      "pages": "unverified (archive.org NCTB CONTENTS ও rehmanahmad 2026 অনুযায়ী পৃ.৯২–১১২; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "Afforestation"
+    }
+  ],
+  "class": 6,
+  "note": "সব লেখা original English + বাংলা সহায়তা, BV-র অনুবাদ-কপি নয়; rendered পেজ ও সাকিবের দেখার আগে verified নয়।",
+  "queue_number": 90,
+  "status": "qc সম্পূর্ণ (৬/৬ অধ্যায়, ৩৬ lesson)",
+  "subject": "Agriculture Studies",
+  "toc_sources": [
+    "archive.org NCTB Agriculture Studies Class Six CONTENTS (Agriculture in our life 1-9, Agricultural Technology & Equipments 10-28, Agricultural Inputs 29-46, Agriculture and Climate 47-59, Agricultural Production 60-91, Afforestation 92-112)",
+    "rehmanahmad 2026 revised edition guide (revised Oct 2024, 6 chapters pp.1-112, 118-page book)",
+    "inventory verified"
+  ],
+  "totals_qc": {
+    "chapters": 6,
+    "creative_questions": 18,
+    "lessons": 36,
+    "mcq": 90,
+    "practice": 60,
+    "short_questions": 48,
+    "svg_spec": 36
+  },
+  "unverified": [
+    "2026 ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি",
+    "lesson নাম/ক্রম সম্পাদকীয় সাজানো",
+    "অধ্যায় ২ নামভেদ Agricultural Technology and Equipment / Agricultural Technology & Equipments"
+  ],
+  "version": "English Version"
+}
