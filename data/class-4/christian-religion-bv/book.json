@@ -1,0 +1,85 @@
+{
+  "batch": "Class 1–5 পর্যায়, 2026-12-27: ৫ অধ্যায়, ৪১ lesson, MCQ ৭৫, ছোট ৪০, অনুশীলনী ৫০, svg-spec ৪১; status qc",
+  "book": "খ্রিষ্টধর্ম শিক্ষা",
+  "chapters": [
+    {
+      "exercises": 10,
+      "file": "chapter-01.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 1,
+      "short_questions": 8,
+      "status": "qc",
+      "svg_specs": 6,
+      "title": "ঈশ্বরের দশ আজ্ঞা ও নৈতিক শিক্ষা"
+    },
+    {
+      "exercises": 10,
+      "file": "chapter-02.md",
+      "lessons": 7,
+      "mcq": 15,
+      "number": 2,
+      "short_questions": 8,
+      "status": "qc",
+      "svg_specs": 7,
+      "title": "যীশু ঈশ্বর ও মানুষ"
+    },
+    {
+      "exercises": 10,
+      "file": "chapter-03.md",
+      "lessons": 12,
+      "mcq": 15,
+      "number": 3,
+      "short_questions": 8,
+      "status": "qc",
+      "svg_specs": 12,
+      "title": "উদারতা ও ন্যায়-অন্যায়বোধ"
+    },
+    {
+      "exercises": 10,
+      "file": "chapter-04.md",
+      "lessons": 10,
+      "mcq": 15,
+      "number": 4,
+      "short_questions": 8,
+      "status": "qc",
+      "svg_specs": 10,
+      "title": "শান্তিপূর্ণ সহাবস্থান"
+    },
+    {
+      "exercises": 10,
+      "file": "chapter-05.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 5,
+      "short_questions": 8,
+      "status": "qc",
+      "svg_specs": 6,
+      "title": "জলবায়ু পরিবর্তন ও খ্রীষ্টীয় দায়িত্ব"
+    }
+  ],
+  "class": "4",
+  "inventory_no": 39,
+  "sources": [
+    "sattacademy.com Class Four Christian Religion Studies Guide (৫ অধ্যায়, পাঠ ৬+৭+১২+১০+৬=৪১)",
+    "talimit.net Class 4 Christian Religion Guide 2026 বাংলা ভার্সন অধ্যায় তালিকা (একই ৫ অধ্যায়)",
+    "medhabi.app অধ্যায় ৫ জলবায়ু পরিবর্তন ও খ্রীষ্টীয় দায়িত্ব (Class 4)"
+  ],
+  "status": "qc",
+  "subject": "Christian Religion and Moral Education",
+  "totals": {
+    "chapters": 5,
+    "exercises": 50,
+    "lessons": 41,
+    "mcq": 75,
+    "short_questions": 40,
+    "svg_specs": 41
+  },
+  "unverified_notes": [
+    "NCTB প্রাথমিক বই; নির্দিষ্ট লেখক/সংস্করণ/ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি",
+    "পুরনো সংস্করণে ১৬/১৭ অধ্যায়ের ভিন্ন সূচি (মানুষ সৃষ্টির উদ্দেশ্য থেকে বন্যা ও খরা) কিছু সূত্রে আছে — হালনাগাদ ৫ অধ্যায়/৪১ পাঠের সংস্করণ গৃহীত, রূপভেদ নোটে রাখা",
+    "বাইবেলের দীর্ঘ হুবহু উদ্ধৃতি নয়, মূলভাব নিজের ভাষায়; অধ্যায়-পদ নম্বর বানানো হয়নি",
+    "সৃজনশীল প্রশ্ন বয়স-উপযোগী নয় বলে দেওয়া হয়নি; অনুশীলনী/MCQ/ছোট প্রশ্ন আছে",
+    "rendered পেজ ও Sakib-এর দেখার আগে verified নয়; status qc"
+  ]
+}
