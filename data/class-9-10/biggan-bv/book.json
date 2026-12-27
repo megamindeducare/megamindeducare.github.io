@@ -1,0 +1,165 @@
+{
+ "title": "বিজ্ঞান",
+ "class": "9-10",
+ "version": "Bangla Version",
+ "subject": "সাধারণ বিজ্ঞান (মানবিক ও ব্যবসায় শিক্ষা)",
+ "queue": 223,
+ "status": "qc",
+ "verified": false,
+ "batch": "বিজ্ঞান BV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১১ অধ্যায় × ৬ lesson = ৬৬ lesson, MCQ ১৬৫, ছোট ৮৮, সৃজনশীল ৩৩, অনুশীলনী ১১০, svg-spec ৬৬; বই qc সম্পূর্ণ ১১/১১ অধ্যায়, শেষ lesson-এ পুরো বই revision; queue #225 (Business) একই বই; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "rehmanahmad chapter guide 2026 (11 chapters, 254 pages reported, ch1 pp.1-32, ch11 pp.230-248)",
+  "aiuniversitybd NCTB 2026 (11 chapters, page ranges)",
+  "allbook.bd chapter list 2026",
+  "oriole/edukingbd 11-chapter list"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি",
+  "পুরনো সংস্করণে ১৪ অধ্যায় ছিল (জীবপ্রযুক্তি, সবাই কাছাকাছি, জীবন বাঁচাতে বিজ্ঞানসহ) — সংস্করণ-ভেদ প্রতি ফাইলে নোট",
+  "lesson নাম/ক্রম সম্পাদকীয়",
+  "অধ্যায় ৩-এর নামে হৃদ্‌যন্ত্র/হৃৎযন্ত্র বানানভেদ"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "উন্নততর জীবনধারা",
+   "file": "chapter-01-unnatataro-jibondhara.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "জীবনের জন্য পানি",
+   "file": "chapter-02-jiboner-jonno-pani.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "হৃদযন্ত্রের যত কথা এবং অন্যান্য",
+   "file": "chapter-03-hridjontro.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "নবজীবনের সূচনা",
+   "file": "chapter-04-nobojiboner-suchona.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "দেখতে হলে আলো চাই",
+   "file": "chapter-05-dekhte-hole-alo-chai.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "পলিমার",
+   "file": "chapter-06-polymer.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "অম্ল, ক্ষারক ও লবণের ব্যবহার",
+   "file": "chapter-07-omlo-kharok-lobon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 8,
+   "title": "আমাদের সম্পদ",
+   "file": "chapter-08-amader-sompod.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 9,
+   "title": "দুর্যোগের সাথে বসবাস",
+   "file": "chapter-09-durjoger-sathe-bosobas.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 10,
+   "title": "এসো বলকে জানি",
+   "file": "chapter-10-eso-bolke-jani.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 11,
+   "title": "প্রাত্যহিক জীবনে তড়িৎ",
+   "file": "chapter-11-pratyahik-jibone-torit.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 11,
+  "lessons": 66,
+  "mcq": 165,
+  "short_questions": 88,
+  "creative_questions": 33,
+  "practice": 110,
+  "svg_spec": 66
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "title": "Science",
+ "class": "9-10",
+ "version": "English Version",
+ "subject": "General Science (Humanities and Business Studies)",
+ "queue": 224,
+ "status": "qc",
+ "verified": false,
+ "batch": "Science EV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১১ অধ্যায় × ৬ lesson = ৬৬ lesson, MCQ ১৬৫, ছোট ৮৮, সৃজনশীল ৩৩, অনুশীলনী ১১০, svg-spec ৬৬; বই qc সম্পূর্ণ ১১/১১ অধ্যায়, শেষ lesson-এ পুরো বই revision; queue #226 (Business) একই বই; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "rehmanahmad Class 9 Science English Version NCTB 2026 (11 chapters, 262 pages reported, ch1 pp.1-33, ch11 pp.239-256)",
+  "edukingbd Class 9-10 Science 11-chapter guide"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি",
+  "অধ্যায়ের ইংরেজি নামের রূপভেদ সূত্রভেদে (Healthy Life Better Living/A better lifestyle ইত্যাদি)",
+  "lesson নাম/ক্রম সম্পাদকীয়",
+  "পুরনো সংস্করণে ১৪ অধ্যায় ছিল"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Healthy Life, Better Living",
+   "file": "chapter-01-healthy-life-better-living.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "Water for Life",
+   "file": "chapter-02-water-for-life.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "All about Heart and Others",
+   "file": "chapter-03-all-about-heart-and-others.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "Starting a New Life",
+   "file": "chapter-04-starting-a-new-life.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "Light for Sight",
+   "file": "chapter-05-light-for-sight.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "Polymer",
+   "file": "chapter-06-polymer.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "Use of Acid, Base and Salt",
+   "file": "chapter-07-use-of-acid-base-and-salt.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 8,
+   "title": "Our Resources",
+   "file": "chapter-08-our-resources.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 9,
+   "title": "Living with Disaster",
+   "file": "chapter-09-living-with-disaster.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 10,
+   "title": "Let Us Know Force",
+   "file": "chapter-10-let-us-know-force.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 11,
+   "title": "Electricity in Daily Life",
+   "file": "chapter-11-electricity-in-daily-life.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 11,
+  "lessons": 66,
+  "mcq": 165,
+  "short_questions": 88,
+  "creative_questions": 33,
+  "practice": 110,
+  "svg_spec": 66
+ }
+}

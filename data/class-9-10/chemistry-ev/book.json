@@ -1,0 +1,175 @@
+{
+ "title": "Chemistry",
+ "class": "9-10",
+ "version": "English Version",
+ "subject": "Chemistry (Science Group)",
+ "queue": 230,
+ "status": "qc",
+ "verified": false,
+ "batch": "Chemistry EV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১২ অধ্যায় × ৬ lesson = ৭২ lesson, MCQ ১৮০, ছোট ৯৬, সৃজনশীল ৩৬, অনুশীলনী ১২০, svg-spec ৭২; বই qc সম্পূর্ণ ১২/১২ অধ্যায়, শেষ lesson-এ পুরো বই revision; EV নিয়মে ইংরেজি ব্যাখ্যা + বাংলা সহায়তা, BV অনুবাদ-কপি নয়; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "rehmanahmad.com Class 9 Chemistry English Version NCTB chapter guide (12 chapters, reported pages 1-304, 310-page book)",
+  "bcsjobguide.com Chemistry Classes Nine and Ten English Version chapter list (12 chapters)",
+  "freelearning365 EV Class 9-10 Chemistry guide (12 chapters)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি",
+  "lesson নাম/ক্রম সম্পাদকীয়",
+  "উদাহরণ/সংখ্যা কাল্পনিক practice"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Concepts of Chemistry",
+   "file": "chapter-01-concepts-of-chemistry.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "States of Matter",
+   "file": "chapter-02-states-of-matter.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "Structure of Matter",
+   "file": "chapter-03-structure-of-matter.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "Periodic Table",
+   "file": "chapter-04-periodic-table.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "Chemical Bond",
+   "file": "chapter-05-chemical-bond.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "Concept of Mole and Chemical Counting",
+   "file": "chapter-06-concept-of-mole-and-chemical-counting.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "Chemical Reactions",
+   "file": "chapter-07-chemical-reactions.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 8,
+   "title": "Chemistry and Energy",
+   "file": "chapter-08-chemistry-and-energy.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 9,
+   "title": "Acid-Base Balance",
+   "file": "chapter-09-acid-base-balance.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 10,
+   "title": "Mineral Resources: Metal-Nonmetal",
+   "file": "chapter-10-mineral-resources-metal-nonmetal.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 11,
+   "title": "Mineral Resources: Fossils",
+   "file": "chapter-11-mineral-resources-fossils.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 12,
+   "title": "Chemistry in Our Lives",
+   "file": "chapter-12-chemistry-in-our-lives.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 12,
+  "lessons": 72,
+  "mcq": 180,
+  "short_questions": 96,
+  "creative_questions": 36,
+  "practice": 120,
+  "svg_spec": 72
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "title": "Career Education",
+ "class": "9-10",
+ "version": "English Version",
+ "subject": "Career Education",
+ "queue": 260,
+ "status": "qc",
+ "verified": false,
+ "batch": "Career Education EV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ৪ অধ্যায় × ৬ lesson = ২৪ lesson, MCQ ৬০, ছোট ৩২, সৃজনশীল ১২, অনুশীলনী ৪০, svg-spec ২৪; বই qc সম্পূর্ণ ৪/৪ অধ্যায়, শেষ lesson-এ পুরো বই revision; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "archive.org NCTB Career Education Classes Nine-Ten EV contents (৪ অধ্যায়, reported পৃ.১–১০০)",
+  "rehmanahmad Career Education Class 9-10 English Version সূচি (৪ অধ্যায়, reported মোট ১০৬ পৃষ্ঠা)",
+  "skisc.edu.bd STD-IX syllabus 2025 Career Education (৪ অধ্যায় নাম/ক্রম মিল)",
+  "NCTB inventory master-inventory.csv Class 9-10 EV Career Education (verified, আলাদা EV সংস্করণ)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; অধ্যায় পৃষ্ঠা reported ১–২৪/২৫–৫৫/৫৬–৭৪/৭৫–১০০, মোট reported ১০৬",
+  "lesson নাম/ক্রম সম্পাদকীয়",
+  "বেতন/পরিসংখ্যান/আইনের ধারা দেওয়া হয়নি"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Me and My Career",
+   "file": "chapter-01-me-and-my-career.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "Career Building: Quality and Skills",
+   "file": "chapter-02-career-building-quality-and-skills.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "Developing Connectivity and Behaviour in Career Building",
+   "file": "chapter-03-developing-connectivity-and-behaviour.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "Me and My Workplace",
+   "file": "chapter-04-me-and-my-workplace.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 4,
+  "lessons": 24,
+  "mcq": 60,
+  "short_questions": 32,
+  "creative_questions": 12,
+  "practice": 40,
+  "svg_spec": 24
+ }
+}

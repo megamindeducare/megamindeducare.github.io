@@ -1,0 +1,199 @@
+{
+ "title": "উচ্চতর গণিত",
+ "class": "9-10",
+ "version": "Bangla Version",
+ "subject": "উচ্চতর গণিত (বিজ্ঞান বিভাগ)",
+ "queue": 233,
+ "status": "qc",
+ "verified": false,
+ "batch": "উচ্চতর গণিত BV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১৪ অধ্যায় × ৬ lesson = ৮৪ lesson, MCQ ২১০, ছোট ১১২, সৃজনশীল ৪২, অনুশীলনী ১৪০, svg-spec ৮৪; বই qc সম্পূর্ণ ১৪/১৪ অধ্যায়, শেষ lesson-এ পুরো বই revision; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "oriole.com.bd Class 9-10 Higher Math NCTB 2026 (14 chapters)",
+  "allbook.bd chapter list 2026 (14 chapters)",
+  "aiuniversitybd.com Class 9-10 Higher Math NCTB 2026 (14 chapters, reported pages 1-337)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি, অধ্যায় ৭/৮/১১-এর reported পৃষ্ঠা নিশ্চিত নয়",
+  "অধ্যায় ১০-এর নামরূপভেদ (দ্বিপদী বিস্তৃতি/বিকৃতি)",
+  "lesson নাম/ক্রম সম্পাদকীয়"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "সেট ও ফাংশন",
+   "file": "chapter-01-set-o-function.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "বীজগাণিতিক রাশি",
+   "file": "chapter-02-bijganitik-rashi.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "জ্যামিতি",
+   "file": "chapter-03-geometry.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "জ্যামিতিক অঙ্কন",
+   "file": "chapter-04-geometric-constructions.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "সমীকরণ",
+   "file": "chapter-05-equation.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "অসমতা",
+   "file": "chapter-06-inequality.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "অসীম ধারা",
+   "file": "chapter-07-infinite-series.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 8,
+   "title": "ত্রিকোণমিতি",
+   "file": "chapter-08-trigonometry.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 9,
+   "title": "সূচকীয় ও লগারিদমীয় ফাংশন",
+   "file": "chapter-09-exponential-logarithmic.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 10,
+   "title": "দ্বিপদী বিস্তৃতি",
+   "file": "chapter-10-binomial-expansion.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 11,
+   "title": "স্থানাঙ্ক জ্যামিতি",
+   "file": "chapter-11-coordinate-geometry.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 12,
+   "title": "সমতলীয় ভেক্টর",
+   "file": "chapter-12-planar-vector.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 13,
+   "title": "ঘন জ্যামিতি",
+   "file": "chapter-13-solid-geometry.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 14,
+   "title": "সম্ভাবনা",
+   "file": "chapter-14-probability.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 14,
+  "lessons": 84,
+  "mcq": 210,
+  "short_questions": 112,
+  "creative_questions": 42,
+  "practice": 140,
+  "svg_spec": 84
+ }
+}

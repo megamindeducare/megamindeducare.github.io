@@ -1,0 +1,117 @@
+{
+ "title": "Agriculture Studies",
+ "class": "9-10",
+ "version": "English Version",
+ "subject": "Agriculture Studies (optional/4th subject)",
+ "queue": 240,
+ "status": "qc",
+ "verified": false,
+ "batch": "Agriculture Studies EV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ৭ অধ্যায় × ৬ lesson = ৪২ lesson, MCQ ১০৫, ছোট ৫৬, সৃজনশীল ২১, অনুশীলনী ৭০, svg-spec ৪২; বই qc সম্পূর্ণ ৭/৭ অধ্যায়, শেষ lesson-এ পুরো বই revision; English ব্যাখ্যা + বাংলা সহায়তা, BV অনুবাদ-কপি নয়; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "NCTB 2026 Class 9-10 textbook list via inventory/master-inventory.csv (Agriculture Studies EV, optional/4th subject)",
+  "porageducation NCTB Agriculture Studies EV contents (7 chapters, pages 1-35/36-71/72-96/97-174/175-200/201-207/208-227)",
+  "rehmanahmad Class 9 Agriculture Studies English Version (7 chapters, revised 2026)",
+  "bcsjobguide Agriculture Studies Classes Nine and Ten English Version chapter list",
+  "chirkut SSC Agriculture Studies notes (7 chapters)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; পুরনো সংস্করণে অধ্যায় পৃষ্ঠা ১-৩৫/৩৬-৭১/৭২-৯৬/৯৭-১৭৪/১৭৫-২০০/২০১-২০৭/২০৮-২২৭, নতুন সংস্করণে মোট পৃষ্ঠা ভিন্ন reported (২৬২)",
+  "lesson নাম/ক্রম সম্পাদকীয়",
+  "অধ্যায় ৭ নামরূপভেদ: Household Farming / Family Farming"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Agricultural Technology",
+   "file": "chapter-01-agricultural-technology.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "Agricultural Inputs",
+   "file": "chapter-02-agricultural-inputs.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "Agriculture and Climate",
+   "file": "chapter-03-agriculture-and-climate.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "Agricultural Production",
+   "file": "chapter-04-agricultural-production.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "Afforestation",
+   "file": "chapter-05-afforestation.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "Agricultural Co-operatives",
+   "file": "chapter-06-agricultural-co-operatives.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "Household Farming",
+   "file": "chapter-07-household-farming.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 7,
+  "lessons": 42,
+  "mcq": 105,
+  "short_questions": 56,
+  "creative_questions": 21,
+  "practice": 70,
+  "svg_spec": 42
+ }
+}

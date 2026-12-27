@@ -1,0 +1,185 @@
+{
+ "title": "Finance and Banking",
+ "class": "9-10",
+ "version": "English Version",
+ "subject": "Finance and Banking (Business Studies)",
+ "queue": 248,
+ "status": "qc",
+ "verified": false,
+ "batch": "Finance and Banking EV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১৩ অধ্যায় × ৬ lesson = ৭৮ lesson, MCQ ১৯৫, ছোট ১০৪, সৃজনশীল ৩৯, অনুশীলনী ১৩০, svg-spec ৭৮; বই qc সম্পূর্ণ ১৩/১৩ অধ্যায়, শেষ lesson-এ পুরো বই revision; English ব্যাখ্যা + বাংলা সহায়তা, BV অনুবাদ-কপি নয়; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "rehmanahmad ও bcsjobguide (NCTB 2026 EV): ১৩ অধ্যায়, Share Bond Debenture অধ্যায় ৩, Cost of Capital অধ্যায় ৭",
+  "archive.org NCTB EV পুরনো সংস্করণ: ১৩ অধ্যায়, পুরনো ক্রমে Share Bond Debenture অধ্যায় ৭"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; মোট পৃষ্ঠা সূত্রভেদ (১৪০/১৫৪)",
+  "lesson নাম/ক্রম সম্পাদকীয়"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Finance and Business Finance",
+   "file": "chapter-01-finance-and-business-finance.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "Sources of Finance",
+   "file": "chapter-02-sources-of-finance.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "Share, Bond and Debenture",
+   "file": "chapter-03-share-bond-and-debenture.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "Time Value of Money",
+   "file": "chapter-04-time-value-of-money.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "Risk and Uncertainty",
+   "file": "chapter-05-risk-and-uncertainty.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "Capital Budgeting",
+   "file": "chapter-06-capital-budgeting.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "Cost of Capital",
+   "file": "chapter-07-cost-of-capital.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 8,
+   "title": "Currency, Bank and Banking",
+   "file": "chapter-08-currency-bank-and-banking.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 9,
+   "title": "Banking Business and Types",
+   "file": "chapter-09-banking-business-and-types.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 10,
+   "title": "Commercial Banks",
+   "file": "chapter-10-commercial-banks.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 11,
+   "title": "Bank Deposit",
+   "file": "chapter-11-bank-deposit.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 12,
+   "title": "Bank and Client",
+   "file": "chapter-12-bank-and-client.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 13,
+   "title": "Central Bank",
+   "file": "chapter-13-central-bank.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 13,
+  "lessons": 78,
+  "mcq": 195,
+  "short_questions": 104,
+  "creative_questions": 39,
+  "practice": 130,
+  "svg_spec": 78
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "title": "জীববিজ্ঞান",
+ "class": "9-10",
+ "version": "Bangla Version",
+ "subject": "জীববিজ্ঞান (বিজ্ঞান বিভাগ)",
+ "queue": 231,
+ "status": "qc",
+ "verified": false,
+ "batch": "জীববিজ্ঞান BV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১৪ অধ্যায় × ৬ lesson = ৮৪ lesson, MCQ ২১০, ছোট ১১২, সৃজনশীল ৪২, অনুশীলনী ১৪০, svg-spec ৮৪; বই qc সম্পূর্ণ ১৪/১৪ অধ্যায়, শেষ lesson-এ পুরো বই revision; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "allbook.bd chapter list 2026 (14 chapters)",
+  "aiuniversitybd.com Class 9-10 Biology NCTB 2026 (14 chapters, reported pages 1-321)",
+  "NCTB 2026 textbook list (inventory verified=yes)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি, reported পৃষ্ঠায় সূত্রভেদ আছে",
+  "অধ্যায় ১২-এর নামরূপভেদ (বিবর্তন/জৈব অভিব্যক্তি)",
+  "lesson নাম/ক্রম সম্পাদকীয়"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "জীবনপাঠ",
+   "file": "chapter-01-jibonpath.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "জীবকোষ ও টিস্যু",
+   "file": "chapter-02-jibokosh-o-tissue.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "কোষ বিভাজন",
+   "file": "chapter-03-kosh-bibhajon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "জীবনীশক্তি",
+   "file": "chapter-04-jibonishokti.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "খাদ্য, পুষ্টি এবং পরিপাক",
+   "file": "chapter-05-khaddo-pushti-poripak.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "জীবে পরিবহন",
+   "file": "chapter-06-jibe-poribohon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "গ্যাসীয় বিনিময়",
+   "file": "chapter-07-gashiyo-binimoy.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 8,
+   "title": "রেচন প্রক্রিয়া",
+   "file": "chapter-08-rechon-prokriya.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 9,
+   "title": "দৃঢ়তা প্রদান ও চলন",
+   "file": "chapter-09-drirhota-prodan-o-cholon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 10,
+   "title": "সমন্বয়",
+   "file": "chapter-10-somonnoy.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 11,
+   "title": "জীবের প্রজনন",
+   "file": "chapter-11-jiber-projonon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 12,
+   "title": "জীবের বংশগতি ও বিবর্তন",
+   "file": "chapter-12-bongshogoti-o-biborton.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 13,
+   "title": "জীবের পরিবেশ",
+   "file": "chapter-13-jiber-poribesh.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 14,
+   "title": "জীবপ্রযুক্তি",
+   "file": "chapter-14-jiboprojukti.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 14,
+  "lessons": 84,
+  "mcq": 210,
+  "short_questions": 112,
+  "creative_questions": 42,
+  "practice": 140,
+  "svg_spec": 84
+ }
+}

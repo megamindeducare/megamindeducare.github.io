@@ -1,0 +1,172 @@
+{
+ "title": "Accounting",
+ "class": "9-10",
+ "version": "English Version",
+ "subject": "Accounting (Business Studies)",
+ "queue": 246,
+ "status": "qc",
+ "verified": false,
+ "batch": "Accounting EV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১২ অধ্যায় × ৬ lesson = ৭২ lesson, MCQ ১৮০, ছোট ৯৬, সৃজনশীল ৩৬, অনুশীলনী ১২০, svg-spec ৭২; বই qc সম্পূর্ণ ১২/১২ অধ্যায়, শেষ lesson-এ পুরো বই revision; English ব্যাখ্যা + বাংলা সহায়তা, BV অনুবাদ-কপি নয়; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "students.bd, aiuniversitybd (NCTB 2026), allbook.bd, talimit, oriole, boisomogro — BV সূচিতে ১২ অধ্যায় নাম/ক্রম মিলেছে, EV একই কাঠামো"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; মোট পৃষ্ঠা সূত্রভেদ (২১৬/২২৪)",
+  "lesson নাম/ক্রম সম্পাদকীয়"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Introduction to Accounting",
+   "file": "chapter-01-introduction-to-accounting.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "Transactions",
+   "file": "chapter-02-transactions.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "Double Entry System",
+   "file": "chapter-03-double-entry-system.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "Capital and Revenue Transactions",
+   "file": "chapter-04-capital-and-revenue-transactions.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "Accounts",
+   "file": "chapter-05-accounts.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "Journal",
+   "file": "chapter-06-journal.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "Ledger",
+   "file": "chapter-07-ledger.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 8,
+   "title": "Cash Book",
+   "file": "chapter-08-cash-book.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 9,
+   "title": "Trial Balance",
+   "file": "chapter-09-trial-balance.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 10,
+   "title": "Financial Statements",
+   "file": "chapter-10-financial-statements.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 11,
+   "title": "Cost Price, Production Cost and Selling Price of Products",
+   "file": "chapter-11-cost-and-selling-price.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 12,
+   "title": "Accounting for Family and Self-employment Enterprises",
+   "file": "chapter-12-family-and-self-employment-accounting.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 12,
+  "lessons": 72,
+  "mcq": 180,
+  "short_questions": 96,
+  "creative_questions": 36,
+  "practice": 120,
+  "svg_spec": 72
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "title": "Hindu Religion Studies",
+ "class": "9-10",
+ "version": "English Version",
+ "subject": "Religion and Moral Education (Hindu)",
+ "queue": 254,
+ "status": "qc",
+ "verified": false,
+ "batch": "Hindu Religion Studies EV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১০ অধ্যায় × ৬ lesson = ৬০ lesson, MCQ ১৫০, ছোট ৮০, সৃজনশীল ৩০, অনুশীলনী ১০০, svg-spec ৬০; বই qc সম্পূর্ণ ১০/১০ অধ্যায়, শেষ lesson-এ পুরো বই revision; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "bcsjobguide Hindu Religion Studies Classes Nine and Ten (English Version) সূচি (১০ অধ্যায়)",
+  "archive.org NCTB Hindu Religion and Moral Education Classes Nine-Ten EV contents (১০ অধ্যায়, reported পৃ.১–১২৮)",
+  "rehmanahmad Hindu Religion Studies EV Class 9-10 (১১ অধ্যায় variant, reported ১৫০ পৃষ্ঠা)",
+  "NCTB inventory master-inventory.csv Class 9-10 EV Hindu Religion Studies (verified, আলাদা EV সংস্করণ)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; কিছু সূত্রে ১১ অধ্যায়ের ভিন্ন বিভাজন (rehmanahmad) — অধিকাংশ সূত্রের ১০ অধ্যায় নেওয়া হয়েছে",
+  "lesson নাম/ক্রম সম্পাদকীয়",
+  "শ্লোক/মন্ত্র paraphrase অর্থে, নম্বর বা হুবহু উদ্ধৃতি দেওয়া হয়নি",
+  "উপাখ্যান/জীবনচরিতের সূক্ষ্ম ঘটনাক্রম ও সাল অনিশ্চিত জায়গায় unverified"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Creator and Creation",
+   "file": "chapter-01-creator-and-creation.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "Faith, Origin and Manifestation of Hinduism",
+   "file": "chapter-02-faith-origin-manifestation.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "Religious Customs and Ceremonies",
+   "file": "chapter-03-religious-customs-ceremonies.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "Sangskars in Hinduism",
+   "file": "chapter-04-sangskars-in-hinduism.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "Deities and Puja",
+   "file": "chapter-05-deities-and-puja.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "Yogasadhana",
+   "file": "chapter-06-yogasadhana.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "Moral Education in Religious Books",
+   "file": "chapter-07-moral-education-religious-books.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 8,
+   "title": "Religious Episodes and Moral Education",
+   "file": "chapter-08-religious-episodes-moral-education.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 9,
+   "title": "Dharma Path and Ideal Life",
+   "file": "chapter-09-dharma-path-ideal-life.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 10,
+   "title": "Avatar and the Story of Ideal Life",
+   "file": "chapter-10-avatar-story-of-ideal-life.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 10,
+  "lessons": 60,
+  "mcq": 150,
+  "short_questions": 80,
+  "creative_questions": 30,
+  "practice": 100,
+  "svg_spec": 60
+ }
+}

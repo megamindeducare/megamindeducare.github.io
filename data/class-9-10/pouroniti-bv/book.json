@@ -1,0 +1,153 @@
+{
+ "title": "পৌরনীতি ও নাগরিকতা",
+ "class": "9-10",
+ "version": "Bangla Version",
+ "subject": "পৌরনীতি ও নাগরিকতা (মানবিক বিভাগ)",
+ "queue": 243,
+ "status": "qc",
+ "verified": false,
+ "batch": "পৌরনীতি ও নাগরিকতা BV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১০ অধ্যায় × ৬ lesson = ৬০ lesson, MCQ ১৫০, ছোট ৮০, সৃজনশীল ৩০, অনুশীলনী ১০০, svg-spec ৬০; বই qc সম্পূর্ণ ১০/১০ অধ্যায়, শেষ lesson-এ পুরো বই revision; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "allbook.bd Class 9-10 Civics guide 2026 (10 chapters)",
+  "talimit.net SSC Civics guide 2026 (10 chapters)",
+  "aiuniversitybd Class 9-10 Civics NCTB 2026 (10 chapters, reported pages)",
+  "rehmanahmad chapter guide 2026 (10 chapters, reported 134 pages, pp.1-127)",
+  "boisomogro Civics and Citizenship Class 9-10 2026 (10 chapters)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; মোট পৃষ্ঠা reported ১৩৪/১৩৬, পাঠ্য অংশ reported পৃ.১–১২৭, অধ্যায় ১০ শেষ পৃষ্ঠা ১২৭/১২৯ সূত্রভেদ",
+  "lesson নাম/ক্রম সম্পাদকীয়",
+  "আইনি/সাংবিধানিক সংখ্যা, আসন ও মেয়াদের খুঁটিনাটি সাধারণভাবে লেখা, ছাপা বইয়ের সঙ্গে মেলানো বাকি",
+  "একটি সূত্রে (oriole) অধ্যায় নাম/ক্রম ভিন্ন — অধিকাংশ সূত্রের ক্রম নেওয়া হয়েছে"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "পৌরনীতি ও নাগরিকতা",
+   "file": "chapter-01-pouroniti-o-nagorikota.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "নাগরিক ও নাগরিকতা",
+   "file": "chapter-02-nagorik-o-nagorikota.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "আইন, স্বাধীনতা ও সাম্য",
+   "file": "chapter-03-ain-swadhinota-o-sammo.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "রাষ্ট্র ও সরকার ব্যবস্থা",
+   "file": "chapter-04-rashtro-o-sorkar-byabostha.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "সংবিধান",
+   "file": "chapter-05-songbidhan.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "বাংলাদেশের সরকার ব্যবস্থা",
+   "file": "chapter-06-bangladesher-sorkar-byabostha.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "গণতন্ত্রে রাজনৈতিক দল ও নির্বাচন ব্যবস্থা",
+   "file": "chapter-07-rajnoitik-dol-o-nirbachon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 8,
+   "title": "বাংলাদেশের স্থানীয় সরকার ব্যবস্থা",
+   "file": "chapter-08-sthanio-sorkar-byabostha.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 9,
+   "title": "নাগরিক সমস্যা ও আমাদের করণীয়",
+   "file": "chapter-09-nagorik-somosya-o-koronio.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 10,
+   "title": "বাংলাদেশ ও আন্তর্জাতিক সংগঠন",
+   "file": "chapter-10-bangladesh-o-antarjatik-songothon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "lessons": 60,
+  "mcq": 150,
+  "short_questions": 80,
+  "creative_questions": 30,
+  "practice": 100,
+  "svg_spec": 60
+ }
+}

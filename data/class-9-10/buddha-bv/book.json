@@ -1,0 +1,163 @@
+{
+ "title": "বৌদ্ধধর্ম শিক্ষা",
+ "class": "9-10",
+ "version": "Bangla Version",
+ "subject": "ধর্ম ও নৈতিক শিক্ষা (বৌদ্ধ)",
+ "queue": 255,
+ "status": "qc",
+ "verified": false,
+ "batch": "বৌদ্ধধর্ম শিক্ষা BV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১১ অধ্যায় × ৬ lesson = ৬৬ lesson, MCQ ১৬৫, ছোট ৮৮, সৃজনশীল ৩৩, অনুশীলনী ১১০, svg-spec ৬৬; বই qc সম্পূর্ণ ১১/১১ অধ্যায়, শেষ lesson-এ পুরো বই revision; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "boisomogro বৌদ্ধধর্ম শিক্ষা নবম দশম শ্রেণি 2026 (১১ অধ্যায়, reported পৃ.১–১৫০)",
+  "allbook.bd Class 9-10 Buddhist Religion 2026 সূচি (১১ অধ্যায়)",
+  "nctbguide বৌদ্ধধর্ম শিক্ষা নবম-দশম (১১ অধ্যায়)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; পুরনো সংস্করণে ১২ অধ্যায় (বৌদ্ধধর্মের ইতিহাস আলাদা, archive.org) — ২০২৬-এর ১১ অধ্যায় নেওয়া হয়েছে",
+  "lesson নাম/ক্রম সম্পাদকীয়",
+  "গাথা/সূত্র paraphrase অর্থে, নম্বর বা হুবহু উদ্ধৃতি দেওয়া হয়নি",
+  "সঙ্গীতি/চরিতমালার সাল ও সূক্ষ্ম ঘটনাক্রম অনিশ্চিত জায়গায় unverified"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "গৌতম বুদ্ধের জীবন ও শিক্ষা",
+   "file": "chapter-01-goutom-buddho-jibon-shikkha.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "বুদ্ধ ও বোধিসত্ত্ব",
+   "file": "chapter-02-buddho-bodhisotto.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "ত্রিপিটক",
+   "file": "chapter-03-tripitok.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "সূত্র ও নীতিগাথা",
+   "file": "chapter-04-sutro-nitigatha.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "বৌদ্ধ কর্মবাদ",
+   "file": "chapter-05-kormobad.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "অট্ঠকথা",
+   "file": "chapter-06-otthokotha.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "নির্বাণ",
+   "file": "chapter-07-nirban.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 8,
+   "title": "সঙ্গীতি",
+   "file": "chapter-08-songiti.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 9,
+   "title": "জাতক",
+   "file": "chapter-09-jatok.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 10,
+   "title": "চরিতমালা",
+   "file": "chapter-10-choritmala.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 11,
+   "title": "বৌদ্ধ ভিক্ষু ও গৃহীদের নিত্যকর্ম ও অনুশাসন",
+   "file": "chapter-11-nityokormo-onushashon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "lessons": 66,
+  "mcq": 165,
+  "short_questions": 88,
+  "creative_questions": 33,
+  "practice": 110,
+  "svg_spec": 66
+ }
+}

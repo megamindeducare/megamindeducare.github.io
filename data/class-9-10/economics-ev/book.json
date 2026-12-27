@@ -1,0 +1,149 @@
+{
+ "title": "Economics",
+ "class": "9-10",
+ "version": "English Version",
+ "subject": "Economics (Humanities Group)",
+ "queue": 238,
+ "status": "qc",
+ "verified": false,
+ "batch": "Economics EV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১০ অধ্যায় × ৬ lesson = ৬০ lesson, MCQ ১৫০, ছোট ৮০, সৃজনশীল ৩০, অনুশীলনী ১০০, svg-spec ৬০; বই qc সম্পূর্ণ ১০/১০ অধ্যায়, শেষ lesson-এ পুরো বই revision; English ব্যাখ্যা + বাংলা সহায়তা, BV অনুবাদ-কপি নয়, উদাহরণ/সংখ্যা আলাদা; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "archive.org NCTB Economics Classes Nine-Ten contents (10 chapters, reported pages 1-173)",
+  "rehmanahmad.com Economics English Version NCTB 2026 chapter guide (10 chapters, reported 178 pages)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; মোট পৃষ্ঠা নিয়ে সূত্রভেদ (173/178)",
+  "lesson নাম/ক্রম সম্পাদকীয়"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Introduction to Economics",
+   "file": "chapter-01-introduction-to-economics.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "The Important Ideas of Economics",
+   "file": "chapter-02-important-ideas-of-economics.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "Utility, Demand, Supply, and Equilibrium",
+   "file": "chapter-03-utility-demand-supply-equilibrium.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "Production and Organization",
+   "file": "chapter-04-production-and-organization.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "Market",
+   "file": "chapter-05-market.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "National Income and Its Measurement",
+   "file": "chapter-06-national-income-and-its-measurement.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "Money and Banking System",
+   "file": "chapter-07-money-and-banking-system.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 8,
+   "title": "The Economy of Bangladesh",
+   "file": "chapter-08-economy-of-bangladesh.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 9,
+   "title": "Important Economic Issues in Bangladesh",
+   "file": "chapter-09-important-economic-issues-in-bangladesh.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 10,
+   "title": "The Public Finance of Bangladesh Government",
+   "file": "chapter-10-public-finance-of-bangladesh-government.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 10,
+  "lessons": 60,
+  "mcq": 150,
+  "short_questions": 80,
+  "creative_questions": 30,
+  "practice": 100,
+  "svg_spec": 60
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "title": "Geography and Environment",
+ "class": "9-10",
+ "version": "English Version",
+ "subject": "Geography and Environment (Humanities Group)",
+ "queue": 236,
+ "status": "qc",
+ "verified": false,
+ "batch": "Geography and Environment EV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১৫ অধ্যায় × ৬ lesson = ৯০ lesson, MCQ ২২৫, ছোট ১২০, সৃজনশীল ৪৫, অনুশীলনী ১৫০, svg-spec ৯০; বই qc সম্পূর্ণ ১৫/১৫ অধ্যায়, শেষ lesson-এ পুরো বই revision; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "rehmanahmad.com Geography and Environment English Version NCTB 2026 chapter guide (15 chapters, reported pages 1-242, 248 pages)",
+  "bcsjobguide.com Geography and Environment Classes Nine and Ten English Version chapter list (15 chapters)",
+  "archive.org NCTB Geography and Environment Class Nine-Ten contents (older edition 14 chapters, reported pages)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; মোট পৃষ্ঠা reported 248",
+  "পুরনো সংস্করণে ১৪ অধ্যায় ছিল (SDG অধ্যায় পরে যুক্ত)",
+  "lesson নাম/ক্রম সম্পাদকীয়"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Geography and Environment",
+   "file": "chapter-01-geography-and-environment.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "The Universe and Our Earth",
+   "file": "chapter-02-universe-and-our-earth.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "Map Reading and Its Uses",
+   "file": "chapter-03-map-reading-and-its-uses.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "Internal and External Structure of the Earth",
+   "file": "chapter-04-structure-of-the-earth.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "Atmosphere",
+   "file": "chapter-05-atmosphere.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "Hydrosphere",
+   "file": "chapter-06-hydrosphere.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "Population",
+   "file": "chapter-07-population.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 8,
+   "title": "Human Settlements",
+   "file": "chapter-08-human-settlements.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 9,
+   "title": "Resources and Economic Activities",
+   "file": "chapter-09-resources-and-economic-activities.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 10,
+   "title": "Geographical Description of Bangladesh",
+   "file": "chapter-10-geographical-description-of-bangladesh.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 11,
+   "title": "Resources and Industries of Bangladesh",
+   "file": "chapter-11-resources-and-industries-of-bangladesh.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 12,
+   "title": "Transport System and Trade of Bangladesh",
+   "file": "chapter-12-transport-and-trade-of-bangladesh.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 13,
+   "title": "Development Activities of Bangladesh and Environmental Balance",
+   "file": "chapter-13-development-and-environmental-balance.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 14,
+   "title": "Natural Disaster of Bangladesh",
+   "file": "chapter-14-natural-disaster-of-bangladesh.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 15,
+   "title": "Sustainable Development Goals (SDG)",
+   "file": "chapter-15-sustainable-development-goals.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 15,
+  "lessons": 90,
+  "mcq": 225,
+  "short_questions": 120,
+  "creative_questions": 45,
+  "practice": 150,
+  "svg_spec": 90
+ }
+}

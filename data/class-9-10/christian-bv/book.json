@@ -1,0 +1,212 @@
+{
+ "title": "খ্রীষ্টধর্ম শিক্ষা",
+ "class": "9-10",
+ "version": "Bangla Version",
+ "subject": "ধর্ম ও নৈতিক শিক্ষা (খ্রিষ্টান)",
+ "queue": 257,
+ "status": "qc",
+ "verified": false,
+ "batch": "খ্রীষ্টধর্ম শিক্ষা BV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১৫ অধ্যায় × ৬ lesson = ৯০ lesson, MCQ ২২৫, ছোট ১২০, সৃজনশীল ৪৫, অনুশীলনী ১৫০, svg-spec ৯০; বই qc সম্পূর্ণ ১৫/১৫ অধ্যায়, শেষ lesson-এ পুরো বই revision; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "accessiblebookbd খ্রীষ্টধর্ম ও নৈতিক শিক্ষা নবম-দশম সূচি (১৫ অধ্যায়)",
+  "allbook.bd Class 9-10 Christian Religion 2026 সূচি (১৫ অধ্যায়)",
+  "archive.org NCTB Christian Religion and Moral Education Classes Nine-Ten contents (15 chapters)",
+  "boisomogro খ্রীষ্টধর্ম শিক্ষা নবম দশম 2026 (১৫ অধ্যায়, reported ১৪৯ পৃষ্ঠা)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; অধ্যায় ৮-এর নামরূপভেদ (আহ্বানলাভ/জীবনাহ্বান) ও অধ্যায় ১০-এর নামরূপভেদ (নিরাময়/আরোগ্য) সূত্রভেদে আছে",
+  "lesson নাম/ক্রম সম্পাদকীয়",
+  "বাইবেলের ভাব paraphrase অর্থে, পদ নম্বর বা হুবহু উদ্ধৃতি দেওয়া হয়নি"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "মুক্তির পথে আহ্বান",
+   "file": "chapter-01-muktir-pothe-ahoban.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "স্বাধীনতা ও আমি",
+   "file": "chapter-02-shadhinota-o-ami.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "আমার স্বাধীনতা ও সমাজ",
+   "file": "chapter-03-amar-shadhinota-o-shomaj.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "স্বাধীনতায় বেড়ে ওঠা",
+   "file": "chapter-04-shadhinotay-bere-otha.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "স্বাধীনতা ও বাধ্যতা",
+   "file": "chapter-05-shadhinota-o-baddhota.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "বিশ্বস্ত বন্ধু",
+   "file": "chapter-06-bishosto-bondhu.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "পুরুষ ও নারী",
+   "file": "chapter-07-purush-o-nari.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 8,
+   "title": "স্বাধীনতা ও আহ্বানলাভ",
+   "file": "chapter-08-shadhinota-o-ahobanlabh.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 9,
+   "title": "পিতার সম্মুখে",
+   "file": "chapter-09-pitar-shommukhe.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 10,
+   "title": "অসুস্থ বিশ্বের নিরাময়",
+   "file": "chapter-10-oshustho-bisher-niramoy.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 11,
+   "title": "বিবেকের নীরব কণ্ঠস্বর",
+   "file": "chapter-11-bibeker-nirob-konthoshor.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 12,
+   "title": "হৃদয়ের তীব্র যন্ত্রণা",
+   "file": "chapter-12-hridoyer-tibro-jontrona.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 13,
+   "title": "সহিংসতা ও শান্তি",
+   "file": "chapter-13-shohingshota-o-shanti.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 14,
+   "title": "পরিবর্তিত বিশ্ব চাই",
+   "file": "chapter-14-poribortito-bisho-chai.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 15,
+   "title": "আমাদের মুক্তির পথ",
+   "file": "chapter-15-amader-muktir-poth.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 15,
+  "lessons": 90,
+  "mcq": 225,
+  "short": 120,
+  "creative": 45,
+  "exercise": 150,
+  "svg_spec": 90
+ }
+}

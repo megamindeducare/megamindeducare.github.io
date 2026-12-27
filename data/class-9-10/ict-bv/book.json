@@ -1,0 +1,101 @@
+{
+ "title": "তথ্য ও যোগাযোগ প্রযুক্তি",
+ "class": "9-10",
+ "version": "Bangla Version",
+ "subject": "তথ্য ও যোগাযোগ প্রযুক্তি",
+ "queue": 221,
+ "status": "qc",
+ "verified": false,
+ "batch": "তথ্য ও যোগাযোগ প্রযুক্তি BV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ৬ অধ্যায় × ৬ lesson = ৩৬ lesson, MCQ ৯০, ছোট ৪৮, সৃজনশীল ১৮, অনুশীলনী ৬০, svg-spec ৩৬; বই qc সম্পূর্ণ ৬/৬ অধ্যায়, শেষ lesson-এ পুরো বই revision; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "rehmanahmad chapter guide 2026 (6 chapters, 140 pages reported; ch2 p.15, ch4 p.52, ch6 p.110)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি",
+  "পুরনো সংস্করণে অধ্যায় ২/৩/৬-এর নাম ভিন্ন (কম্পিউটার ও ব্যবহারকারীর নিরাপত্তা / আমার শিক্ষায় ইন্টারনেট / ডেটাবেজ-এর ব্যবহার) — সংস্করণ-ভেদ প্রতি ফাইলে নোট করা",
+  "lesson নাম/ক্রম সম্পাদকীয়"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "তথ্য ও যোগাযোগ প্রযুক্তি ও আমাদের বাংলাদেশ",
+   "file": "chapter-01-ict-o-amader-bangladesh.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "কম্পিউটার রক্ষণাবেক্ষণ ও সাইবার নিরাপত্তা",
+   "file": "chapter-02-computer-rokkhonabekkhon-o-cyber-nirapotta.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "ইন্টারনেট ও ওয়েব পরিচিতি",
+   "file": "chapter-03-internet-o-web-porichiti.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "আমার লেখালেখি ও হিসাব",
+   "file": "chapter-04-amar-lekhalekhi-o-hisab.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "মাল্টিমিডিয়া ও গ্রাফিক্স",
+   "file": "chapter-05-multimedia-o-graphics.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "প্রোগ্রামিংয়ের মাধ্যমে সমস্যার সমাধান",
+   "file": "chapter-06-programming-er-maddhome-somossar-somadhan.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 6,
+  "lessons": 36,
+  "mcq": 90,
+  "short_questions": 48,
+  "creative_questions": 18,
+  "practice": 60,
+  "svg_spec": 36
+ }
+}

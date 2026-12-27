@@ -1,0 +1,199 @@
+{
+  "title": "Higher Mathematics",
+  "class": "9-10",
+  "version": "English Version",
+  "subject": "Higher Mathematics (Science Group)",
+  "queue": 234,
+  "status": "qc",
+  "verified": false,
+  "batch": "Higher Mathematics EV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১৪ অধ্যায় × ৬ lesson = ৮৪ lesson, MCQ ২১০, ছোট ১১২, সৃজনশীল ৪২, অনুশীলনী ১৪০, svg-spec ৮৪; বই qc সম্পূর্ণ ১৪/১৪ অধ্যায়, শেষ lesson-এ পুরো বই revision; English ব্যাখ্যা + বাংলা সহায়তা, BV অনুবাদ-কপি নয়; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+  "sources": [
+    "NCTB Higher Mathematics Classes Nine-Ten English Version contents (14 chapters: Set and Function p.1 ... Probability; porageducation NCTB PDF contents)",
+    "archive.org NCTB Higher Mathematics EV full text contents (14 chapters, Probability p.326)",
+    "rehmanahmad.com Class 9 Higher Mathematics English Version chapter guide (14 chapters, 354 pages reported)"
+  ],
+  "unverified": [
+    "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; সূত্রভেদে অধ্যায় শুরুর পৃষ্ঠা ভিন্ন (পুরনো/নতুন সংস্করণ), মোট পৃষ্ঠা reported ৩৫৪",
+    "অধ্যায় নামরূপভেদ: Set and Function/Sets and Functions, Planar Vector/Vectors in a Plane",
+    "lesson নাম/ক্রম সম্পাদকীয়"
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Set and Function",
+      "file": "chapter-01-set-and-function.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "svg_spec": 6,
+      "status": "qc"
+    },
+    {
+      "number": 2,
+      "title": "Algebraic Expression",
+      "file": "chapter-02-algebraic-expression.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "svg_spec": 6,
+      "status": "qc"
+    },
+    {
+      "number": 3,
+      "title": "Geometry",
+      "file": "chapter-03-geometry.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "svg_spec": 6,
+      "status": "qc"
+    },
+    {
+      "number": 4,
+      "title": "Geometric Constructions",
+      "file": "chapter-04-geometric-constructions.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "svg_spec": 6,
+      "status": "qc"
+    },
+    {
+      "number": 5,
+      "title": "Equation",
+      "file": "chapter-05-equation.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "svg_spec": 6,
+      "status": "qc"
+    },
+    {
+      "number": 6,
+      "title": "Inequality",
+      "file": "chapter-06-inequality.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "svg_spec": 6,
+      "status": "qc"
+    },
+    {
+      "number": 7,
+      "title": "Infinite Series",
+      "file": "chapter-07-infinite-series.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "svg_spec": 6,
+      "status": "qc"
+    },
+    {
+      "number": 8,
+      "title": "Trigonometry",
+      "file": "chapter-08-trigonometry.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "svg_spec": 6,
+      "status": "qc"
+    },
+    {
+      "number": 9,
+      "title": "Exponential and Logarithmic Function",
+      "file": "chapter-09-exponential-logarithmic-function.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "svg_spec": 6,
+      "status": "qc"
+    },
+    {
+      "number": 10,
+      "title": "Binomial Expansion",
+      "file": "chapter-10-binomial-expansion.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "svg_spec": 6,
+      "status": "qc"
+    },
+    {
+      "number": 11,
+      "title": "Coordinate Geometry",
+      "file": "chapter-11-coordinate-geometry.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "svg_spec": 6,
+      "status": "qc"
+    },
+    {
+      "number": 12,
+      "title": "Planar Vector",
+      "file": "chapter-12-planar-vector.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "svg_spec": 6,
+      "status": "qc"
+    },
+    {
+      "number": 13,
+      "title": "Solid Geometry",
+      "file": "chapter-13-solid-geometry.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "svg_spec": 6,
+      "status": "qc"
+    },
+    {
+      "number": 14,
+      "title": "Probability",
+      "file": "chapter-14-probability.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "svg_spec": 6,
+      "status": "qc"
+    }
+  ],
+  "totals": {
+    "chapters": 14,
+    "lessons": 84,
+    "mcq": 210,
+    "short_questions": 112,
+    "creative_questions": 42,
+    "practice": 140,
+    "svg_spec": 84
+  }
+}

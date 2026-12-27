@@ -1,0 +1,213 @@
+{
+ "title": "বাংলাদেশ ও বিশ্বপরিচয়",
+ "class": "9-10",
+ "version": "Bangla Version",
+ "subject": "বাংলাদেশ ও বিশ্বপরিচয়",
+ "queue": 261,
+ "status": "qc",
+ "verified": false,
+ "batch": "বাংলাদেশ ও বিশ্বপরিচয় BV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১৫ অধ্যায় × ৬ lesson = ৯০ lesson, MCQ ২২৫, ছোট ১২০, সৃজনশীল ৪৫, অনুশীলনী ১৫০, svg-spec ৯০; বই qc সম্পূর্ণ ১৫/১৫ অধ্যায়, শেষ lesson-এ পুরো বই revision; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "aiuniversitybd Class 9-10 বাংলাদেশ ও বিশ্বপরিচয় NCTB 2026 সূচি (১৫ অধ্যায়, reported পৃ.১–২০০)",
+  "allbook.bd Class 9-10 BGS সূচি (১৫ অধ্যায়)",
+  "enashikkha BGS Guide Class 9-10 সূচি (১৫ অধ্যায়)",
+  "rehmanahmad Bangladesh and Global Studies Class 9 NCTB BV (১৫ অধ্যায়, reported ২০৬ পৃষ্ঠা)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; মোট পৃষ্ঠা নিয়ে সূত্রভেদ (২০০/২০৬/২০৮)",
+  "পুরনো সংস্করণে SDG অধ্যায়সহ ১৬ অধ্যায় ছিল; ২০২৬ সূচিতে ১৫ অধ্যায় নেওয়া হয়েছে",
+  "lesson নাম/ক্রম সম্পাদকীয়",
+  "পরিসংখ্যান/বর্তমান পদাধিকারীর নাম দেওয়া হয়নি"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "পূর্ব বাংলার আন্দোলন ও জাতীয়তাবাদের উত্থান (১৯৪৭–১৯৭০)",
+   "file": "chapter-01-purbo-bangla-andolon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "বাংলাদেশের স্বাধীনতা",
+   "file": "chapter-02-bangladesher-shadhinota.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "সৌরজগৎ ও ভূমণ্ডল",
+   "file": "chapter-03-sourjogot-o-bhumondol.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "বাংলাদেশের ভূপ্রকৃতি ও জলবায়ু",
+   "file": "chapter-04-bhuprokriti-o-jolbayu.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "বাংলাদেশের নদ-নদী ও প্রাকৃতিক সম্পদ",
+   "file": "chapter-05-nod-nodi-o-sompod.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "রাষ্ট্র, নাগরিকতা ও আইন",
+   "file": "chapter-06-rastro-nagorikota-o-ain.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "বাংলাদেশ সরকারের বিভিন্ন অঙ্গ ও প্রশাসন ব্যবস্থা",
+   "file": "chapter-07-sorkarer-ongo-o-proshashon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 8,
+   "title": "বাংলাদেশের গণতন্ত্র ও নির্বাচন ব্যবস্থা",
+   "file": "chapter-08-gonotontro-o-nirbachon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 9,
+   "title": "জাতিসংঘ ও বাংলাদেশ",
+   "file": "chapter-09-jatishingho-o-bangladesh.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 10,
+   "title": "জাতীয় সম্পদ ও অর্থনৈতিক ব্যবস্থা",
+   "file": "chapter-10-jatiyo-sompod-o-orthonoitik-babostha.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 11,
+   "title": "অর্থনৈতিক নির্দেশকসমূহ ও বাংলাদেশের অর্থনীতির প্রকৃতি",
+   "file": "chapter-11-orthonoitik-nirdeshok.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 12,
+   "title": "বাংলাদেশ সরকারের অর্থ ও ব্যাংক ব্যবস্থা",
+   "file": "chapter-12-sorkarer-ortho-o-bank.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 13,
+   "title": "বাংলাদেশের পরিবার কাঠামো ও সামাজিকীকরণ",
+   "file": "chapter-13-poribar-kathamo-o-samajikikoron.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 14,
+   "title": "বাংলাদেশের সামাজিক পরিবর্তন",
+   "file": "chapter-14-samajik-poriborton.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 15,
+   "title": "বাংলাদেশের সামাজিক সমস্যা ও প্রতিকার",
+   "file": "chapter-15-samajik-somossa-o-protikar.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 15,
+  "lessons": 90,
+  "mcq": 225,
+  "short": 120,
+  "creative": 45,
+  "exercise": 150,
+  "svg_spec": 90
+ }
+}

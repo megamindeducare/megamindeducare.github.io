@@ -1,0 +1,152 @@
+{
+ "title": "Physical Education, Health Science and Sports",
+ "class": "9-10",
+ "version": "English Version",
+ "group": "Common",
+ "subject": "Physical Education, Health Science and Sports",
+ "queue": 268,
+ "status": "qc",
+ "verified": false,
+ "batch": "Physical Education EV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১০ অধ্যায় × ৬ lesson = ৬০ lesson, MCQ ১৫০, ছোট ৮০, সৃজনশীল ৩০, অনুশীলনী ১০০, svg-spec ৬০; বই qc সম্পূর্ণ ১০/১০ অধ্যায়, শেষ lesson-এ পুরো বই revision; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "archive.org NCTB Physical Education Health Science and Sports Classes Nine-Ten contents (১০ অধ্যায়)",
+  "rehmanahmad NCTB 2026 English Version chapter guide (১০ অধ্যায়, reported পৃ.1-180, মোট 186)",
+  "master inventory NCTB 2026 (queue #268)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; reported মোট 186, অধ্যায় পৃষ্ঠা reported",
+  "অধ্যায় ৬/৭ পৃষ্ঠা পুরনো সংস্করণে ভিন্ন (58-74, 75-92)",
+  "lesson নাম/ক্রম সম্পাদকীয়",
+  "খেলার নির্দিষ্ট মাপ/সময় সাধারণভাবে, official rules যাচাইয়ের নোট"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Physical Education for Healthy Life",
+   "file": "chapter-01-physical-education-for-healthy-life.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "Physical Fitness",
+   "file": "chapter-02-physical-fitness.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "Mental Health and Fatigue",
+   "file": "chapter-03-mental-health-and-fatigue.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "Health Science and Health Service",
+   "file": "chapter-04-health-science-and-health-service.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "Nutrition for Health",
+   "file": "chapter-05-nutrition-for-health.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "Drug Addiction and AIDS",
+   "file": "chapter-06-drug-addiction-and-aids.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "Puberty and Reproductive Health",
+   "file": "chapter-07-puberty-and-reproductive-health.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 8,
+   "title": "Team Game",
+   "file": "chapter-08-team-game.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 9,
+   "title": "Athletics and Swimming",
+   "file": "chapter-09-athletics-and-swimming.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 10,
+   "title": "The Accidents during Games",
+   "file": "chapter-10-accidents-during-games.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "lessons": 60,
+  "mcq": 150,
+  "short": 80,
+  "creative": 30,
+  "exercise": 100,
+  "svg_spec": 60
+ }
+}

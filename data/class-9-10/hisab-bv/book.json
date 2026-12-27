@@ -1,0 +1,178 @@
+{
+ "title": "হিসাববিজ্ঞান",
+ "class": "9-10",
+ "version": "Bangla Version",
+ "subject": "হিসাববিজ্ঞান (ব্যবসায় শিক্ষা বিভাগ)",
+ "queue": 245,
+ "status": "qc",
+ "verified": false,
+ "batch": "হিসাববিজ্ঞান BV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১২ অধ্যায় × ৬ lesson = ৭২ lesson, MCQ ১৮০, ছোট ৯৬, সৃজনশীল ৩৬, অনুশীলনী ১২০, svg-spec ৭২; বই qc সম্পূর্ণ ১২/১২ অধ্যায়, শেষ lesson-এ পুরো বই revision; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "students.bd Class 9-10 হিসাববিজ্ঞান (১২ অধ্যায়, reported ২২৪ পৃষ্ঠা)",
+  "aiuniversitybd Class 9-10 Accounting NCTB 2026 (১২ অধ্যায়, reported পৃ.১–২১৭)",
+  "allbook.bd Class 9-10 Accounting guide 2026 (১২ অধ্যায়)",
+  "talimit.net SSC Accounting guide 2026 (১২ অধ্যায়)",
+  "oriole Class 9-10 (হিসাববিজ্ঞান ১২ অধ্যায়)",
+  "boisomogro Accounting Class 9-10 2026 (১২ অধ্যায়, reported ২১৬ পৃষ্ঠা)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; মোট পৃষ্ঠা reported ২১৬/২২৪ সূত্রভেদ, অধ্যায়ভিত্তিক পৃষ্ঠা aiuniversitybd reported",
+  "lesson নাম/ক্রম সম্পাদকীয়",
+  "সব সংখ্যা কাল্পনিক practice উদাহরণ, হিসাব যাচাই করা"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "হিসাববিজ্ঞান পরিচিতি",
+   "file": "chapter-01-hisabbijnan-porichiti.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "লেনদেন",
+   "file": "chapter-02-lenden.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "দু তরফা দাখিলা পদ্ধতি",
+   "file": "chapter-03-dutorofa-dakhila.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "মূলধন ও মুনাফা জাতীয় লেনদেন",
+   "file": "chapter-04-muldhon-munafa.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "হিসাব",
+   "file": "chapter-05-hisab.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "জাবেদা",
+   "file": "chapter-06-jabeda.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "খতিয়ান",
+   "file": "chapter-07-khotian.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 8,
+   "title": "নগদান বই",
+   "file": "chapter-08-nogodan-boi.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 9,
+   "title": "রেওয়ামিল",
+   "file": "chapter-09-reoamil.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 10,
+   "title": "আর্থিক বিবরণী",
+   "file": "chapter-10-arthik-biboroni.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 11,
+   "title": "পণ্যের ক্রয়মূল্য, উৎপাদন ব্যয় ও বিক্রয়মূল্য",
+   "file": "chapter-11-kroymullo-utpadon-byay.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 12,
+   "title": "পারিবারিক ও আত্মকর্মসংস্থানমূলক উদ্যোগের হিসাব",
+   "file": "chapter-12-paribarik-uddog.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 12,
+  "lessons": 72,
+  "mcq": 180,
+  "short_questions": 96,
+  "creative_questions": 36,
+  "practice": 120,
+  "svg_spec": 72
+ }
+}

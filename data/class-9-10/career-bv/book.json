@@ -1,0 +1,80 @@
+{
+ "title": "ক্যারিয়ার শিক্ষা",
+ "class": "9-10",
+ "version": "Bangla Version",
+ "subject": "ক্যারিয়ার শিক্ষা",
+ "queue": 259,
+ "status": "qc",
+ "verified": false,
+ "batch": "ক্যারিয়ার শিক্ষা BV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ৪ অধ্যায় × ৬ lesson = ২৪ lesson, MCQ ৬০, ছোট ৩২, সৃজনশীল ১২, অনুশীলনী ৪০, svg-spec ২৪; বই qc সম্পূর্ণ ৪/৪ অধ্যায়, শেষ lesson-এ পুরো বই revision; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "boisomogro ক্যারিয়ার শিক্ষা নবম-দশম 2026 সূচি (৪ অধ্যায়)",
+  "allbook.bd Class 9-10 Career Education সূচি (৪ অধ্যায়)",
+  "rehmanahmad Career Education Class 9 NCTB (৪ অধ্যায়, reported ৯০ পৃষ্ঠা, অধ্যায় পৃ.১–২২/২৩–৪৬/৪৭–৬২/৬৩–৮৪)",
+  "archive.org NCTB Career Education Classes Nine-Ten contents (4 chapters, পুরনো সংস্করণে পৃ.১–১০০)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; মোট পৃষ্ঠা নিয়ে সূত্রভেদ (৯০/৯২, পুরনো সংস্করণ ১০০+)",
+  "lesson নাম/ক্রম সম্পাদকীয়",
+  "বেতন/পরিসংখ্যান/চাকরির নিশ্চয়তা দেওয়া হয়নি"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "আমি ও আমার ক্যারিয়ার",
+   "file": "chapter-01-ami-o-amar-career.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "ক্যারিয়ার গঠন: গুণ ও দক্ষতা",
+   "file": "chapter-02-career-gothon-gun-o-dokkhota.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "ক্যারিয়ার গঠনে সংযোগ স্থাপন ও আচরণ",
+   "file": "chapter-03-songjog-sthapon-o-achoron.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "আমি ও আমার কর্মক্ষেত্র",
+   "file": "chapter-04-ami-o-amar-kormokhetro.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 4,
+  "lessons": 24,
+  "mcq": 60,
+  "short": 32,
+  "creative": 12,
+  "exercise": 40,
+  "svg_spec": 24
+ }
+}

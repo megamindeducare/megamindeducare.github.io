@@ -1,0 +1,94 @@
+{
+ "title": "ইসলাম শিক্ষা",
+ "class": "9-10",
+ "version": "Bangla Version",
+ "subject": "ধর্ম ও নৈতিক শিক্ষা (ইসলাম)",
+ "queue": 251,
+ "status": "qc",
+ "verified": false,
+ "batch": "ইসলাম শিক্ষা BV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ৫ অধ্যায় × ৬ lesson = ৩০ lesson, MCQ ৭৫, ছোট ৪০, সৃজনশীল ১৫, অনুশীলনী ৫০, svg-spec ৩০; বই qc সম্পূর্ণ ৫/৫ অধ্যায়, শেষ lesson-এ পুরো বই revision; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "rehmanahmad Class 9-10 Islam Shikkha NCTB 2026 (৫ অধ্যায়, reported পৃ.১–২০০, বই ২০৬ পৃষ্ঠা)",
+  "zntext NCTB Class 9-10 Islamic Studies (৫ অধ্যায়, পৃ.১–২০০)",
+  "oriole NCTB 2026 ইসলাম ও নৈতিক শিক্ষা (৫ অধ্যায়)",
+  "students.bd ৯ম-১০ম ইসলাম ও নৈতিক শিক্ষা (৫ অধ্যায়)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; মোট পৃষ্ঠা নিয়ে সূত্রভেদ (২০৬/২০৮)",
+  "অধ্যায় ১-এর নামরূপভেদ: আকাইদ / আকাইদ ও নৈতিক জীবন",
+  "lesson নাম/ক্রম সম্পাদকীয়",
+  "scripture paraphrase, আয়াত/হাদিস নম্বর দেওয়া হয়নি",
+  "যাকাতের হিসাব কাল্পনিক practice ২.৫% হারে, নিসাবের অঙ্ক নয়"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "আকাইদ",
+   "file": "chapter-01-akaid.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "ইসলামি শরিয়তের উৎস",
+   "file": "chapter-02-shariater-utsho.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "ইবাদত",
+   "file": "chapter-03-ibadat.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "আখলাক",
+   "file": "chapter-04-akhlaq.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "আদর্শ জীবনচরিত",
+   "file": "chapter-05-adorso-jibonchorit.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 5,
+  "lessons": 30,
+  "mcq": 75,
+  "short_questions": 40,
+  "creative_questions": 15,
+  "practice": 50,
+  "svg_spec": 30
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "title": "বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা",
+ "class": "9-10",
+ "version": "Bangla Version",
+ "group": "Humanities",
+ "subject": "বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা",
+ "queue": 265,
+ "status": "qc",
+ "verified": false,
+ "batch": "বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা BV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১৩ অধ্যায় × ৬ lesson = ৭৮ lesson, MCQ ১৯৫, ছোট ১০৪, সৃজনশীল ৩৯, অনুশীলনী ১৩০, svg-spec ৭৮; বই qc সম্পূর্ণ ১৩/১৩ অধ্যায়, শেষ lesson-এ পুরো বই revision; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "aiuniversitybd Class 9-10 History NCTB 2026 সূচি (১৩ অধ্যায়, পৃষ্ঠা reported)",
+  "allbook.bd Class 9-10 History guide ২০২৬-২৭ সূচি (১৩ অধ্যায়)",
+  "talimit SSC History 2026 অধ্যায় তালিকা",
+  "poradhora SSC History অধ্যায় তালিকা",
+  "bikalpaclassroom NCTB 2026 (১৩ অধ্যায়, reported ১৯৪ পৃষ্ঠা)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; অধ্যায় পৃষ্ঠা reported, মোট পৃষ্ঠা সূত্রভেদ (১৮৯/১৯৪/১৯৬)",
+  "oriole-তে ১০ অধ্যায়ের সংক্ষিপ্ত কাঠামো ও students.bd-তে ১৫ অধ্যায়ের বর্ণনা — অধিকাংশ সূত্রের ১৩ অধ্যায় নেওয়া হয়েছে",
+  "lesson নাম/ক্রম সম্পাদকীয়",
+  "প্রাচীন সাল/শাসনকাল আনুমানিক ক্ষেত্রে প্রায় চিহ্নিত; শহিদ/ক্ষতির বিতর্কিত সংখ্যা দাবি করা হয়নি"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "ইতিহাস পরিচিতি",
+   "file": "chapter-01-itihas-porichiti.md",
+   "reported_pages": "১–৭",
+   "lessons": 6,
+   "mcq": 15,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "বিশ্বসভ্যতা",
+   "file": "chapter-02-bishwoshovvota.md",
+   "reported_pages": "৮–৩২",
+   "lessons": 6,
+   "mcq": 15,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "প্রাচীন বাংলার জনপদ",
+   "file": "chapter-03-prachin-banglar-jonopod.md",
+   "reported_pages": "৩৩–৩৬",
+   "lessons": 6,
+   "mcq": 15,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "প্রাচীন বাংলার রাজনৈতিক ইতিহাস (খ্রিষ্টপূর্বাব্দ ৩২৬-১২০৪ খ্রিষ্টাব্দ)",
+   "file": "chapter-04-prachin-banglar-rajnoitik-itihas.md",
+   "reported_pages": "৩৭–৪৮",
+   "lessons": 6,
+   "mcq": 15,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "প্রাচীন বাংলার সামাজিক, অর্থনৈতিক ও সাংস্কৃতিক ইতিহাস",
+   "file": "chapter-05-prachin-banglar-samajik-itihas.md",
+   "reported_pages": "৪৯–৫৭",
+   "lessons": 6,
+   "mcq": 15,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "মধ্যযুগের বাংলার রাজনৈতিক ইতিহাস (১২০৪-১৭৫৭ খ্রিষ্টাব্দ)",
+   "file": "chapter-06-modhyojuger-rajnoitik-itihas.md",
+   "reported_pages": "৫৮–৮১",
+   "lessons": 6,
+   "mcq": 15,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "মধ্যযুগের বাংলার সামাজিক, অর্থনৈতিক ও সাংস্কৃতিক ইতিহাস",
+   "file": "chapter-07-modhyojuger-samajik-itihas.md",
+   "reported_pages": "৮২–৯৫",
+   "lessons": 6,
+   "mcq": 15,
+   "status": "qc"
+  },
+  {
+   "number": 8,
+   "title": "বাংলায় ইংরেজ শাসনের সূচনাপর্ব",
+   "file": "chapter-08-ingrej-shashoner-shuchona.md",
+   "reported_pages": "৯৬–১০৮",
+   "lessons": 6,
+   "mcq": 15,
+   "status": "qc"
+  },
+  {
+   "number": 9,
+   "title": "ইংরেজ শাসন আমলে বাংলায় প্রতিরোধ, নবজাগরণ ও সংস্কার আন্দোলন",
+   "file": "chapter-09-protirodh-nobojagoron.md",
+   "reported_pages": "১০৯–১২১",
+   "lessons": 6,
+   "mcq": 15,
+   "status": "qc"
+  },
+  {
+   "number": 10,
+   "title": "ইংরেজ শাসন আমলে বাংলার স্বাধিকার আন্দোলন",
+   "file": "chapter-10-shadhikar-andolon.md",
+   "reported_pages": "১২২–১৪২",
+   "lessons": 6,
+   "mcq": 15,
+   "status": "qc"
+  },
+  {
+   "number": 11,
+   "title": "ভাষা আন্দোলন ও পরবর্তী রাজনৈতিক ঘটনাপ্রবাহ",
+   "file": "chapter-11-bhasha-andolon.md",
+   "reported_pages": "১৪৩–১৫২",
+   "lessons": 6,
+   "mcq": 15,
+   "status": "qc"
+  },
+  {
+   "number": 12,
+   "title": "সামরিক শাসন ও স্বাধিকার আন্দোলন (১৯৫৮–১৯৬৯ খ্রিষ্টাব্দ)",
+   "file": "chapter-12-shamorik-shashon.md",
+   "reported_pages": "১৫৩–১৬৪",
+   "lessons": 6,
+   "mcq": 15,
+   "status": "qc"
+  },
+  {
+   "number": 13,
+   "title": "বাংলাদেশের মুক্তিযুদ্ধ ও গণআন্দোলন",
+   "file": "chapter-13-muktijuddho.md",
+   "reported_pages": "১৬৫–১৮৯",
+   "lessons": 6,
+   "mcq": 15,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 13,
+  "lessons": 78,
+  "mcq": 195,
+  "short_questions": 104,
+  "creative_questions": 39,
+  "exercises": 130,
+  "svg_spec": 78
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "title": "হিন্দুধর্ম শিক্ষা",
+ "class": "9-10",
+ "version": "Bangla Version",
+ "subject": "ধর্ম ও নৈতিক শিক্ষা (হিন্দু)",
+ "queue": 253,
+ "status": "qc",
+ "verified": false,
+ "batch": "হিন্দুধর্ম শিক্ষা BV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১০ অধ্যায় × ৬ lesson = ৬০ lesson, MCQ ১৫০, ছোট ৮০, সৃজনশীল ৩০, অনুশীলনী ১০০, svg-spec ৬০; বই qc সম্পূর্ণ ১০/১০ অধ্যায়, শেষ lesson-এ পুরো বই revision; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "accessiblebookbd হিন্দুধর্ম শিক্ষা নবম ও দশম শ্রেণি epub সূচি (১০ অধ্যায়)",
+  "talimit SSC Class 9-10 Hindu Religion Studies 2026 (১০ অধ্যায়)",
+  "archive.org NCTB Hindu Religion and Moral Education Classes Nine-Ten contents (১০ অধ্যায়, reported পৃ.১–১২৮)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; কিছু সূত্রে ১১ অধ্যায়ের ভিন্ন বিভাজন (rehmanahmad/allbook.bd) — অধিকাংশ সূত্রের ১০ অধ্যায় নেওয়া হয়েছে",
+  "lesson নাম/ক্রম সম্পাদকীয়",
+  "শ্লোক/মন্ত্র paraphrase অর্থে, নম্বর বা হুবহু উদ্ধৃতি দেওয়া হয়নি",
+  "উপাখ্যান/জীবনচরিতের সূক্ষ্ম ঘটনাক্রম ও সাল অনিশ্চিত জায়গায় unverified"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "স্রষ্টা ও সৃষ্টি",
+   "file": "chapter-01-sroshta-o-srishti.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "হিন্দুধর্মের বিশ্বাস, উৎপত্তি ও বিকাশ",
+   "file": "chapter-02-biswas-utpotti-bikash.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "ধর্মীয় আচার-অনুষ্ঠান",
+   "file": "chapter-03-achar-onushthan.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "হিন্দুধর্মে সংস্কার",
+   "file": "chapter-04-sangskar.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "দেব-দেবী ও পূজা",
+   "file": "chapter-05-debdebi-puja.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "যোগসাধনা",
+   "file": "chapter-06-jogsadhona.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "ধর্মগ্রন্থে নৈতিক শিক্ষা",
+   "file": "chapter-07-dhormogrontho-noitik.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 8,
+   "title": "ধর্মীয় উপাখ্যান ও নৈতিক শিক্ষা",
+   "file": "chapter-08-upakhyan-noitik.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 9,
+   "title": "ধর্মপথ ও আদর্শ জীবন",
+   "file": "chapter-09-dhormopoth-adorso.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 10,
+   "title": "অবতার ও আদর্শ জীবনচরিত",
+   "file": "chapter-10-obotar-jibonchorit.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 10,
+  "lessons": 60,
+  "mcq": 150,
+  "short_questions": 80,
+  "creative_questions": 30,
+  "practice": 100,
+  "svg_spec": 60
+ }
+}

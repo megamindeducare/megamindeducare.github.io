@@ -1,0 +1,82 @@
+{
+ "title": "সংগীত",
+ "class": "9-10",
+ "version": "Bangla Version",
+ "group": "Common",
+ "subject": "সংগীত",
+ "queue": 275,
+ "status": "qc",
+ "verified": false,
+ "batch": "সংগীত BV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ৪ অধ্যায় × ৬ lesson = ২৪ lesson, MCQ ৬০, ছোট ৩২, সৃজনশীল ১২, অনুশীলনী ৪০, svg-spec ২৪; শেষ অধ্যায়ের শেষ lesson-এ পুরো বই revision; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "7rongs.com নবম শ্রেণির সংগীত সূচিপত্র (৪ অধ্যায়, পরিচ্ছেদসহ)",
+  "rehmanahmad.com Sangeet Class 9 chapter guide (৪ অধ্যায়, reported ১৯৮ পৃষ্ঠা, ২০২৬)",
+  "allbook.bd ৯ম-১০ম সংগীত গাইড সূচি",
+  "boisomogro.com সংগীত নবম-দশম 2026 (১৯৮ পৃষ্ঠা)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি (reported ১৯৮ পৃষ্ঠা; অধ্যায় পৃ.১–১২, ১৩–৭৪, ৭৫–১১৩, ১১৪–১৯২)",
+  "lesson নাম সম্পাদকীয় বিভাজন",
+  "মূল গান/বন্দিশ হুবহু নয়; সরগম অনুশীলনী নিজে বানানো চিহ্নিত",
+  "জীবনী বাছাই সম্পাদকীয়; বিতর্কিত সাল/সংখ্যা দাবি নয়"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "সংগীতের নীতি",
+   "file": "chapter-01-songiter-niti.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "exercises": 10,
+   "svg_specs": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "ইতিহাস",
+   "file": "chapter-02-itihas.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "exercises": 10,
+   "svg_specs": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "শাস্ত্রীয়সংগীত",
+   "file": "chapter-03-shastriya.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "exercises": 10,
+   "svg_specs": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "বাংলাগান",
+   "file": "chapter-04-banglagan.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "exercises": 10,
+   "svg_specs": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 4,
+  "lessons": 24,
+  "mcq": 60,
+  "short_questions": 32,
+  "creative_questions": 12,
+  "exercises": 40,
+  "svg_specs": 24
+ }
+}

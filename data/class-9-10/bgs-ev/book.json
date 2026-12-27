@@ -1,0 +1,212 @@
+{
+ "title": "Bangladesh and Global Studies",
+ "class": "9-10",
+ "version": "English Version",
+ "subject": "Bangladesh and Global Studies",
+ "queue": 262,
+ "status": "qc",
+ "verified": false,
+ "batch": "Bangladesh and Global Studies EV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১৫ অধ্যায় × ৬ lesson = ৯০ lesson, MCQ ২২৫, ছোট ১২০, সৃজনশীল ৪৫, অনুশীলনী ১৫০, svg-spec ৯০; বই qc সম্পূর্ণ ১৫/১৫ অধ্যায়, শেষ lesson-এ পুরো বই revision; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "rehmanahmad Bangladesh and Global Studies Class 9 NCTB English Version 2026 সূচি (১৫ অধ্যায়, reported পৃ.১–২৫৫, মোট ২৬১ পৃষ্ঠা)",
+  "tumioparbe.org English Version BGS Class 9-10 অধ্যায় তালিকা (১৫ অধ্যায়, একই নাম/ক্রম/পৃষ্ঠা)",
+  "master inventory NCTB 2026 তালিকা (queue #262, Science বিভাগে আবশ্যিক)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; reported পৃষ্ঠা ১–২৫৫, মোট পৃষ্ঠা নিয়ে সূত্রভেদ (২৬১/২৬৩)",
+  "পুরনো সংস্করণে SDG অধ্যায়সহ ১৬ অধ্যায় ছিল; বর্তমান ১৫ অধ্যায় নেওয়া হয়েছে",
+  "lesson নাম/ক্রম সম্পাদকীয়",
+  "পরিসংখ্যান/বর্তমান পদাধিকারীর নাম দেওয়া হয়নি; আসন/মেয়াদের খুঁটিনাটি সাধারণভাবে"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "The Political Movement in East Bengal and the Rise of Nationalism (1947-1970)",
+   "file": "chapter-01-political-movement-nationalism.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 2,
+   "title": "The Independence of Bangladesh",
+   "file": "chapter-02-independence-of-bangladesh.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 3,
+   "title": "The Solar System and the Earth",
+   "file": "chapter-03-solar-system-and-earth.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 4,
+   "title": "The Topography and the Climate of Bangladesh",
+   "file": "chapter-04-topography-climate.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 5,
+   "title": "The Rivers of Bangladesh and the Natural Resources",
+   "file": "chapter-05-rivers-natural-resources.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 6,
+   "title": "The State, Citizenship and Law",
+   "file": "chapter-06-state-citizenship-law.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 7,
+   "title": "The Organs of Bangladesh Government and the Administrative Systems",
+   "file": "chapter-07-organs-government-administration.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 8,
+   "title": "The Democracy of Bangladesh and the Election System",
+   "file": "chapter-08-democracy-election-system.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 9,
+   "title": "The United Nations and Bangladesh",
+   "file": "chapter-09-united-nations-bangladesh.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 10,
+   "title": "The National Resources and the Economic Systems",
+   "file": "chapter-10-national-resources-economic-systems.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 11,
+   "title": "The Economic Indicators and the Nature of the Economy of Bangladesh",
+   "file": "chapter-11-economic-indicators-economy.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 12,
+   "title": "The Financial and Banking Systems of the Government of Bangladesh",
+   "file": "chapter-12-financial-banking-systems.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 13,
+   "title": "The Family Structure of Bangladesh and Socialisation",
+   "file": "chapter-13-family-structure-socialisation.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 14,
+   "title": "The Social Change of Bangladesh",
+   "file": "chapter-14-social-change.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  },
+  {
+   "number": 15,
+   "title": "Social Problems of Bangladesh and Remedies",
+   "file": "chapter-15-social-problems-remedies.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short": 8,
+   "creative": 3,
+   "exercise": 10,
+   "svg_spec": 6,
+   "status": "qc"
+  }
+ ],
+ "totals": {
+  "chapters": 15,
+  "lessons": 90,
+  "mcq": 225,
+  "short_questions": 120,
+  "creative_questions": 45,
+  "practice": 150,
+  "svg_spec": 90
+ }
+}

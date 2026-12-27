@@ -1,0 +1,37 @@
+{
+ "title": "শারীরিক শিক্ষা, স্বাস্থ্যবিজ্ঞান ও খেলাধুলা",
+ "class": "9-10",
+ "version": "Bangla Version",
+ "group": "Common",
+ "subject": "শারীরিক শিক্ষা, স্বাস্থ্যবিজ্ঞান ও খেলাধুলা",
+ "queue": 267,
+ "status": "qc",
+ "verified": false,
+ "batch": "শারীরিক শিক্ষা, স্বাস্থ্যবিজ্ঞান ও খেলাধুলা BV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১০ অধ্যায় × ৬ lesson = ৬০ lesson, MCQ ১৫০, ছোট ৮০, সৃজনশীল ৩০, অনুশীলনী ১০০, svg-spec ৬০; বই qc সম্পূর্ণ ১০/১০ অধ্যায়, শেষ lesson-এ পুরো বই revision; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "sources": [
+  "accessiblebookbd Class 9-10 শারীরিক শিক্ষা NCTB সূচি (১০ অধ্যায়)",
+  "allbook.bd Class 9-10 Physical Education guide ২০২৬-২৭ সূচি (১০ অধ্যায়)",
+  "sattacademy অধ্যায়/পাঠ তালিকা",
+  "onlinemodeltest SSC subject অধ্যায় তালিকা (১০ অধ্যায়)",
+  "boisomogro NCTB 2026 বর্ণনা (১০ অধ্যায়, পরিমার্জিত সংস্করণ অক্টোবর ২০২৫ reported)"
+ ],
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; অধ্যায় পৃষ্ঠা পুরনো EV সংস্করণের reported (১–১৮৪), বর্তমান সংস্করণে বদলাতে পারে",
+  "অধ্যায় ২-এর নামরূপভেদ: শারীরিক সক্ষমতা / শারীরিক ফিটনেস — সক্ষমতা নেওয়া হয়েছে",
+  "lesson নাম/ক্রম সম্পাদকীয়",
+  "খেলার অনিশ্চিত মাপ/সংখ্যা প্রায়/সাধারণত চিহ্নিত বা বাদ; ওষুধের ডোজ/ক্যালরি দাবি/বানানো পরিসংখ্যান নয়"
+ ],
+ "chapters": [
+  {"number": 1, "title": "সুস্থজীবনের জন্য শারীরিক শিক্ষা", "file": "chapter-01-shustho-jibon.md", "reported_pages": "১–১২", "lessons": 6, "mcq": 15, "status": "qc"},
+  {"number": 2, "title": "শারীরিক সক্ষমতা", "file": "chapter-02-sharirik-shokkhomota.md", "reported_pages": "১৩–২৪", "lessons": 6, "mcq": 15, "status": "qc"},
+  {"number": 3, "title": "মানসিক স্বাস্থ্য ও অবসাদ", "file": "chapter-03-manoshik-shastho.md", "reported_pages": "২৫–৩৩", "lessons": 6, "mcq": 15, "status": "qc"},
+  {"number": 4, "title": "স্বাস্থ্যবিজ্ঞান ও স্বাস্থ্যসেবা", "file": "chapter-04-shasthobiggan.md", "reported_pages": "৩৪–৪৭", "lessons": 6, "mcq": 15, "status": "qc"},
+  {"number": 5, "title": "স্বাস্থ্যের জন্য পুষ্টি", "file": "chapter-05-pushti.md", "reported_pages": "৪৮–৫৭", "lessons": 6, "mcq": 15, "status": "qc"},
+  {"number": 6, "title": "মাদকাসক্তি ও এইডস", "file": "chapter-06-madok-aids.md", "reported_pages": "৫৮–৭৪", "lessons": 6, "mcq": 15, "status": "qc"},
+  {"number": 7, "title": "বয়ঃসন্ধিকাল ও প্রজনন স্বাস্থ্য", "file": "chapter-07-boyoshondhi.md", "reported_pages": "৭৫–৯২", "lessons": 6, "mcq": 15, "status": "qc"},
+  {"number": 8, "title": "দলগত খেলা", "file": "chapter-08-dolgato-khela.md", "reported_pages": "৯৩–১৪০", "lessons": 6, "mcq": 15, "status": "qc"},
+  {"number": 9, "title": "অ্যাথলেটিকস ও সাঁতার", "file": "chapter-09-athletics-shatar.md", "reported_pages": "১৪১–১৬৭", "lessons": 6, "mcq": 15, "status": "qc"},
+  {"number": 10, "title": "খেলাধুলার দুর্ঘটনা", "file": "chapter-10-durghotona.md", "reported_pages": "১৬৮–১৮৪", "lessons": 6, "mcq": 15, "status": "qc"}
+ ],
+ "totals": {"chapters": 10, "lessons": 60, "mcq": 150, "short_questions": 80, "creative_questions": 30, "exercises": 100, "svg_spec": 60}
+}
