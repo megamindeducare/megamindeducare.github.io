@@ -1,0 +1,131 @@
+{
+ "batch": "Class 1–5 পর্যায়, 2026-12-27: ৯ অধ্যায়, ৫৪ lesson, MCQ ১৩৫, ছোট ৭২, অনুশীলনী ৯০, svg-spec ৫৪; status qc",
+ "book": "বৌদ্ধধর্ম শিক্ষা",
+ "chapters": [
+  {
+   "exercises": 10,
+   "file": "chapter-01.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 1,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_specs": 6,
+   "title": "সিদ্ধার্থ গৌতমের গৃহত্যাগ ও বুদ্ধত্ব লাভ"
+  },
+  {
+   "exercises": 10,
+   "file": "chapter-02.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 2,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_specs": 6,
+   "title": "ত্রিপিটক পরিচয়"
+  },
+  {
+   "exercises": 10,
+   "file": "chapter-03.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 3,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_specs": 6,
+   "title": "বন্দনা"
+  },
+  {
+   "exercises": 10,
+   "file": "chapter-04.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 4,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_specs": 6,
+   "title": "পঞ্চশীল"
+  },
+  {
+   "exercises": 10,
+   "file": "chapter-05.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 5,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_specs": 6,
+   "title": "সংঘদান"
+  },
+  {
+   "exercises": 10,
+   "file": "chapter-06.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 6,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_specs": 6,
+   "title": "আদর্শ জীবনচরিত"
+  },
+  {
+   "exercises": 10,
+   "file": "chapter-07.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 7,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_specs": 6,
+   "title": "পূজা ও উৎসব"
+  },
+  {
+   "exercises": 10,
+   "file": "chapter-08.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 8,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_specs": 6,
+   "title": "তীর্থস্থান"
+  },
+  {
+   "exercises": 10,
+   "file": "chapter-09.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 9,
+   "short_questions": 8,
+   "status": "qc",
+   "svg_specs": 6,
+   "title": "জাতকে জীব ও প্রকৃতি"
+  }
+ ],
+ "class": "3",
+ "inventory_no": 20,
+ "sources": [
+  "boisomogro.com Class 3 বৌদ্ধধর্ম শিক্ষা 2026 (৯ অধ্যায়, প্রথম মুদ্রণ অক্টোবর ২০২৩, পরিমার্জিত অক্টোবর ২০২৪)",
+  "abswer.com Class 3 Buddha Dhorma Shikka Guide 2026 BV (৯ অধ্যায়)",
+  "talimit.net Class 3 Buddhist Religion Studies Guide (৯ অধ্যায়)",
+  "allbook.bd Class 3 বৌদ্ধধর্ম ও নৈতিক শিক্ষা গাইড ২০২৬-২৭ (৯ অধ্যায়)",
+  "rehmanahmad.com Buddhist Religion and Moral Education Class 3 NCTB (৯ অধ্যায়, ৯২ পৃষ্ঠা)"
+ ],
+ "status": "qc",
+ "subject": "Buddhist Religion and Moral Education",
+ "totals": {
+  "chapters": 9,
+  "exercises": 90,
+  "lessons": 54,
+  "mcq": 135,
+  "short_questions": 72,
+  "svg_specs": 54
+ },
+ "unverified_notes": [
+  "NCTB প্রাথমিক বই; নির্দিষ্ট লেখক/সংস্করণ/ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি",
+  "একটি পুরনো সূত্রে (7rongs.com) ১২ অধ্যায়ের ভিন্ন সূচি পাওয়া গেছে — হালনাগাদ ৯ অধ্যায়ের সংস্করণ গৃহীত, রূপভেদ নোটে রাখা",
+  "প্রতি অধ্যায়ে ৬ lesson-এর ভাগ ও lesson নাম/ক্রম সম্পাদকীয়",
+  "সৃজনশীল প্রশ্ন বয়স-উপযোগী নয় বলে দেওয়া হয়নি; অনুশীলনী/MCQ/ছোট প্রশ্ন আছে",
+  "rendered পেজ ও Sakib-এর দেখার আগে verified নয়; status qc"
+ ]
+}
