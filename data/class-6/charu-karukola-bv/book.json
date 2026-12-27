@@ -1,0 +1,108 @@
+{
+  "slug": "class-6/charu-karukola-bv",
+  "class": 6,
+  "version": "Bangla",
+  "group": null,
+  "subject": "চারু ও কারুকলা",
+  "title": "চারু ও কারুকলা",
+  "publisher": "NCTB",
+  "edition": "2026 শিক্ষাবর্ষ (NCTB তালিকায় ঐচ্ছিক/বিদ্যালয়-নির্ধারিত; boisomogro অনুযায়ী ২০২৬ পরিমার্জিত সংস্করণ — ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+  "status": "qc সম্পূর্ণ (৭/৭ অধ্যায়, ৪২ lesson); verified নয় — rendered পেজ ও সাকিবের দেখা বাকি",
+  "batch": "চারু ও কারুকলা batch ৩ (শেষ, অধ্যায় ৭) সম্পন্ন 2026-12-27: ৬ lesson, MCQ ১৫, ছোট ৮, সৃজনশীল ৩, অনুশীলনী ১০, svg-spec ৬, নিরাপদ ব্যবহারিক ৬; বই ৭/৭ qc সম্পূর্ণ; status qc, verified নয়।",
+  "toc_verified": true,
+  "toc_sources": [
+    "https://nctb.gov.bd/pages/static-pages/695b987ac4774958d7b7040b (NCTB অফিসিয়াল Class 6 বই তালিকা, inventory-তে যাচাই; চারু ও কারুকলা ঐচ্ছিক/বিদ্যালয়-নির্ধারিত)",
+    "https://www.talimit.net/2025/08/class-6-arts-and-crafts-new-guide-pdf.html (৭ অধ্যায়ের নাম ও ক্রম)",
+    "https://boisomogro.com/product/arts-and-crafts-class-6-2026/ (২০২৬ পরিমার্জিত সংস্করণ, ৭ অধ্যায়ের নাম ও ক্রম মিল)",
+    "https://archive.org/stream/ebookSE18/6_E18_Art_Craft_djvu.txt (NCTB English Version পুরনো সংস্করণের CONTENTS — ৭ অধ্যায়ের নাম/ক্রম ও পৃষ্ঠা ১–৭/৮–১৫/১৬–২৩/২৪–৩৯/৪০–৪৮/৪৯–৬১/৬২–৬৯ মিল; বাংলা ২০২৬ ছাপা পৃষ্ঠা হুবহু নয়)",
+    "https://rehmanahmad.com/textbooks/bangladesh/class-6/ (Class 6 Arts and Crafts ৭ অধ্যায় উল্লেখ)"
+  ],
+  "toc_note": "অধ্যায়ের নাম ও ক্রম factual তথ্য; lesson ব্যাখ্যা নিজের ভাষায় original, NCTB বইয়ের লেখা কপি নয়, ৬ Lesson করে সম্পাদকীয় সাজানো। বাংলা ২০২৬ ছাপা অধ্যায়ভিত্তিক পৃষ্ঠা ও lesson নাম/ক্রম যাচাই হয়নি (unverified)। কাঁচি/সুঁই/রং/আঠায় শিশু-নিরাপত্তা (বড়দের তত্ত্বাবধান); শিল্পী/কারিগরের কাজ হুবহু কপি নয়, নিজের নকশা তৈরির শিক্ষা।",
+  "answer_key_pages": null,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "চারু ও কারুকলার পরিচয়",
+      "file": "chapter-01-charu-karukolar-porichoy.md",
+      "pages": "১–৭ (পুরনো সংস্করণ; ২০২৬ ছাপা পৃষ্ঠা unverified)",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    },
+    {
+      "number": 2,
+      "title": "বাংলাদেশের চারু ও কারুকলা শিক্ষার ইতিহাস",
+      "file": "chapter-02-shikkhar-itihas.md",
+      "pages": "৮–১৫ (পুরনো সংস্করণ; ২০২৬ ছাপা পৃষ্ঠা unverified)",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    },
+    {
+      "number": 3,
+      "title": "বাংলাদেশের লোকশিল্প ও কারুশিল্প",
+      "file": "chapter-03-lokshilpo-karushilpo.md",
+      "pages": "১৬–২৩ (পুরনো সংস্করণ; ২০২৬ ছাপা পৃষ্ঠা unverified)",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    },
+    {
+      "number": 4,
+      "title": "ছবি আঁকার সাধারণ নিয়ম, উপকরণ ও মাধ্যম",
+      "file": "chapter-04-chobi-akar-niyom-upokoron.md",
+      "pages": "২৪–৩৯ (পুরনো সংস্করণ; ২০২৬ ছাপা পৃষ্ঠা unverified)",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    },
+    {
+      "number": 5,
+      "title": "ছবি আঁকার অনুশীলন",
+      "file": "chapter-05-chobi-akar-onushilon.md",
+      "pages": "৪০–৪৮ (পুরনো সংস্করণ; ২০২৬ ছাপা পৃষ্ঠা unverified)",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    },
+    {
+      "number": 6,
+      "title": "কাগজ ও ফেলনা জিনিস দিয়ে শিল্পকর্ম",
+      "file": "chapter-06-kagoj-felna-jinis.md",
+      "pages": "৪৯–৬১ (পুরনো সংস্করণ; ২০২৬ ছাপা পৃষ্ঠা unverified)",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    },
+    {
+      "number": 7,
+      "title": "রং ও রঙের ব্যবহার",
+      "file": "chapter-07-rong-o-ronger-byabohar.md",
+      "pages": "৬২–৬৯ (পুরনো সংস্করণ; ২০২৬ ছাপা পৃষ্ঠা unverified)",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    }
+  ]
+}
