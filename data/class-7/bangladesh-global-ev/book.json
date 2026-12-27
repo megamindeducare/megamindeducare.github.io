@@ -1,0 +1,152 @@
+{
+  "class": 7,
+  "subject": "Bangladesh and Global Studies",
+  "version": "English Version",
+  "book_title": "Bangladesh and Global Studies",
+  "queue_number": 128,
+  "toc_source": "11 chapters verified across sources: rehmanahmad Class 7 Bangladesh and Global Studies English Version chapter guide (2026 revised edition, 118-page book, chapters pp.1-112: ch.1 pp.1-16, ch.9 pp.85-94, ch.11 pp.102-112), knowt Class Seven BGS study guide (same chapter names/order), bcsjobguide BGS Class Seven English Version (same 11 chapter titles), master-inventory NCTB 2026 list; printed pages not directly checked — unverified; chapter 3 name variant Growth of Child in a Family",
+  "batch": "Phase 2 Class 7 Bangladesh and Global Studies EV final batch completed 2026-12-27: chapters 10-11, 12 lessons, MCQ 30, short 16, creative 6, practice 20, svg-spec 12; MCQ answer spread a=4/b=4/c=4/d=3 per chapter script-verified by coordinator; book qc complete 11/11 chapters (66 lessons, MCQ 165); status qc, not verified (rendered page and Sakib viewing pending).",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Struggle for Liberation and Mass Movements of Bangladesh",
+      "pages": "reported pp.1-16 (unverified)",
+      "file": "chapter-01-struggle-for-liberation-and-mass-movements.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    },
+    {
+      "number": 2,
+      "title": "Culture and Cultural Diversity of Bangladesh",
+      "pages": "reported pp.17-28/30 (unverified)",
+      "file": "chapter-02-culture-and-cultural-diversity.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    },
+    {
+      "number": 3,
+      "title": "Growth of a Child in a Family",
+      "pages": "reported pp.29-34/31-42 (unverified)",
+      "file": "chapter-03-growth-of-a-child-in-a-family.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    },
+    {
+      "number": 4,
+      "title": "Economy of Bangladesh",
+      "pages": "unverified",
+      "file": "chapter-04-economy-of-bangladesh.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    },
+    {
+      "number": 5,
+      "title": "Bangladesh and Citizen of Bangladesh",
+      "pages": "unverified",
+      "file": "chapter-05-bangladesh-and-citizen-of-bangladesh.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    },
+    {
+      "number": 6,
+      "title": "Climate of Bangladesh",
+      "pages": "unverified",
+      "file": "chapter-06-climate-of-bangladesh.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    },
+    {
+      "number": 7,
+      "title": "Introduction to Population of Bangladesh",
+      "pages": "unverified",
+      "file": "chapter-07-introduction-to-population-of-bangladesh.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    },
+    {
+      "number": 8,
+      "title": "Social Problems in Bangladesh",
+      "pages": "unverified",
+      "file": "chapter-08-social-problems-in-bangladesh.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    },
+    {
+      "number": 9,
+      "title": "Rights of Senior Citizens and Women in Bangladesh",
+      "pages": "reported pp.85-94 (unverified)",
+      "file": "chapter-09-rights-of-senior-citizens-and-women-in-bangladesh.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    },
+    {
+      "number": 10,
+      "title": "Some Countries in Asia",
+      "pages": "reported pp.94-101 (unverified)",
+      "file": "chapter-10-some-countries-in-asia.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    },
+    {
+      "number": 11,
+      "title": "Bangladesh and International Cooperation",
+      "pages": "reported pp.102-112 (unverified)",
+      "file": "chapter-11-bangladesh-and-international-cooperation.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    }
+  ],
+  "totals_qc": {
+    "chapters": 11,
+    "lessons": 66,
+    "mcq": 165,
+    "short_questions": 88,
+    "creative_questions": 33,
+    "practice": 110,
+    "svg_spec": 66
+  }
+}

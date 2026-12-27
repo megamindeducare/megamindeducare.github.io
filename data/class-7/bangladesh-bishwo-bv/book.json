@@ -1,0 +1,152 @@
+{
+ "batch": "Phase 2 Class 7 বাংলাদেশ ও বিশ্বপরিচয় batch ৪ (শেষ) সম্পন্ন 2026-12-27: অধ্যায় ১০–১১, ১২ lesson, MCQ ৩০, ছোট ১৬, সৃজনশীল ৬, অনুশীলনী ২০, svg-spec ১২; বই qc সম্পূর্ণ ১১/১১ অধ্যায়, ৬৬ lesson, MCQ ১৬৫; status qc, verified নয় (rendered পেজ ও সাকিবের দেখা বাকি)।",
+ "book_title": "বাংলাদেশ ও বিশ্বপরিচয়",
+ "chapters": [
+  {
+   "creative_questions": 3,
+   "file": "chapter-01-muktisongram-o-gonoandolon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 1,
+   "pages": "reported pp.1–16 (unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "বাংলাদেশের মুক্তিসংগ্রাম ও গণআন্দোলন"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-02-songskriti-o-sangskritik-boichitro.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 2,
+   "pages": "reported pp.17–28/30 (unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "বাংলাদেশের সংস্কৃতি ও সাংস্কৃতিক বৈচিত্র্য"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-03-poribare-shishur-bere-otha.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 3,
+   "pages": "reported pp.29–34/31–42 (unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "পরিবারে শিশুর বেড়ে ওঠা"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-04-bangladesher-orthoniti.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 4,
+   "pages": "reported pp.35–44/43–56 (unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "বাংলাদেশের অর্থনীতি"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-05-bangladesh-o-bangladesher-nagorik.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 5,
+   "pages": "reported pp.45–52/57–70 (unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "বাংলাদেশ ও বাংলাদেশের নাগরিক"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-06-bangladesher-jolbayu.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 6,
+   "pages": "reported pp.53–63/71–82 (unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "বাংলাদেশের জলবায়ু"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-07-bangladesher-jonoshongkhya-porichiti.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 7,
+   "pages": "unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "বাংলাদেশের জনসংখ্যা পরিচিতি"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-08-bangladesher-samajik-somossa.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 8,
+   "pages": "unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "বাংলাদেশের সামাজিক সমস্যা"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-09-probin-o-narir-odhikar.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 9,
+   "pages": "reported pp.85–94 (unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "বাংলাদেশে প্রবীণ ব্যক্তি ও নারীর অধিকার"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-10-eshiar-koyekti-desh.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 10,
+   "pages": "reported pp.94–101 (unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "এশিয়ার কয়েকটি দেশ"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-11-bangladesh-o-antarjatik-sohojogita.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 11,
+   "pages": "reported pp.102–112 (unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "বাংলাদেশ ও আন্তর্জাতিক সহযোগিতা"
+  }
+ ],
+ "class": 7,
+ "queue_number": 127,
+ "subject": "বাংলাদেশ ও বিশ্বপরিচয়",
+ "toc_source": "পূর্ণ সূচি ১১ অধ্যায় একাধিক সূত্রে মিলেছে: zntext.com Class 7 বাংলাদেশ ও বিশ্বপরিচয় সূচিপত্র (অধ্যায় ১ pp.1–16, ২ pp.17–28, ৩ pp.29–34, ৪ pp.35–44, ৫ pp.45–52, ৬ pp.53–63, ১০ pp.94–101, ১১ pp.102–112), enashikkha.com Class 7 BGS Guide 2026 অধ্যায় তালিকা, talimit.net Class 7 BGS guide অধ্যায় তালিকা, rehmanahmad.com Class 7 Bangladesh and Global Studies chapter guide (2026 পরিমার্জিত, বই ১১৮ পৃষ্ঠা, অধ্যায় ৯ pp.85–94), allbook.bd অধ্যায় তালিকা; অধ্যায় ৩ নামভেদ: পরিবারে শিশুর বেড়ে ওঠা / বাংলাদেশের পরিবারে শিশুর বেড়ে ওঠা; ২০২৭ পরিমার্জিত সংস্করণে সূচি বদলাতে পারে (mmritbd) — ২০২৬ সংস্করণ অনুসরণ; ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি — reported, unverified",
+ "totals_qc": {
+  "chapters": 11,
+  "creative_questions": 33,
+  "lessons": 66,
+  "mcq": 165,
+  "practice": 110,
+  "short_questions": 88,
+  "svg_spec": 66
+ },
+ "version": "Bangla Version"
+}

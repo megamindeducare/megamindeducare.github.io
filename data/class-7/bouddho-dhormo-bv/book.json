@@ -1,0 +1,154 @@
+{
+ "class": 7,
+ "version": "Bangla Version",
+ "subject": "বৌদ্ধধর্ম শিক্ষা",
+ "queue": 147,
+ "toc_sources": [
+  "allbook.bd 2026-27",
+  "nctbguide.online 2026",
+  "boisomogro.com 2026",
+  "talimit.net",
+  "rehmanahmad.com Class 7 Buddhist Religion Studies"
+ ],
+ "batch": "বৌদ্ধধর্ম শিক্ষা batch ৪ (শেষ) সম্পন্ন 2026-12-27: অধ্যায় ১০–১১, ১২ lesson, MCQ ৩০, ছোট ১৬, সৃজনশীল ৬, অনুশীলনী ২০, svg-spec ১২; বই qc সম্পূর্ণ ১১/১১ (৬৬ lesson, MCQ ১৬৫); status qc, verified নয়।",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "গৌতম বুদ্ধের নৈতিক শিক্ষা",
+   "file": "chapter-01-goutom-buddher-noitik-shikkha.md",
+   "pages": "reported পৃ.১ থেকে; ছাপা পৃষ্ঠা unverified",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  },
+  {
+   "number": 2,
+   "title": "বন্দনা",
+   "file": "chapter-02-bondona.md",
+   "pages": "reported পৃ.১৩–২০; ছাপা পৃষ্ঠা unverified",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  },
+  {
+   "number": 3,
+   "title": "শীল",
+   "file": "chapter-03-shil.md",
+   "pages": "reported পৃষ্ঠা পাওয়া যায়নি; unverified",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  },
+  {
+   "number": 4,
+   "title": "দান",
+   "file": "chapter-04-daan.md",
+   "pages": "reported পৃ.৩৪–৪২; unverified",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  },
+  {
+   "number": 5,
+   "title": "সূত্র ও নীতিগাথা",
+   "file": "chapter-05-sutra-o-nitigatha.md",
+   "pages": "ছাপা পৃষ্ঠা unverified",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  },
+  {
+   "number": 6,
+   "title": "আর্য অষ্টাঙ্গিক মার্গ",
+   "file": "chapter-06-arjo-ostangik-margo.md",
+   "pages": "ছাপা পৃষ্ঠা unverified",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  },
+  {
+   "number": 7,
+   "title": "ধর্মীয় আচার-অনুষ্ঠান ও উৎসব",
+   "file": "chapter-07-dhormiyo-achar-o-utsob.md",
+   "pages": "নামভেদ ধর্মীয় আচার ও উৎসব; ছাপা পৃষ্ঠা unverified",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  },
+  {
+   "number": 8,
+   "title": "চরিতমালা",
+   "file": "chapter-08-choritomala.md",
+   "pages": "নামভেদ জীবনী; ছাপা পৃষ্ঠা unverified",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  },
+  {
+   "number": 9,
+   "title": "জাতক",
+   "file": "chapter-09-jatok.md",
+   "pages": "reported পৃ.৯৭–১১২; ছাপা পৃষ্ঠা unverified",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  },
+  {
+   "number": 10,
+   "title": "বৌদ্ধ ঐতিহ্য ও দর্শনীয় স্থান",
+   "file": "chapter-10-bouddho-oitihyo-o-dorshoniyo-sthan.md",
+   "pages": "ছাপা পৃষ্ঠা unverified",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  },
+  {
+   "number": 11,
+   "title": "বৌদ্ধধর্মে রাজন্যবর্গের অবদান: সম্রাট অশোক",
+   "file": "chapter-11-rajonyoborger-obodan-somrat-oshok.md",
+   "pages": "নামভেদ আছে; reported পৃ.১২৬ থেকে; ছাপা পৃষ্ঠা unverified",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  }
+ ],
+ "totals": {
+  "lessons_qc": 66,
+  "mcq_qc": 165,
+  "chapters_qc": 11,
+  "chapters_total": 11
+ }
+}
