@@ -1,0 +1,66 @@
+{
+ "answer_key_pages": null,
+ "batch": "কর্ম ও জীবনমুখী শিক্ষা batch ১ (বই মাত্র ৩ অধ্যায় + ব্যবহারিক অংশ) সম্পন্ন 2026-12-27: অধ্যায় ১–৩, ১৮ lesson, MCQ ৪৫, ছোট ২৪, সৃজনশীল ৯, অনুশীলনী ৩০, svg-spec ১৮; বই qc সম্পূর্ণ ৩/৩ অধ্যায়; status qc, verified নয়।",
+ "chapters": [
+  {
+   "creative_questions": 3,
+   "file": "chapter-01-medha-kayikshrom-o-atto-onushondhan.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 1,
+   "pages": "১–৩৫ (reported; ছাপা বই সরাসরি যাচাই হয়নি)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "মেধা, কায়িকশ্রম ও আত্ম-অনুসন্ধান"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-02-amader-kaj-onnora-kore.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 2,
+   "pages": "৩৬–৪৯ (reported; ছাপা বই সরাসরি যাচাই হয়নি)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "আমাদের কাজ: যেগুলো অন্যেরা করে"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-03-amader-shikkha-o-kormo.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 3,
+   "pages": "৫০–৮০ (reported; ছাপা বই সরাসরি যাচাই হয়নি)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "আমাদের শিক্ষা ও কর্ম"
+  }
+ ],
+ "class": 8,
+ "edition": "২০২৬ শিক্ষাবর্ষের পরিমার্জিত সংস্করণ (৩ অধ্যায় + ব্যবহারিক অংশ; সূচি rehmanahmad, allbook.bd, talimit.net, boisomogro.com-এ মিলেছে; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+ "group": null,
+ "publisher": "NCTB",
+ "slug": "class-8/kormo-jibonmukhi-bv",
+ "status": "qc সম্পূর্ণ (অধ্যায় ৩/৩, ১৮ lesson); verified নয় — rendered পেজ ও সাকিবের দেখা বাকি",
+ "subject": "কর্ম ও জীবনমুখী শিক্ষা",
+ "title": "কর্ম ও জীবনমুখী শিক্ষা",
+ "toc_source": "rehmanahmad Class 8 Work and Life Oriented Education BV chapter guide (পরিমার্জিত অক্টোবর ২০২৫, ২০২৬ শিক্ষাবর্ষ, ৮৬ পৃষ্ঠা reported), allbook.bd, talimit.net, boisomogro.com",
+ "totals": {
+  "chapters": 3,
+  "creative_questions": 9,
+  "lessons": 18,
+  "mcq": 45,
+  "practice": 30,
+  "short_questions": 24,
+  "svg_spec": 18
+ },
+ "unverified": [
+  "ছাপা পৃষ্ঠা reported (অধ্যায় ১ পৃ.১–৩৫, ২ পৃ.৩৬–৪৯, ৩ পৃ.৫০–৮০; বই ৮৬ পৃষ্ঠা), সরাসরি যাচাই হয়নি",
+  "অধ্যায় ২-এর নামের রূপভেদ (অন্যেরা/অন্যরা)",
+  "lesson নাম/ক্রম সম্পাদকীয় সাজানো"
+ ],
+ "version": "Bangla"
+}

@@ -1,0 +1,138 @@
+{
+ "answer_key_pages": null,
+ "batch": "হিন্দুধর্ম শিক্ষা শেষ batch সম্পন্ন 2026-12-27: অধ্যায় ৭–৮ ও পরিশিষ্ট, ১৮ lesson, MCQ ৪৫, ছোট ২৪, সৃজনশীল ৯, অনুশীলনী ৩০, svg-spec ১৮; বই qc সম্পূর্ণ ৯/৯ unit; status qc, verified নয়।",
+ "chapters": [
+  {
+   "creative_questions": 3,
+   "file": "chapter-01-ishshorer-shorup.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 1,
+   "pages": "unverified (পৃষ্ঠা-পরিসর নিশ্চিত নয়; ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "ঈশ্বরের স্বরূপ"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-02-dhormogrontho.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 2,
+   "pages": "unverified (পৃষ্ঠা-পরিসর নিশ্চিত নয়; ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "ধর্মগ্রন্থ"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-03-hindudhormer-shorup-o-bishshas.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 3,
+   "pages": "unverified (পৃষ্ঠা-পরিসর নিশ্চিত নয়; ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "হিন্দুধর্মের স্বরূপ ও বিশ্বাস"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-04-nityokormo-o-jogason.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 4,
+   "pages": "unverified (পৃ.৩৯–৪৮ reported; ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "নিত্যকর্ম ও যোগাসন"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-05-deb-debi-o-puja-parbon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 5,
+   "pages": "unverified (পৃষ্ঠা-পরিসর নিশ্চিত নয়)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "দেব-দেবী ও পূজা-পার্বণ"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-06-dhormiyo-upakhane-noitik-shikkha.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 6,
+   "pages": "unverified (পৃষ্ঠা-পরিসর নিশ্চিত নয়)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "ধর্মীয় উপাখ্যানে নৈতিক শিক্ষা"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-07-obotar-o-adorso-jibonchorit.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 7,
+   "pages": "unverified (কোনো সূত্রে শুধু \"আদর্শ জীবনচরিত\"; পৃষ্ঠা-পরিসর নিশ্চিত নয়)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "অবতার ও আদর্শ জীবনচরিত"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-08-hindudhormo-o-noitik-mullyobodh.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 8,
+   "pages": "unverified (পৃ.৯৬ থেকে reported; ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "হিন্দুধর্ম ও নৈতিক মূল্যবোধ"
+  },
+  {
+   "creative_questions": 3,
+   "file": "appendix-sanskrito-montro-uchcharon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 9,
+   "pages": "unverified (পৃ.১১২-এর পরে reported)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "পরিশিষ্ট: সংস্কৃত মন্ত্র উচ্চারণের নিয়ম"
+  }
+ ],
+ "class": 8,
+ "edition": "২০২৬ শিক্ষাবর্ষ, পরিমার্জিত অক্টোবর ২০২৫ (৮ অধ্যায় + পরিশিষ্ট, পৃ.১–১১২ reported; সূচি rehmanahmad, allbook.bd, boisomogro, talimit.net, accessiblebookbd-এ মিলেছে; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+ "group": null,
+ "publisher": "NCTB",
+ "slug": "class-8/hindu-dhormo-bv",
+ "status": "qc সম্পূর্ণ ৯/৯ unit (৮ অধ্যায় + পরিশিষ্ট, ৫৪ lesson, MCQ ১৩৫); verified নয় — rendered পেজ ও সাকিবের দেখা বাকি",
+ "subject": "হিন্দুধর্ম শিক্ষা",
+ "title": "হিন্দুধর্ম শিক্ষা",
+ "toc_source": "rehmanahmad Class 8 Hindu Religion chapter guide, allbook.bd, boisomogro, talimit.net, accessiblebookbd (৮ অধ্যায় + পরিশিষ্টের নাম/ক্রম মিলেছে)",
+ "totals": {
+  "chapters": 9,
+  "creative_questions": 27,
+  "lessons": 54,
+  "mcq": 135,
+  "practice": 90,
+  "short_questions": 72,
+  "svg_spec": 54
+ },
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি (শুধু অধ্যায় ৪ পৃ.৩৯–৪৮ ও অধ্যায় ৮ পৃ.৯৬ থেকে reported)",
+  "অধ্যায় ৭-এর নামভেদ (অবতার ও আদর্শ জীবনচরিত বনাম আদর্শ জীবনচরিত)",
+  "lesson নাম/ক্রম সম্পাদকীয় সাজানো"
+ ],
+ "version": "Bangla"
+}

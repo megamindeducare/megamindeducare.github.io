@@ -1,0 +1,163 @@
+{
+  "answer_key_pages": null,
+  "batch": "Buddhist Religion Studies EV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ১১ অধ্যায়, ৬৬ lesson, MCQ ১৬৫, ছোট ৮৮, সৃজনশীল ৩৩, অনুশীলনী ১১০, svg-spec ৬৬; বই qc সম্পূর্ণ ১১/১১ অধ্যায়; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক বন্ধ।",
+  "chapters": [
+    {
+      "creative_questions": 3,
+      "file": "chapter-01-principles-of-equality-of-gautama-buddha.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 1,
+      "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; reported pp.1–10)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "The Principles of Equality of Gautama Buddha"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-02-vandana-adoration.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 2,
+      "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; reported pp.11–21)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "Vandana (Adoration)"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-03-sila-precept.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 3,
+      "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; reported pp.22–31)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "Sila (Precept)"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-04-charity-dana.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 4,
+      "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; reported pp.32–39)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "Charity (Dana)"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-05-suttas-and-moral-teachings.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 5,
+      "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; reported pp.40–50)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "Suttas and Moral Teachings"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-06-parami.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 6,
+      "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; reported pp.51–63)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "Parami"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-07-rituals-and-ceremonies.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 7,
+      "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; reported pp.64–77)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "Rituals and Ceremonies"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-08-biographies.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 8,
+      "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; reported pp.78–90)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "Biographies"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-09-jataka.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 9,
+      "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; reported pp.91–108)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "Jataka"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-10-sacred-places-for-the-buddhist.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 10,
+      "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; reported pp.109–120)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "The Sacred Places for the Buddhist"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-11-emperor-kanishka.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 11,
+      "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; reported pp.121–128)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "Contribution of the Aristocrats in Buddhism: Emperor Kanishka"
+    }
+  ],
+  "class": 8,
+  "edition": "২০২৬ শিক্ষাবর্ষ, পরিমার্জিত অক্টোবর ২০২৫ (১১ অধ্যায়, পৃ.১–১২৭ reported rehmanahmad; archive.org NCTB পুরনো সংস্করণে অধ্যায় ১১ পৃ.১২১–১২৮; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+  "group": null,
+  "publisher": "NCTB",
+  "slug": "class-8/buddhist-dhormo-ev",
+  "status": "qc সম্পূর্ণ ১১/১১ অধ্যায় (৬৬ lesson, MCQ ১৬৫); verified নয় — rendered পেজ ও সাকিবের দেখা বাকি; সাইটে আপলোড/সিঙ্ক বন্ধ",
+  "subject": "Buddhist Religion Studies",
+  "title": "Buddhist Religion Studies",
+  "toc_source": "rehmanahmad Class 8 Buddhist Religion Studies (English Version) chapter guide (revised October 2025, 2026 শিক্ষাবর্ষ) ও archive.org NCTB পুরনো সংস্করণের contents — ১১ অধ্যায়ের নাম/ক্রম/পৃষ্ঠা-পরিসর মিলেছে",
+  "totals": {
+    "chapters": 11,
+    "creative_questions": 33,
+    "lessons": 66,
+    "mcq": 165,
+    "practice": 110,
+    "short_questions": 88,
+    "svg_spec": 66
+  },
+  "unverified": [
+    "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি (বই পৃ.১–১২৭ reported; পুরনো সংস্করণে অধ্যায় ১১ পৃ.১২১–১২৮)",
+    "অধ্যায় ১-এর নামে সাম্যনীতি/সামনীতি রূপভেদ BV-তে",
+    "জীবনী/জাতক/কণিষ্কের নির্দিষ্ট সাল ও জাতক নম্বর দাবি করা হয়নি; ঐতিহ্য অনুযায়ী সতর্ক ভাষা",
+    "lesson নাম/ক্রম সম্পাদকীয় সাজানো"
+  ],
+  "version": "English"
+}
