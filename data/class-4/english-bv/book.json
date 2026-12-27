@@ -1,0 +1,133 @@
+{
+  "batch": "Class 1-5 পর্যায়, inventory #32, 2026-12-27: Class 4 English for Today (Bangla Version) পুরো বই এক বড় parallel batch-এ, ১৮ Unit / ৫৪ lesson, MCQ ৯০; status qc, সাইটে upload হয়নি",
+  "book": "English for Today, Class 4 (Bangla Version)",
+  "class": 4,
+  "subject": "English",
+  "status": "qc",
+  "chapters": [
+    {
+      "number": 1,
+      "units": [
+        1,
+        2,
+        3
+      ],
+      "title": "Units 1-3: Introducing One Another, Have a Great Day, My School Assembly",
+      "file": "units-01-03-introducing-great-day-assembly.md",
+      "lessons": 9,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "writing_drawing_tasks": 3,
+      "svg_specs": 9,
+      "status": "qc"
+    },
+    {
+      "number": 2,
+      "units": [
+        4,
+        5,
+        6
+      ],
+      "title": "Units 4-6: Enjoying Annual Sports, The Little Doctor, Sounds and Numbers",
+      "file": "units-04-06-sports-doctor-sounds-numbers.md",
+      "lessons": 9,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "writing_drawing_tasks": 3,
+      "svg_specs": 9,
+      "status": "qc"
+    },
+    {
+      "number": 3,
+      "units": [
+        7,
+        8,
+        9
+      ],
+      "title": "Units 7-9: Telling the Time, My Family, Gardening",
+      "file": "units-07-09-time-family-gardening.md",
+      "lessons": 9,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "writing_drawing_tasks": 3,
+      "svg_specs": 9,
+      "status": "qc"
+    },
+    {
+      "number": 4,
+      "units": [
+        10,
+        11,
+        12
+      ],
+      "title": "Units 10-12: A Letter to a Friend, A Holiday Trip, Making Friends",
+      "file": "units-10-12-letter-trip-friends.md",
+      "lessons": 9,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "writing_drawing_tasks": 3,
+      "svg_specs": 9,
+      "status": "qc"
+    },
+    {
+      "number": 5,
+      "units": [
+        13,
+        14,
+        15
+      ],
+      "title": "Units 13-15: Planning to Visit the Book Fair, Poem: Tears of the Earth, Environment Pollution",
+      "file": "units-13-15-book-fair-poem-pollution.md",
+      "lessons": 9,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "writing_drawing_tasks": 3,
+      "svg_specs": 9,
+      "status": "qc"
+    },
+    {
+      "number": 6,
+      "units": [
+        16,
+        17,
+        18
+      ],
+      "title": "Units 16-18: Talking with a Nepalese Boy, The Land of Mountains, Caring for Others",
+      "file": "units-16-18-nepal-mountains-caring.md",
+      "lessons": 9,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "writing_drawing_tasks": 3,
+      "svg_specs": 9,
+      "status": "qc"
+    }
+  ],
+  "totals": {
+    "units": 18,
+    "files": 6,
+    "lessons": 54,
+    "mcq": 90,
+    "exercises": 60,
+    "short_questions": 48,
+    "writing_drawing_tasks": 18,
+    "svg_specs": 54
+  },
+  "sources": [
+    "oriole.com.bd Class 4 English সূচিপত্র (১৮ Unit, নাম/ক্রম/পৃষ্ঠা)",
+    "nctbbooks.com Class 4 English for Today 2026-2027 (১৮ Unit)",
+    "kidsschoolbd.com Class 4 English Unit তালিকা",
+    "sattacademy/ebidyaloy Unit যাচাই"
+  ],
+  "unverified_notes": [
+    "নতুন NCTB বইয়ের ১৮ Unit গৃহীত; পুরনো ৪২ Unit-এর সংস্করণ (About Me... The Lion and the Mouse) কিছু সূত্রে এখনো দেখা যায় — রূপভেদ নোটে রাখা, নেওয়া হয়নি।",
+    "নির্দিষ্ট লেখক/সংস্করণ/ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি।",
+    "প্রতি Unit-এ ৩ lesson-এর ভাগ ও ৩ Unit করে ফাইল ভাগ সম্পাদকীয়।",
+    "Unit 14 শিরোনামে রূপভেদ: Tears of the Earth / Poem: Tears of the Earth — দ্বিতীয়টি গৃহীত।"
+  ]
+}
