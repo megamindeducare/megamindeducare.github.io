@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" href="assets/megamind-logo.png"><link rel="apple-touch-icon" href="assets/megamind-logo.png">
 <title>Megamind Educare — বাংলায় ডিজিটাল পাঠ্যবই</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Baloo+Da+2:wght@600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Baloo+Da+2:wght@600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 :root{--purple:#5b21b6;--purple2:#7c3aed;--deep:#2a0a4a;--maroon:#7f1d3a;--maroon2:#9d2449;--gold:#f5b942;--ink:#241433;--mut:#6b5b7d;--bg:#faf8ff;--lav:#efe8ff;--card:#fff;--line:#e7ddf7;--green:#15803d}
@@ -5081,6 +5081,327 @@ document.querySelectorAll('a.logo').forEach(function(a){a.addEventListener('clic
 /* load index and render shelf from it */
 abEnsure(function(){renderClasses();renderBooks()});
 </script>
-<!-- megamind build 2026-12-27c: top nav restored, AI teacher removed -->
+<!-- ===== Font readability + book-page reader (2026-12-28) ===== -->
+<style>
+:root{--mut:#46335c;--ink:#1d1029;--reader-scale:1}
+html{font-size:16px}
+body{font-family:"Inter","Hind Siliguri","Noto Sans Bengali",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.65;letter-spacing:0;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,h4,.display{font-family:"Baloo Da 2","Inter","Hind Siliguri","Noto Sans Bengali",sans-serif;line-height:1.35;letter-spacing:0}
+p,li{line-height:1.8}
+button,input,select,textarea{font-family:inherit}
+small{font-size:max(13.5px,.85em)}
+::placeholder{color:#5f5170;opacity:1}
+.logo b{font-size:22px}.logo small{font-size:13px;letter-spacing:.08em}
+.topbar{font-size:14.5px;line-height:1.6}
+.nav nav a{font-size:16.5px;color:#38254d;line-height:1.5}
+.btn{font-size:16.5px;line-height:1.5}
+.badge{font-size:15px}
+.heroKicker{font-size:17.5px;color:#0b5f57}
+.hero .sub{font-size:19px;color:#453154;line-height:1.8}
+.heroStats{font-size:16.5px;color:#453154;line-height:1.6}
+.kicker{font-size:15.5px}
+.secHead p{font-size:17.5px;color:var(--mut);line-height:1.8}
+.step p,.feat p{font-size:16.5px;color:#46335c;line-height:1.8}
+.chip{font-size:13.5px}
+.shelfSec .secHead p{color:#f0dfbc;font-size:17.5px}
+.mediumTabs button{font-size:16.5px}
+.shelfQ small{font-size:14.5px;color:#f7e7c8}
+.search input{font-size:16.5px;color:#1d1029}
+.classBtn .readyTag{font-size:13.5px}
+.classBtn .plate b{font-size:17.5px;line-height:1.4}
+.classBtn .plate span{font-size:14px;color:#5f4214;line-height:1.5}
+.cover small{font-size:14px;opacity:1;line-height:1.5}
+.cover h4{font-size:26px;line-height:1.4}
+.cover .ch{font-size:14px;line-height:1.5}
+.bookMeta{font-size:16.5px;color:#f0e4ff;line-height:1.65}
+.note3 div{font-size:16px;line-height:1.7}
+.check{font-size:16.5px;line-height:1.65}
+.soonCard p{font-size:16px;color:#46335c;line-height:1.75}
+footer{color:#e6d9c3;font-size:16px;line-height:1.7}
+footer a{color:#e6d9c3;font-size:16px;line-height:1.65;padding:6px 0}
+.footBottom{font-size:14.5px;color:#e6d9c3;line-height:1.65}
+.crumb{font-size:15.5px;color:#46335c;line-height:1.6}
+.lessonHero p{font-size:17.5px;color:#f3eaff;line-height:1.8}
+.tab{font-size:16px;line-height:1.5}
+.chBtn{font-size:17px;line-height:1.55}
+.chBtn small{font-size:14.5px;color:#46335c;line-height:1.55}
+.lessonBtn{font-size:16.5px;line-height:1.55}
+.md{font-size:calc(18.5px*var(--reader-scale));line-height:1.9;color:#2c1c3d}
+.md p{margin:14px 0}
+.md table{font-size:calc(16px*var(--reader-scale));line-height:1.65}
+.md th,.md td{padding:9px 10px}
+.md pre{font-size:15.5px;line-height:1.7}
+.ascii{font-size:15.5px;line-height:1.75}
+.figNote small{font-size:14.5px;color:#46335c;line-height:1.65}
+.figSpec ul{color:#2c1c3d}
+.q h3{font-size:21px;line-height:1.6}
+.opt{font-size:17px;line-height:1.65;padding:14px 18px}
+.feedback{font-size:16.5px;line-height:1.75}
+.quizTop{font-size:16.5px}
+.widget{font-size:16.5px;line-height:1.75}
+.widget .out{font-size:20px;line-height:1.65}
+.numLine .tick span{font-size:14.5px;color:#46335c}
+.barLabels span{font-size:15px;color:#46335c;line-height:1.55}
+.dashCard span{font-size:15.5px;color:#46335c;line-height:1.6}
+.dashSec{font-size:16.5px;line-height:1.7}
+.savedBtn{font-size:16.5px;line-height:1.55}
+.savedBtn small{font-size:14.5px;color:#46335c;line-height:1.55}
+.bottomNav a{font-size:14px;color:#eadcff;line-height:1.4}
+.videoCap{font-size:17.5px;line-height:1.85}
+.sceneBtns button,.conceptNodes button{font-size:16px;line-height:1.55}
+.tpPromise{font-size:13.5px;color:#dceaff;letter-spacing:.18em;line-height:1.6}
+.tpSince{font-size:15px}
+.tpCard h3{font-size:19px;line-height:1.45}
+.tpCard p{font-size:15px;color:#ffe1a1;line-height:1.6}
+.tpMainRow .tpCard h3{font-size:24px}
+.tpMainRow .tpCard p{font-size:16.5px}
+.tpFoot{font-size:16.5px;color:#46335c;line-height:1.9}
+.tpRow b{font-size:14.5px;color:#46335c;line-height:1.55}
+.tpRow span{font-size:17.5px;line-height:1.65}
+.tpPhotoCap span{font-size:16px;color:#ffe1a1;line-height:1.6}
+.tpHomeBand p{font-size:17px;color:#e3efff;line-height:1.8}
+#allBooksView{font-size:17px;line-height:1.7;color:#241433}
+#allBooksView h2{line-height:1.4}
+#allBooksView select,#allBooksView input{font-size:16.5px;color:#241433}
+#allBooksView .abBtn{font-size:16.5px;font-weight:700;line-height:1.5}
+#allBooksView .abCard{font-size:17px;line-height:1.65;color:#241433}
+#allBooksView .abCard small{font-size:14.5px;color:#5d4c36;line-height:1.6}
+#abCrumb{color:#5d4c36!important;font-size:15.5px;line-height:1.65}
+#abBook>p[style],#abChapter>p[style]{color:#5d4c36!important;font-size:15.5px}
+#abReader{font-size:calc(18px*var(--reader-scale));line-height:1.9;color:#241433}
+#abReader h1{font-size:calc(30px*var(--reader-scale));line-height:1.4;margin:18px 0 12px}
+#abReader h2{font-size:calc(26px*var(--reader-scale));line-height:1.45;margin:22px 0 10px}
+#abReader h3{font-size:calc(22px*var(--reader-scale));line-height:1.5;margin:20px 0 8px}
+#abReader h4{font-size:calc(20px*var(--reader-scale));line-height:1.55;margin:18px 0 8px}
+#abReader p,#abReader li{line-height:1.9}
+#abReader table{font-size:calc(16px*var(--reader-scale));line-height:1.65}
+#abReader pre{font-size:15.5px;line-height:1.7}
+/* book-page reader */
+.mgReaderBar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0 10px}
+.mgReaderBar .mgLbl{font-weight:700;font-size:15.5px;color:#46335c;margin-right:2px}
+.mgReaderBar button,.mgPageNav button{border:2px solid #d8c3a5;background:#fff;color:#38254d;border-radius:999px;padding:9px 16px;font-size:15.5px;font-weight:700;line-height:1.45;cursor:pointer;min-height:44px}
+.mgReaderBar button.on{background:#7a1f4d;border-color:#7a1f4d;color:#fff}
+.mgReaderBar .mgZoomVal{font-weight:800;font-size:15.5px;min-width:52px;text-align:center;color:#38254d}
+.mgPage{background:#fffdf7;border:1px solid #ead9c2;border-left:6px solid #d8b978;border-radius:6px 16px 16px 6px;padding:22px 24px;box-shadow:0 10px 26px rgba(90,60,20,.10)}
+.mgPageMode .mgPage{display:none;min-height:52vh}
+.mgPageMode .mgPage.mgOn{display:block}
+.mgScrollMode .mgPage{margin-bottom:18px}
+.mgPageNav{display:flex;gap:10px;align-items:center;justify-content:space-between;margin:14px 0 6px}
+.mgPageNav button{background:#7a1f4d;border-color:#7a1f4d;color:#fff;flex:0 1 auto}
+.mgPageNav button:disabled{background:#cbb9a3;border-color:#cbb9a3;color:#fff;cursor:default}
+.mgPageNo{font-weight:800;font-size:16.5px;color:#38254d;white-space:nowrap}
+@keyframes mgFlipNext{from{opacity:.25;transform:perspective(900px) rotateY(7deg) translateX(18px)}to{opacity:1;transform:none}}
+@keyframes mgFlipPrev{from{opacity:.25;transform:perspective(900px) rotateY(-7deg) translateX(-18px)}to{opacity:1;transform:none}}
+.mgFlipNext{animation:mgFlipNext .32s ease;transform-origin:left center}
+.mgFlipPrev{animation:mgFlipPrev .32s ease;transform-origin:right center}
+@media(max-width:900px){
+ .md{font-size:calc(17.5px*var(--reader-scale))}
+ .md table{font-size:calc(15px*var(--reader-scale))}
+ .topbar{font-size:14px}
+ .videoCap{font-size:16.5px}
+ .mgPage{padding:18px 16px}
+}
+@media(max-width:820px){
+ .tpMainRow .tpCard h3{font-size:17px;line-height:1.45}
+ .tpMainRow .tpCard p{font-size:14px;line-height:1.55}
+ .tpRestRow .tpCard h3{font-size:14.5px;line-height:1.4}
+ .tpRestRow .tpCard p{font-size:13px;line-height:1.5}
+}
+@media(max-width:520px){
+ .logo b{font-size:19px}
+ .nav .btn{font-size:15px}
+ .nav nav a{font-size:16px}
+ .cover h4{font-size:21px}
+ .cover .ch{font-size:13.5px}
+ .mgReaderBar button,.mgPageNav button{padding:9px 12px;font-size:15px}
+ .mgPageNo{font-size:15.5px}
+}
+@media(prefers-reduced-motion:reduce){
+ .mgFlipNext,.mgFlipPrev{animation:none}
+}
+</style>
+<script>
+(function(){
+"use strict";
+var PREF_KEY="megamindReaderPrefs";
+var prefs={mode:"page",zoom:1};
+try{var saved=JSON.parse(localStorage.getItem(PREF_KEY)||"null");if(saved){if(saved.mode==="scroll"||saved.mode==="page")prefs.mode=saved.mode;if(typeof saved.zoom==="number")prefs.zoom=Math.min(1.5,Math.max(.85,saved.zoom));}}catch(e){}
+function savePrefs(){try{localStorage.setItem(PREF_KEY,JSON.stringify(prefs));}catch(e){}}
+function applyZoom(){document.documentElement.style.setProperty("--reader-scale",String(prefs.zoom));}
+applyZoom();
+function toBn(n){return String(n).replace(/\d/g,function(d){return "০১২৩৪৫৬৭৮৯"[+d];});}
+/* pure pagination: items=[{w:weight,keep:keepWithNext}] -> [[indices],...] */
+function mgMakePages(items,target){
+ var pages=[],cur=[],curW=0;
+ for(var i=0;i<items.length;i++){
+  var w=Math.max(1,items[i].w||1);
+  if(cur.length&&curW+w>target&&!items[i-1].keep){
+   pages.push(cur);cur=[];curW=0;
+  }
+  cur.push(i);curW+=w;
+  if(curW>=target&&!items[i].keep&&i<items.length-1){
+   pages.push(cur);cur=[];curW=0;
+  }
+ }
+ if(cur.length)pages.push(cur);
+ return pages.length?pages:[[]];
+}
+window.mgMakePages=mgMakePages;
+function blockWeight(el){
+ var t=(el.textContent||"").replace(/\s+/g," ").trim();
+ var w=t.length+40;
+ var tag=el.tagName||"";
+ if(/^H[1-4]$/.test(tag))w+=180;
+ if(tag==="TABLE"||tag==="PRE")w+=420;
+ if(tag==="UL"||tag==="OL")w+=120;
+ if(el.querySelector&&el.querySelector("img,svg,canvas,table"))w+=420;
+ return w;
+}
+function keepWithNext(el,next){
+ if(!next)return false;
+ var tag=el.tagName||"";
+ if(/^H[1-4]$/.test(tag))return true;
+ var t=(el.textContent||"").trim();
+ var isQ=/(MCQ|প্রশ্ন|অনুশীলনী|সৃজনশীল)/.test(t)||/^\s*([0-9০-৯]+[.)]|প্রশ্ন\s*[0-9০-৯]+)/.test(t);
+ var nextTag=next.tagName||"";
+ if(isQ&&(nextTag==="UL"||nextTag==="OL"||nextTag==="TABLE"))return true;
+ if(isQ&&/^\s*([কখগঘ]|[a-dA-D])[.)]/.test((next.textContent||"").trim()))return true;
+ return false;
+}
+var readers=[];
+function setupReader(container){
+ if(!container||container.dataset.mgReader==="1")return;
+ var blocks=Array.prototype.slice.call(container.children).filter(function(el){
+  return !el.classList.contains("mgReaderBar")&&!el.classList.contains("mgPageNav");
+ });
+ if(blocks.length<3)return;
+ if((container.textContent||"").trim()==="লোড হচ্ছে…")return;
+ container.dataset.mgReader="1";
+ var bar=document.createElement("div");bar.className="mgReaderBar";
+ bar.innerHTML='<span class="mgLbl">📖 পড়ার ধরন:</span>'+
+  '<button type="button" data-mg-mode="page">📖 পৃষ্ঠা</button>'+
+  '<button type="button" data-mg-mode="scroll">↕ Scroll</button>'+
+  '<span class="mgLbl">Zoom:</span>'+
+  '<button type="button" data-mg-zoom="-1" aria-label="Zoom কমাও">−</button>'+
+  '<span class="mgZoomVal"></span>'+
+  '<button type="button" data-mg-zoom="1" aria-label="Zoom বাড়াও">+</button>';
+ var nav=document.createElement("div");nav.className="mgPageNav";
+ nav.innerHTML='<button type="button" data-mg-nav="-1">◀ 📖 আগের পৃষ্ঠা</button>'+
+  '<span class="mgPageNo" aria-live="polite"></span>'+
+  '<button type="button" data-mg-nav="1">পরের পৃষ্ঠা 📖 ▶</button>';
+ container.parentNode.insertBefore(bar,container);
+ container.parentNode.insertBefore(nav,container.nextSibling);
+ var state={container:container,blocks:blocks,bar:bar,nav:nav,page:0,pages:[]};
+ readers.push(state);
+ function target(){
+  var base=window.innerWidth<640?1250:1850;
+  return Math.round(base/prefs.zoom);
+ }
+ function render(keepRatio){
+  var ratio=state.pages.length>1?state.page/(state.pages.length-1):0;
+  /* flatten existing page wrappers back to blocks */
+  state.blocks.forEach(function(b){container.appendChild(b);});
+  Array.prototype.slice.call(container.querySelectorAll(":scope > .mgPage")).forEach(function(p){p.remove();});
+  var items=state.blocks.map(function(b,i){return{w:blockWeight(b),keep:keepWithNext(b,state.blocks[i+1])};});
+  var groups=mgMakePages(items,target());
+  state.pages=groups.map(function(g){
+   var page=document.createElement("div");page.className="mgPage";
+   g.forEach(function(idx){page.appendChild(state.blocks[idx]);});
+   container.appendChild(page);
+   return page;
+  });
+  state.page=keepRatio?Math.round(ratio*(state.pages.length-1)):0;
+  show(0);
+ }
+ function show(dir){
+  state.page=Math.max(0,Math.min(state.page,state.pages.length-1));
+  container.classList.toggle("mgPageMode",prefs.mode==="page");
+  container.classList.toggle("mgScrollMode",prefs.mode!=="page");
+  state.pages.forEach(function(p,i){
+   p.classList.toggle("mgOn",i===state.page);
+   p.classList.remove("mgFlipNext","mgFlipPrev");
+  });
+  if(prefs.mode==="page"&&dir&&state.pages[state.page]){
+   void state.pages[state.page].offsetWidth;
+   state.pages[state.page].classList.add(dir>0?"mgFlipNext":"mgFlipPrev");
+  }
+  nav.style.display=prefs.mode==="page"?"flex":"none";
+  nav.querySelector(".mgPageNo").textContent="পৃষ্ঠা "+toBn(state.page+1)+"/"+toBn(state.pages.length);
+  nav.querySelector('[data-mg-nav="-1"]').disabled=state.page<=0;
+  nav.querySelector('[data-mg-nav="1"]').disabled=state.page>=state.pages.length-1;
+  bar.querySelectorAll("[data-mg-mode]").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-mg-mode")===prefs.mode);});
+  bar.querySelector(".mgZoomVal").textContent=toBn(Math.round(prefs.zoom*100))+"%";
+ }
+ state.show=show;state.render=render;
+ state.go=function(dir){
+  if(prefs.mode!=="page")return;
+  var next=state.page+dir;
+  if(next<0||next>=state.pages.length)return;
+  state.page=next;show(dir);
+  try{bar.scrollIntoView({behavior:"smooth",block:"start"});}catch(e){}
+ };
+ bar.addEventListener("click",function(e){
+  var modeBtn=e.target.closest("[data-mg-mode]");
+  var zoomBtn=e.target.closest("[data-mg-zoom]");
+  if(modeBtn){prefs.mode=modeBtn.getAttribute("data-mg-mode");savePrefs();readers.forEach(function(r){r.show(0);});}
+  if(zoomBtn){
+   var steps=[.85,.925,1,1.1,1.25,1.4,1.5];
+   var idx=steps.reduce(function(best,s,i){return Math.abs(s-prefs.zoom)<Math.abs(steps[best]-prefs.zoom)?i:best;},0);
+   idx=Math.max(0,Math.min(steps.length-1,idx+parseInt(zoomBtn.getAttribute("data-mg-zoom"),10)));
+   prefs.zoom=steps[idx];savePrefs();applyZoom();
+   readers.forEach(function(r){r.render(true);});
+  }
+ });
+ nav.addEventListener("click",function(e){
+  var b=e.target.closest("[data-mg-nav]");
+  if(b)state.go(parseInt(b.getAttribute("data-mg-nav"),10));
+ });
+ var touchX=null,touchY=null;
+ container.addEventListener("touchstart",function(e){
+  if(e.touches.length===1){touchX=e.touches[0].clientX;touchY=e.touches[0].clientY;}
+ },{passive:true});
+ container.addEventListener("touchend",function(e){
+  if(touchX===null||prefs.mode!=="page")return;
+  var dx=e.changedTouches[0].clientX-touchX;
+  var dy=e.changedTouches[0].clientY-touchY;
+  touchX=null;
+  if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.4)state.go(dx<0?1:-1);
+ },{passive:true});
+ render(false);
+}
+function scanReaders(){
+ var ab=document.getElementById("abReader");
+ if(ab)setupReader(ab);
+ var readBody=document.getElementById("readBody");
+ if(readBody){
+  var mds=readBody.querySelectorAll(":scope > .md");
+  /* last .md in read panel is the lesson body; intro stays as-is */
+  if(mds.length)setupReader(mds[mds.length-1]);
+ }
+}
+var scanTimer=null;
+function scheduleScan(){clearTimeout(scanTimer);scanTimer=setTimeout(scanReaders,60);}
+if(window.MutationObserver){
+ var mo=new MutationObserver(function(muts){
+  for(var i=0;i<muts.length;i++){
+   var t=muts[i].target;
+   if(t&&t.closest&&t.closest(".mgPage,.mgReaderBar,.mgPageNav"))continue;
+   scheduleScan();return;
+  }
+ });
+ mo.observe(document.body,{childList:true,subtree:true});
+}
+document.addEventListener("keydown",function(e){
+ if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return;
+ var tag=(document.activeElement&&document.activeElement.tagName)||"";
+ if(tag==="INPUT"||tag==="SELECT"||tag==="TEXTAREA")return;
+ var visible=readers.filter(function(r){return r.container.offsetParent!==null||r.container.getClientRects().length;});
+ if(!visible.length)return;
+ visible[visible.length-1].go(e.key==="ArrowRight"?1:-1);
+});
+scanReaders();
+})();
+</script>
+<!-- megamind build 2026-12-28 font readability + book-page reader -->
 </body>
 </html>
