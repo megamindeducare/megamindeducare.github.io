@@ -205,7 +205,7 @@ input[type=range]{width:100%;accent-color:var(--purple);min-height:40px}
 .bottomNav a span{display:block;font-size:21px}.bottomNav a.on{background:linear-gradient(120deg,var(--purple2),var(--maroon2));color:#fff}
 #homeView{display:block}
 @media(max-width:900px){
- .nav nav{display:none}.heroGrid{grid-template-columns:1fr;padding-top:38px;padding-bottom:48px}.heroBtns .btn{flex:1 1 0;padding:13px 14px;text-align:center}
+ .heroGrid{grid-template-columns:1fr;padding-top:38px;padding-bottom:48px}.heroBtns .btn{flex:1 1 0;padding:13px 14px;text-align:center}
  .steps,.featGrid,.note3{grid-template-columns:1fr}.classGrid{grid-template-columns:repeat(4,1fr)}
  .bookGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.parentGrid,.cubeWrap{grid-template-columns:1fr}
  .footGrid{grid-template-columns:1fr 1fr}.chapterList,.lessonList{grid-template-columns:1fr}
@@ -405,7 +405,7 @@ footer a{color:#d8c9ae}
 <div class="topbar"><div class="wrap"><span>🎓 প্রথম থেকে দ্বাদশ শ্রেণির পাঠ্যবই · সম্পূর্ণ বাংলায় · বিনামূল্যে</span><span><b>১৭,১৫৮টি</b> পাঠ</span><span>·</span><span><b>৪৭,১৪৫টি</b> MCQ</span></div></div>
 <header><div class="wrap nav">
 <a class="logo" href="#top" aria-label="Megamind Educare — হোমে ফিরুন"><span class="logoMark"><img src="assets/megamind-logo.png" alt="Megamind Educare লোগো" width="54" height="54"></span><span><b>Megamind</b><small>Educare</small></span></a>
-<nav><a href="#top">হোম</a><a href="#shelf">বইয়ের তাক</a><a href="#teachers">Teacher Panel</a><a href="#dashboard">আমার ড্যাশবোর্ড</a><a href="#ai">AI শিক্ষক</a><a href="#parents">অভিভাবক ও শিক্ষক</a></nav>
+<nav aria-label="প্রধান মেনু"><a href="#top">হোম</a><a href="#shelf">বইয়ের তাক</a><a href="#teachers">Teacher Panel</a><a href="#dashboard">আমার ড্যাশবোর্ড</a><a href="#parents">অভিভাবক ও শিক্ষক</a><a href="#contact">যোগাযোগ</a></nav>
 <a class="btn btnP" href="#shelf">পড়া শুরু করো</a>
 </div></header>
 <div id="homeView">
@@ -440,7 +440,6 @@ footer a{color:#d8c9ae}
 <div class="feat"><div class="ic" style="background:#fef3c7">📐</div><h3>ইন্টার‌্যাক্টিভ চিত্র ও ৩ডি<span class="chip chipNow">এখনই আছে</span></h3><p>ভগ্নাংশের বার, সংখ্যারেখা, কোণ, স্তম্ভলেখ — স্লাইডার টেনে নিজে পরীক্ষা করে বোঝো; ঘনকটা আঙুলে ঘোরাও।</p></div>
 <div class="feat"><div class="ic" style="background:#dcfce7">📊</div><h3>অগ্রগতি ও সেভ করা পাঠ<span class="chip chipNow">এখনই আছে</span></h3><p>কোন পাঠ শেষ করলে, কোনটা সেভ রাখলে — ড্যাশবোর্ডে সব দেখা যাবে। এই ব্রাউজারেই সেভ থাকে।</p></div>
 <div class="feat"><div class="ic" style="background:#fce7f3">🎬</div><h3>ভিডিও পাঠ<span class="chip chipNow">এখনই আছে</span></h3><p>প্রতিটি অধ্যায়ে অ্যানিমেটেড ভিডিও পাঠ — চালু, থামানো, দৃশ্য বেছে নেওয়া আর ক্যাপশনসহ ধাপে ধাপে মূল ধারণা।</p></div>
-<div class="feat"><div class="ic" style="background:#ffe4e6">🤖</div><h3>AI শিক্ষক<span class="chip chipSoon">শীঘ্রই আসছে</span></h3><p>বাংলায় প্রশ্ন করলে ধাপে ধাপে বুঝিয়ে দেওয়ার AI শিক্ষক আসছে — আসল AI সংযোগ দিয়েই, নকল চ্যাট নয়।</p></div>
 </div>
 </div></section>
 
@@ -481,25 +480,13 @@ footer a{color:#d8c9ae}
 <div class="check"><i>✓</i>Class 1–12 সব বই এক জায়গায়, অধ্যায় ধরে সাজানো</div>
 </div></div></section>
 
-<section id="ai"><div class="wrap">
-<div class="ctaBand">
-<div><h2>🤖 AI শিক্ষক — শীঘ্রই আসছে</h2><p>কঠিন অঙ্ক ধাপে ধাপে বোঝানো, অধ্যায়ের প্রশ্নের উত্তর, ভুল উত্তরের ব্যাখ্যা — সব বাংলায়। আসল AI API সংযোগের সিদ্ধান্ত হলেই চালু হবে; ততদিন পাঠ আর MCQ পরীক্ষাই তোমার সঙ্গী।</p></div>
-<button class="btn" style="background:#fff;color:var(--maroon)" onclick="openMath()">ততদিন গণিত পড়ো →</button>
-</div>
-<div class="soonGrid" style="margin-top:26px">
-<div class="soonCard"><div class="ic">🎬</div><h3>ভিডিও লাইব্রেরি</h3><p>প্রতিটি অধ্যায়ের ভিডিও ট্যাবে অ্যানিমেটেড পাঠ এখনই দেখা যাচ্ছে।</p></div>
-<div class="soonCard"><div class="ic">📄</div><h3>PDF রিডার</h3><p>বইয়ের PDF পেজ ধরে পড়ার ব্যবস্থা — শীঘ্রই আসছে।</p></div>
-<div class="soonCard"><div class="ic">👩‍🏫</div><h3>শিক্ষক ড্যাশবোর্ড</h3><p>শিক্ষক ও কনটেন্টদাতাদের জন্য আলাদা ড্যাশবোর্ড — শীঘ্রই আসছে।</p></div>
-<div class="soonCard"><div class="ic">🛠️</div><h3>অ্যাডমিন ও CMS</h3><p>কনটেন্ট পরিচালনার প্যানেল — শীঘ্রই আসছে।</p></div>
-</div>
-</div></section>
 
 <footer id="contact"><div class="wrap">
 <div class="footGrid">
 <div><a class="logo" href="#top" style="color:#fff" aria-label="Megamind Educare — হোমে ফিরুন"><span class="logoMark"><img src="assets/megamind-logo.png" alt="Megamind Educare লোগো" width="54" height="54" loading="lazy"></span><span><b>Megamind</b><small>Educare</small></span></a>
 <p>প্রথম থেকে দ্বাদশ শ্রেণির পাঠ্যবই — পাঠ, অনুশীলনী, MCQ পরীক্ষা আর ইন্টারঅ্যাক্টিভ চিত্র দিয়ে, সম্পূর্ণ বাংলায় ও বিনামূল্যে। Promise to Give Quality Education.</p></div>
 <div><h4>শ্রেণি</h4><a href="#shelf" onclick="pickClass(6)">ষষ্ঠ শ্রেণি</a><a href="#shelf" onclick="pickClass(7)">সপ্তম শ্রেণি</a><a href="#shelf" onclick="pickClass(8)">অষ্টম শ্রেণি</a><a href="#shelf">সব শ্রেণির বই</a></div>
-<div><h4>শিখুন</h4><a href="#shelf">বইয়ের তাক</a><a href="#teachers">Teacher Panel</a><a href="#dashboard">আমার ড্যাশবোর্ড</a><a href="#ai">AI শিক্ষক</a><a href="#parents">অভিভাবক ও শিক্ষক</a></div>
+<div><h4>শিখুন</h4><a href="#shelf">বইয়ের তাক</a><a href="#teachers">Teacher Panel</a><a href="#dashboard">আমার ড্যাশবোর্ড</a><a href="#parents">অভিভাবক ও শিক্ষক</a><a href="#contact">যোগাযোগ</a></div>
 <div><h4>যোগাযোগ</h4><p class="footContact">📍 Joramtol, Kumira, Sitakunda, Chattogram<br>📞 Call <a href="tel:+8801836923013">+880 1836-923013</a> | <a href="tel:+8801854165959">+880 1854-165959</a><br>🌐 <a href="https://www.megamindeducare.com" target="_blank" rel="noopener">www.megamindeducare.com</a></p></div>
 </div>
 <div class="footBottom"><span>© Megamind Educare — সবার জন্য সহজ পড়াশোনা</span><span>পাঠের ধারা: NCTB পাঠ্যবই অনুসরণে</span></div>
@@ -585,7 +572,7 @@ footer a{color:#d8c9ae}
 <a href="#shelf"><span>📚</span>বইয়ের তাক</a>
 <a href="#teachers"><span>👨‍🏫</span>শিক্ষক</a>
 <a href="#dashboard"><span>📊</span>ড্যাশবোর্ড</a>
-<a href="#ai"><span>🤖</span>AI শিক্ষক</a>
+<a href="#contact"><span>📞</span>যোগাযোগ</a>
 </nav>
 
 <script>
@@ -948,7 +935,7 @@ function syncNav(){
  else if(currentView==="teachers"||currentView==="teacher")idx=2;
  else if(currentView==="dash")idx=3;
  else if(lastHomeHash==="#shelf")idx=1;
- else if(lastHomeHash==="#ai")idx=4;
+ else if(lastHomeHash==="#contact")idx=4;
  document.querySelectorAll("#bottomNav a").forEach(function(b,i){b.classList.toggle("on",i===idx)});
 }
 function pushNav(state){try{history.pushState(state,"")}catch(e){historyWorks=false}}
@@ -4948,7 +4935,7 @@ window.addEventListener("load",function(){try{renderClasses();renderBooks();if(c
 
 <!-- ===== Megamind All Books Viewer v20261227b fixed-overlay (data/ markdown) ===== -->
 <style>
-@media(max-width:1150px){.nav nav{display:none}.nav{gap:14px}.nav .btn{padding:10px 16px;white-space:nowrap}}
+@media(max-width:1150px){.nav{flex-wrap:wrap;gap:8px 14px;padding-top:10px;padding-bottom:8px}.nav nav{order:3;flex:1 1 100%;display:flex;gap:20px;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:4px 2px 6px;border-top:1px solid var(--line)}.nav nav::-webkit-scrollbar{display:none}.nav nav a{flex:none;padding:6px 2px;font-size:15.5px}.nav .btn{padding:10px 16px;white-space:nowrap}section,footer,#top{scroll-margin-top:148px}}
 @media(max-width:520px){.logo b{font-size:18px}.logoMark{width:44px;height:44px}.nav .btn{font-size:14px;padding:9px 13px}.cover h4{font-size:20px}.cover .ch{font-size:11.5px;right:10px;bottom:14px}.cover .sym{font-size:34px;bottom:14px}}
 #allBooksView{display:none;position:fixed;inset:0;z-index:9999;overflow-y:auto;-webkit-overflow-scrolling:touch;background:#fdf8ee;padding:16px 12px 90px}
 #allBooksView .abWrap{max-width:900px;margin:auto}
@@ -4989,7 +4976,7 @@ function abEnsure(cb){
  if(AB){cb();return}
  if(AB_LOADING){AB_LOADING.push(cb);return}
  AB_LOADING=[cb];
- fetch('books-index.json?v=20261227b').then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(d){AB=d.books;
+ fetch('books-index.json?v=20261227c').then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(d){AB=d.books;
   var cs={};AB.forEach(function(b){cs[b['class']]=1});
   var sel=document.getElementById('abClass');
   Object.keys(cs).sort(function(a,b){return parseInt(a)-parseInt(b)}).forEach(function(c){var o=document.createElement('option');o.value=c;o.textContent='Class '+c;sel.appendChild(o)});
@@ -5094,5 +5081,6 @@ document.querySelectorAll('a.logo').forEach(function(a){a.addEventListener('clic
 /* load index and render shelf from it */
 abEnsure(function(){renderClasses();renderBooks()});
 </script>
+<!-- megamind build 2026-12-27c: top nav restored, AI teacher removed -->
 </body>
 </html>
