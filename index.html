@@ -8484,5 +8484,109 @@ form{margin:0}
  }
 })();
 </script>
+
+<style>
+/* MM-REFERENCE-MATCH 2026-12-28: desktop+mobile reference look */
+header{background:#0A2144!important}
+.v3MainNav a,.v3MainNav button{border-radius:999px;color:#fff}
+.v3MainNav a.on,.v3MainNav button.on{background:#FFC531!important;color:#142B50!important}
+.hero{background:linear-gradient(180deg,#EAF4FF,#F7FBFF 70%,#fff)!important}
+html[data-theme="dark"] .hero{background:linear-gradient(180deg,#0A2144,#071426)!important}
+.heroGrid{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);padding-top:38px;padding-bottom:38px;gap:30px}
+.hero h1{font-size:clamp(44px,5vw,68px);color:#10294E}
+html[data-theme="dark"] .hero h1{color:#fff}
+.hero h1 .v3Accent{color:#7C3AED}
+.v3HeroBadge{display:none}
+.v3HeroNote{display:none}
+.hero .sub{font-size:clamp(19px,2vw,25px);font-weight:700;color:#10294E;margin-bottom:22px}
+html[data-theme="dark"] .hero .sub{color:#EAF2FF}
+.v3HeroSide{grid-template-columns:minmax(0,1fr) 205px;gap:18px}
+.v3HeroArt{min-height:360px;border:0;border-radius:24px;box-shadow:none;background:#DCEEFF}
+.v3HeroArt img.mmHeroImg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.v3HeroArt .mmSlogan{position:absolute;top:18px;right:14px;max-width:46%;text-align:center;font-weight:800;color:#10294E;
+ font-size:clamp(15px,1.6vw,21px);line-height:1.35;text-shadow:0 1px 0 #fff,0 2px 10px rgba(255,255,255,.85);
+ transform:rotate(-4deg);border-bottom:4px solid #E11D48;padding-bottom:5px}
+.v3ArtChip{display:none!important}
+.v3StatsCard{border-radius:18px}
+.v3StatsCard h2{background:#1769E8}
+.classGrid{grid-template-columns:repeat(10,minmax(0,1fr));gap:10px}
+.classBtn{min-height:118px;padding:13px 10px 10px;border-radius:16px;color:#10294E}
+.classBtn:nth-child(1){background:#A8E063!important}.classBtn:nth-child(2){background:#8ED6FF!important}
+.classBtn:nth-child(3){background:#FFC46B!important}.classBtn:nth-child(4){background:#D8B4FE!important}
+.classBtn:nth-child(5){background:#6EE7A8!important}.classBtn:nth-child(6){background:#93C5FD!important}
+.classBtn:nth-child(7){background:#FDBA74!important}.classBtn:nth-child(8){background:#86EFAC!important}
+.classBtn:nth-child(9){background:#F9A8D4!important}.classBtn:nth-child(10){background:#A5B4FC!important}
+.classBtn .v3ClassNum{font-size:34px;color:#10294E}
+.classBtn .v3ClassName{font-size:14.5px;color:#10294E;line-height:1.3}
+.classBtn .v3ClassBooks{display:none}
+.classBtn .v3ClassIc{display:none}
+.classBtn img.mmClassThumb{position:absolute;right:0;bottom:0;width:56%;height:62%;object-fit:cover;object-position:center 15%;
+ border-radius:14px 0 16px 0;mix-blend-mode:multiply;opacity:.96}
+.featGrid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.v3Feat{min-height:104px;padding:16px}
+.v3Feat b{font-size:17px}
+@media(min-width:1081px){
+ .bottomNav{display:flex;position:fixed;left:50%;transform:translateX(-50%);bottom:10px;width:min(1120px,94vw);
+  z-index:10000;background:#0A2144;border-radius:22px;padding:8px;box-shadow:0 18px 42px rgba(4,18,40,.35)}
+ .bottomNav a{flex:1;color:#D7E6FA;font-weight:700;font-size:14px;text-decoration:none;text-align:center;
+  display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 2px;border-radius:16px}
+ .bottomNav a.on{color:#FFC531}
+ body{padding-bottom:104px}
+}
+@media(max-width:1080px){
+ .heroGrid{grid-template-columns:minmax(0,1fr)}
+ .classGrid{grid-template-columns:repeat(5,minmax(0,1fr))}
+}
+@media(max-width:680px){
+ .heroGrid{padding-top:18px;padding-bottom:22px;gap:14px}
+ .hero h1{font-size:clamp(38px,11.5vw,48px);line-height:1.18}
+ .hero .sub{font-size:19px;margin-bottom:16px}
+ .v3HeroSearch{border-radius:999px;flex-wrap:nowrap;padding:5px}
+ .v3HeroSearch input{flex:1 1 auto;font-size:15.5px;padding:10px 2px}
+ .v3HeroSearch select{display:none}
+ .v3HeroSearch button[type="submit"]{flex:none;padding:11px 22px}
+ .heroBtns{display:none}
+ .v3HeroSide{grid-template-columns:minmax(0,1fr)}
+ .v3HeroArt{min-height:270px;border-radius:20px}
+ .v3StatsCard{display:none}
+ .classGrid{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+ .classBtn{min-height:92px;padding:10px 7px 8px;border-radius:14px}
+ .classBtn .v3ClassNum{font-size:25px}
+ .classBtn .v3ClassName{font-size:12px}
+ .classBtn img.mmClassThumb{width:62%;height:54%}
+ .featGrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+ .v3Feat{min-height:104px;padding:12px 8px;text-align:center;align-items:center}
+ .v3Feat span{display:none}.v3Feat .v3FeatGo{display:none}
+ .v3Feat b{font-size:13.5px}
+ .v3Feat .v3FeatIc{width:46px;height:46px}
+ .v3Feat.f5{display:none}
+}
+@media(max-width:430px){
+ .classBtn .v3ClassName{font-size:11px}
+ .v3HeroArt{min-height:240px}
+}
+</style>
+<script>
+/* MM-REFERENCE-MATCH JS: hero photo + class student thumbs */
+(function(){
+ function decorate(){
+  var art=document.querySelector(".v3HeroArt");
+  if(art&&!art.querySelector(".mmHeroImg")){
+   art.innerHTML='<img class="mmHeroImg" src="assets/hero-student.jpg" alt="বই হাতে হাসিমুখ ছাত্র">'+
+    '<span class="mmSlogan">তোমার শিক্ষা<br>আমাদের অঙ্গীকার</span>';
+  }
+  document.querySelectorAll("#classGrid .classBtn").forEach(function(btn,i){
+   if(!btn.querySelector(".mmClassThumb")){
+    var img=document.createElement("img");img.className="mmClassThumb";img.loading="lazy";img.alt="";
+    img.src="assets/class-student-"+(i+1)+".jpg";btn.appendChild(img);
+   }
+  });
+ }
+ decorate();
+ var n=0,iv=setInterval(function(){decorate();if(++n>40)clearInterval(iv)},500);
+ var grid=document.getElementById("classGrid");
+ if(grid)new MutationObserver(decorate).observe(grid,{childList:true});
+})();
+</script>
 </body>
 </html>
