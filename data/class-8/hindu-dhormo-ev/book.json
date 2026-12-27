@@ -1,0 +1,139 @@
+{
+ "answer_key_pages": null,
+ "batch": "Hindu Religion Studies EV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ৮ অধ্যায় + পরিশিষ্ট, ৫৪ lesson, MCQ ১৩৫, ছোট ৭২, সৃজনশীল ২৭, অনুশীলনী ৯০, svg-spec ৫৪; বই qc সম্পূর্ণ ৯/৯ unit; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "chapters": [
+  {
+   "creative_questions": 3,
+   "file": "chapter-01-the-nature-of-god.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 1,
+   "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; বই pp.1–123, পরিশিষ্ট p.124 reported)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "The Nature of God"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-02-the-scripture.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 2,
+   "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "The Scripture"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-03-the-nature-and-belief-of-hinduism.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 3,
+   "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "The Nature and Belief of Hinduism"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-04-daily-practice-and-yogasana.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 4,
+   "pages": "unverified (reported pp.47–57; ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Daily Practice (Nitya Karma) and Seat of Meditation (Yogasana)"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-05-gods-and-goddesses-and-their-worships.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 5,
+   "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Gods and Goddesses and Their Worships"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-06-moral-teachings-in-religious-stories.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 6,
+   "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; উপাখ্যান বাছাই সম্পাদকীয়)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Moral Teachings in Religious Stories"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-07-avatar-and-ideal-biographies.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 7,
+   "pages": "unverified (নামভেদ: কোনো সূত্রে শুধু Ideal Biographies; ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Avatar and Ideal Biographies"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-08-hindu-religion-and-moral-values.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 8,
+   "pages": "unverified (reported p.110 থেকে; ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Hindu Religion and Moral Values"
+  },
+  {
+   "creative_questions": 3,
+   "file": "appendix-sanskrit-pronunciation-rules.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 9,
+   "pages": "unverified (reported p.124; ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Appendix: Rules for Pronouncing Sanskrit Mantras"
+  }
+ ],
+ "class": 8,
+ "edition": "2026 academic year, revised October 2025 (৮ অধ্যায় pp.1–123 + পরিশিষ্ট p.124 reported; সূচি rehmanahmad ও bcsjobguide-এ মিলেছে; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+ "group": null,
+ "publisher": "NCTB",
+ "slug": "class-8/hindu-dhormo-ev",
+ "status": "qc সম্পূর্ণ ৯/৯ unit (৮ অধ্যায় + পরিশিষ্ট, ৫৪ lesson, MCQ ১৩৫); verified নয় — rendered পেজ ও সাকিবের দেখা বাকি; সাইটে আপলোড বন্ধ",
+ "subject": "Hindu Religion Studies",
+ "title": "Hindu Religion Studies",
+ "toc_source": "rehmanahmad Class 8 Hindu Religion Studies (English Version) chapter guide, bcsjobguide (৮ অধ্যায়ের নাম/ক্রম মিলেছে; অধ্যায় ৭-এর নামভেদ নোটসহ)",
+ "totals": {
+  "chapters": 9,
+  "creative_questions": 27,
+  "lessons": 54,
+  "mcq": 135,
+  "practice": 90,
+  "short_questions": 72,
+  "svg_spec": 54
+ },
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি (অধ্যায় ৪ pp.47–57, অধ্যায় ৮ p.110 থেকে, পরিশিষ্ট p.124 reported)",
+  "অধ্যায় ৭-এর নামভেদ (Avatar and Ideal Biographies বনাম Ideal Biographies)",
+  "অধ্যায় ৬-এর উপাখ্যান বাছাই সম্পাদকীয়, ছাপা বইয়ের তালিকা নিশ্চিত নয়",
+  "lesson নাম/ক্রম সম্পাদকীয় সাজানো"
+ ],
+ "version": "English"
+}

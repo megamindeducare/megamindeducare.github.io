@@ -1,0 +1,75 @@
+{
+ "batch": "সংগীত শেষ batch (অধ্যায় ৪ বাংলাগান) সম্পন্ন 2026-12-27: ৬ lesson, MCQ ১৫, ছোট ৮, সৃজনশীল ৩, অনুশীলনী ১০, svg-spec ৬; বই qc সম্পূর্ণ ৪/৪ অধ্যায় (২৪ lesson, MCQ ৬০), শেষ lesson-এ পুরো বই revision; status qc, verified নয় (rendered পেজ ও সাকিবের দেখা বাকি)।",
+ "book_title": "সংগীত",
+ "chapters": [
+  {
+   "creative_questions": 3,
+   "file": "chapter-01-songiter-niti.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 1,
+   "pages": "unverified (তত্ত্বীয় অংশে; ছাপা বইয়ে সরাসরি যাচাই বাকি)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "সংগীতের নীতি"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-02-itihas.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 2,
+   "pages": "unverified (বাদ্যযন্ত্র পরিচিতি reported পৃ.২৬; ছাপা বইয়ে সরাসরি যাচাই বাকি)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "ইতিহাস"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-03-shastriya-songit.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 3,
+   "pages": "unverified (reported পৃ.৩১ থেকে; ছাপা বইয়ে সরাসরি যাচাই বাকি)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "শাস্ত্রীয়সংগীত"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-04-banglagan.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 4,
+   "pages": "unverified (reported পৃ.৫১ থেকে; ছাপা বইয়ে সরাসরি যাচাই বাকি)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "বাংলাগান"
+  }
+ ],
+ "class": 8,
+ "queue_number": 201,
+ "status": "qc সম্পূর্ণ (৪/৪ অধ্যায়)",
+ "subject": "সংগীত",
+ "toc_note": "মোট ৪ অধ্যায় — তত্ত্বীয় (reported পৃ.১–৩০): ১ সংগীতের নীতি (পরিভাষা; তাল ও ছন্দ প্রকরণ), ২ ইতিহাস (সংক্ষিপ্ত ইতিহাস; সংগীতগুণীদের জীবনী; বাদ্যযন্ত্র পরিচিতি reported পৃ.২৬); ব্যবহারিক (reported পৃ.৩১–৯৬): ৩ শাস্ত্রীয়সংগীত (পৃ.৩১ থেকে), ৪ বাংলাগান (পৃ.৫১ থেকে)। বই reported ১০২ পৃষ্ঠা, পরিমার্জিত অক্টোবর ২০২৪, ২০২৬ শিক্ষাবর্ষ। ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি unverified; দুই ভার্সনে একই বই, EV সারি #202 বাদ যাবে।",
+ "toc_sources": [
+  "allbook.bd ৮ম শ্রেণির সংগীত গাইড ২০২৬-২৭ (তত্ত্বীয় ২ অধ্যায় পরিচ্ছেদসহ, ব্যবহারিক ২ অধ্যায়)",
+  "rehmanahmad.com Sangeet Class 8 NCTB (তত্ত্বীয় পৃ.১–৩০, ব্যবহারিক পৃ.৩১–৯৬, শাস্ত্রীয়সংগীত পৃ.৩১, বাংলাগান পৃ.৫১, বাদ্যযন্ত্র পৃ.২৬, ১০২ পৃষ্ঠা, পরিমার্জিত অক্টোবর ২০২৪, ২০২৬ শিক্ষাবর্ষ)",
+  "nctbguide.online Class VIII Music Chapter 1 (সংগীতের নীতি, পরিভাষা ও তাল-ছন্দ)",
+  "students.bd ৮ম শ্রেণি সংগীত মূল বই (রাগ বিলাবল/কাফি উল্লেখ — যাচাই দুর্বল, unverified)"
+ ],
+ "totals_qc": {
+  "chapters": 4,
+  "creative_questions": 12,
+  "lessons": 24,
+  "mcq": 60,
+  "practice": 40,
+  "short_questions": 32,
+  "svg_spec": 24
+ },
+ "version": "Bangla"
+}

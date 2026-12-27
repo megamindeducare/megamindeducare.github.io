@@ -1,0 +1,90 @@
+{
+ "answer_key_pages": null,
+ "batch": "Islamic Studies EV পুরো বই এক বড় batch সম্পন্ন 2026-12-27: ৫ অধ্যায়, ৩০ lesson, MCQ ৭৫, ছোট ৪০, সৃজনশীল ১৫, অনুশীলনী ৫০, svg-spec ৩০; বই qc সম্পূর্ণ ৫/৫ অধ্যায়; status qc, verified নয়; সাইটে আপলোড/সিঙ্ক সাকিবের নির্দেশে বন্ধ।",
+ "chapters": [
+  {
+   "creative_questions": 3,
+   "file": "chapter-01-aqaid.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 1,
+   "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; বই ১৪৪ পৃষ্ঠা reported)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Aqaid"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-02-ibadat.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 2,
+   "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; বই ১৪৪ পৃষ্ঠা reported)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Ibadat"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-03-teachings-of-quran-and-hadith.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 3,
+   "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; বই ১৪৪ পৃষ্ঠা reported)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "The Teachings of Quran Majid and Hadith"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-04-akhlaq.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 4,
+   "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; বই ১৪৪ পৃষ্ঠা reported)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Akhlaq"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-05-ideal-lives.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 5,
+   "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি; বই ১৪৪ পৃষ্ঠা reported)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Ideal Lives"
+  }
+ ],
+ "class": 8,
+ "edition": "2026 academic year, revised October 2025 (5 chapters, 144 pages reported, 58 lessons reported; rehmanahmad chapter guide; printed pages not checked directly)",
+ "group": null,
+ "publisher": "NCTB",
+ "slug": "class-8/islam-ev",
+ "status": "qc সম্পূর্ণ (৫/৫ অধ্যায়, ৩০ lesson, MCQ ৭৫); verified নয় — rendered পেজ ও সাকিবের দেখা বাকি; সাইটে আপলোড বন্ধ",
+ "subject": "Islamic Studies",
+ "title": "Islamic Studies",
+ "toc_source": "rehmanahmad Class 8 Islamic Studies English Version chapter guide (5 chapters: Aqaid, Ibadat, The Teachings of Quran Majid and Hadith, Akhlaq, Ideal Lives)",
+ "totals": {
+  "chapters": 5,
+  "creative_questions": 15,
+  "lessons": 30,
+  "mcq": 75,
+  "practice": 50,
+  "short_questions": 40,
+  "svg_spec": 30
+ },
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি",
+  "lesson নাম/ক্রম সম্পাদকীয় সাজানো",
+  "58 lessons reported — Megamind কাঠামোতে অধ্যায়প্রতি ৬ lesson"
+ ],
+ "version": "English"
+}

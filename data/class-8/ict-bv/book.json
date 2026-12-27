@@ -1,0 +1,80 @@
+{
+ "batch": "Phase 2 Class 8 তথ্য ও যোগাযোগ প্রযুক্তি শেষ batch সম্পন্ন 2026-12-27: অধ্যায় ৪–৫, ১২ lesson, MCQ ৩০, ছোট ১৬, সৃজনশীল ৬, অনুশীলনী ২০, svg-spec ১২; বই qc সম্পূর্ণ ৫/৫ অধ্যায়, ৩০ lesson, MCQ ৭৫; MCQ উত্তরের অবস্থান প্রতি অধ্যায়ে ক=৪ খ=৪ গ=৪ ঘ=৩ coordinator script গুনে যাচাই; status qc, verified নয়।",
+ "book_title": "তথ্য ও যোগাযোগ প্রযুক্তি",
+ "chapters": [
+  {
+   "creative_questions": 3,
+   "file": "chapter-01-importance-of-ict.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 1,
+   "pages": "১–১৯",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "তথ্য ও যোগাযোগ প্রযুক্তির গুরুত্ব"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-02-computer-network.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 2,
+   "pages": "২০–৩৬",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "কম্পিউটার নেটওয়ার্ক"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-03-safe-and-ethical-use.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 3,
+   "pages": "৩৭–৫২",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ও নৈতিক ব্যবহার"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-04-spreadsheet.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 4,
+   "pages": "৫৩–৬৩",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "স্প্রেডশিটের ব্যবহার"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-05-internet-in-education-and-daily-life.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 5,
+   "pages": "৬৪–৭৮",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "শিক্ষা ও দৈনন্দিন জীবনে ইন্টারনেটের ব্যবহার"
+  }
+ ],
+ "class": 8,
+ "queue_number": 171,
+ "subject": "তথ্য ও যোগাযোগ প্রযুক্তি",
+ "toc_source": "পূর্ণ সূচি ৫ অধ্যায় একাধিক সূত্রে মিলেছে: rehmanahmad Class 8 ICT Bangla Version chapter guide (পরিমার্জিত অক্টোবর ২০২৪, ২০২৬ শিক্ষাবর্ষ, ৮৪ পৃষ্ঠা reported), talimit.net Class 8 ICT guide 2026, allbook.bd, sattacademy, accessiblebookbd; অধ্যায় ১ তথ্য ও যোগাযোগ প্রযুক্তির গুরুত্ব, ২ কম্পিউটার নেটওয়ার্ক, ৩ তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ও নৈতিক ব্যবহার, ৪ স্প্রেডশিটের ব্যবহার, ৫ শিক্ষা ও দৈনন্দিন জীবনে ইন্টারনেটের ব্যবহার; ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি — reported, unverified। একটি সূত্রে অধ্যায় ১-এর নামভেদ 'প্রাত্যহিক জীবনে তথ্য ও যোগাযোগ প্রযুক্তি' ও অধ্যায় ৫-এ 'প্রাত্যহিক' রূপ পাওয়া গেছে — নামভেদ unverified নোটে রাখা।",
+ "totals_qc": {
+  "chapters": 5,
+  "creative_questions": 15,
+  "lessons": 30,
+  "mcq": 75,
+  "practice": 50,
+  "short_questions": 40,
+  "svg_spec": 30
+ },
+ "version": "Bangla Version"
+}
