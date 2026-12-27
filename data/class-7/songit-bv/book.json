@@ -1,0 +1,76 @@
+{
+ "batch": "সংগীত শেষ batch (অধ্যায় ৪ বাংলাগান) সম্পন্ন 2026-12-27: ৬ lesson, MCQ ১৫, ছোট ৮, সৃজনশীল ৩, অনুশীলনী ১০, svg-spec ৬; বই qc সম্পূর্ণ ৪/৪ অধ্যায়, ২৪ lesson, MCQ ৬০; status qc, verified নয় (rendered পেজ ও সাকিবের দেখা বাকি)।",
+ "book_title": "সংগীত",
+ "class": 7,
+ "queue_number": 155,
+ "status": "qc সম্পূর্ণ (৪/৪ অধ্যায়)",
+ "subject": "সংগীত",
+ "version": "Bangla",
+ "toc_note": "মোট ৪ অধ্যায় — তত্ত্বীয় (পৃ.১–২৯): ১ সংগীতের নীতি (পরিভাষা; তাল ও ছন্দ প্রকরণ), ২ ইতিহাস (সংক্ষিপ্ত ইতিহাস; সংগীতগুণীদের জীবনী; বাদ্যযন্ত্র পরিচিতি); ব্যবহারিক (পৃ.৩০–৮৮): ৩ শাস্ত্রীয়সংগীত, ৪ বাংলাগান। ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি unverified।",
+ "toc_sources": [
+  "boisomogro.com সংগীত সপ্তম শ্রেণি 2026 (তত্ত্বীয় পৃ.১–২৯, ব্যবহারিক পৃ.৩০–৮৮, পরিচ্ছেদের বিবরণ)",
+  "rehmanahmad.com সংগীত Class 7 NCTB (৪ অধ্যায়, ৯৪ পৃষ্ঠা, ২০২৬ সংস্করণ পরিমার্জন অক্টোবর ২০২৫)",
+  "allbook.bd ৭ম শ্রেণির সংগীত গাইড ২০২৬-২৭ (অধ্যায় ১ পৃ.১–৫, ২ পৃ.৬–২৯, ৩ পৃ.৩০, ৪ পৃ.৪৬)",
+  "7rongs.com সপ্তম শ্রেণির সংগীত বই (৪ অধ্যায়)",
+  "nctbbooks.com Songit Class 7 (২০২৬-২৭, ৯৪ পৃষ্ঠা, ৪ অধ্যায়)"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "সংগীতের নীতি",
+   "file": "chapter-01-songiter-niti.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "status": "qc",
+   "pages": "unverified (সূত্রে পৃ.১–৫; ছাপা বইয়ে সরাসরি যাচাই বাকি)"
+  },
+  {
+   "number": 2,
+   "title": "ইতিহাস",
+   "file": "chapter-02-itihas.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "status": "qc",
+   "pages": "unverified (সূত্রে পৃ.৬–২৯; ছাপা বইয়ে সরাসরি যাচাই বাকি)"
+  },
+  {
+   "number": 3,
+   "title": "শাস্ত্রীয়সংগীত",
+   "file": "chapter-03-shastriya-songit.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "status": "qc",
+   "pages": "unverified (সূত্রে পৃ.৩০ থেকে; ছাপা বইয়ে সরাসরি যাচাই বাকি)"
+  },
+  {
+   "number": 4,
+   "title": "বাংলাগান",
+   "file": "chapter-04-banglagan.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "status": "qc",
+   "pages": "unverified (সূত্রে পৃ.৪৬ থেকে; ছাপা বইয়ে সরাসরি যাচাই বাকি)"
+  }
+ ],
+ "totals_qc": {
+  "chapters": 4,
+  "lessons": 24,
+  "mcq": 60,
+  "short_questions": 32,
+  "creative_questions": 12,
+  "practice": 40,
+  "svg_spec": 24
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "batch": "Hindu Religion Studies EV শেষ batch সম্পন্ন 2026-12-27: অধ্যায় ৭–৮, ১২ lesson, MCQ ৩০, ছোট ১৬, সৃজনশীল ৬, অনুশীলনী ২০, svg-spec ১২; বই qc সম্পূর্ণ ৮/৮ (৪৮ lesson, MCQ ১২০); status qc, verified নয়।",
+ "book_title": "Hindu Religion Studies",
+ "chapters": [
+  {
+   "creative_questions": 3,
+   "file": "chapter-01-the-nature-of-god.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 1,
+   "pages": "reported pp.1-9; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "The Nature of God"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-02-religious-books.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 2,
+   "pages": "reported pp.10-19; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Religious Books"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-03-nature-and-beliefs-of-hindu-religion.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 3,
+   "pages": "reported pp.20-30; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "The Nature and the Beliefs of Hindu Religion"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-04-nityakarma-and-yogasan.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 4,
+   "pages": "reported pp.31-38; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Nityakarma and Yogasan"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-05-worship-of-gods-and-goddesses.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 5,
+   "pages": "reported pp.39-48; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Worship of gods and goddesses"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-06-moral-teachings-in-religious-myths.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 6,
+   "pages": "reported pp.49-57; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Moral Teachings in Religious Myths"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-07-some-ideal-biographies.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 7,
+   "pages": "reported pp.58-79; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Some Ideal Biographies"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-08-hinduism-and-moral-values.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 8,
+   "pages": "reported pp.80-88; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Hinduism and Moral Values"
+  }
+ ],
+ "class": 7,
+ "edition": "২০২৬ শিক্ষাবর্ষের পরিমার্জিত সংস্করণ (৮ অধ্যায়; reported বই ৯৬ পৃষ্ঠা, অধ্যায় pp.1–88, ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+ "group": null,
+ "publisher": "NCTB",
+ "slug": "class-7/hindu-religion-ev",
+ "status": "qc সম্পূর্ণ (৮/৮ অধ্যায়, ৪৮ lesson, MCQ ১২০); verified নয় — rendered পেজ ও সাকিবের দেখা বাকি",
+ "subject": "Religion Studies",
+ "title": "Hindu Religion Studies",
+ "toc_note": "অধ্যায়ের নাম/ক্রম factual তথ্য; lesson ব্যাখ্যা original, BV অনুবাদ-কপি বা NCTB বইয়ের লেখা কপি নয়। নামভেদ: অধ্যায় ২ Religious Books/Religious Scriptures, অধ্যায় ৫ Worship of gods and goddesses/Worship-Festivals, অধ্যায় ৭ Some Ideal Biographies/Avatar and Ideal Biographies; কিছু গাইডে অধ্যায় ২/৩ ক্রম উল্টো — archive.org NCTB CONTENTS অনুযায়ী Religious Books অধ্যায় ২ গৃহীত, ভিন্নতা unverified। শ্লোক শুধু যাচাই করা ছোট reference ভাবার্থে (গীতা ৪/৭-৮, ২/৪৭; বৃহদারণ্যক ১/৩/২৮; মহা উপনিষদ ৬/৭১), হুবহু দীর্ঘ পাঠ নয়। svg-spec symbolic, দেব-দেবীর ছবি নয়। জাতপাত বৈষম্য মহিমান্বিত নয়, সমান মর্যাদা স্পষ্ট।",
+ "toc_sources": [
+  "https://archive.org/stream/ebookSE18/7_E18_Hindu_djvu.txt (NCTB CONTENTS: ৮ অধ্যায়, reported পৃষ্ঠা 1-9/10-19/20-30/31-38/39-48/49-57/58-79/80-88)",
+  "https://rehmanahmad.com/textbooks/bangladesh/class-7/hindu-religion-studies-english/ (২০২৬ পরিমার্জিত EV guide, ৮ অধ্যায়, বই ৯৬ পৃষ্ঠা)",
+  "https://gamatrain.com/boards/board-intermediate-secondary-education-dhaka/class-7/hindu-religion-studies (topic list, নামভেদসহ)",
+  "master-inventory NCTB 2026 তালিকা (queue #144)"
+ ],
+ "toc_verified": true,
+ "version": "English"
+}

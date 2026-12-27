@@ -1,0 +1,136 @@
+{
+ "batch": "Class 7 আনন্দপাঠ (Bangla Version) batch ৩ (শেষ, পাঠ ৭–৯) সম্পন্ন 2026-12-27: ৩ lesson, MCQ ৪৫, ছোট ২৪, সৃজনশীল ৯, অনুশীলনী ৩০, svg-spec ১৮; বই qc সম্পূর্ণ ৯/৯ পাঠ; status qc, verified নয় (rendered পেজ ও সাকিবের দেখা বাকি)।",
+ "book_title": "আনন্দপাঠ",
+ "chapters": [
+  {
+   "creative_questions": 3,
+   "file": "path-01-tota-kahini.md",
+   "lessons": 1,
+   "mcq": 15,
+   "number": 1,
+   "pages": "reported পৃ.১ থেকে; 2026 ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "পাঠ ১: তোতা-কাহিনি — রবীন্দ্রনাথ ঠাকুর"
+  },
+  {
+   "creative_questions": 3,
+   "file": "path-02-jid.md",
+   "lessons": 1,
+   "mcq": 15,
+   "number": 2,
+   "pages": "reported পৃ.৬ থেকে; 2026 ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "পাঠ ২: জিদ — জসীমউদ্দীন"
+  },
+  {
+   "creative_questions": 3,
+   "file": "path-03-khude-goendar-obhijan.md",
+   "lessons": 1,
+   "mcq": 15,
+   "number": 3,
+   "pages": "reported পৃ.১১–১৬; 2026 ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "পাঠ ৩: খুদে গোয়েন্দার অভিযান — শহীদ সাবের"
+  },
+  {
+   "creative_questions": 3,
+   "file": "path-04-dikkha.md",
+   "lessons": 1,
+   "mcq": 15,
+   "number": 4,
+   "pages": "reported পৃ.১৭–২৪ (zntext); 2026 ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "পাঠ ৪: দীক্ষা — মোহাম্মদ নাসির আলী"
+  },
+  {
+   "creative_questions": 3,
+   "file": "path-05-poddo-lekhar-jore.md",
+   "lessons": 1,
+   "mcq": 15,
+   "number": 5,
+   "pages": "reported পৃ.২৫–৩১; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "পাঠ ৫: পদ্য লেখার জোরে — মাহমুদুল হক"
+  },
+  {
+   "creative_questions": 3,
+   "file": "path-06-kokil.md",
+   "lessons": 1,
+   "mcq": 15,
+   "number": 6,
+   "pages": "reported পৃ.৩২–৩৯; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "পাঠ ৬: কোকিল — হান্স ক্রিশ্চিয়ান আন্দেরসেন (অনুবাদ: বুদ্ধদেব বসু)"
+  },
+  {
+   "creative_questions": 3,
+   "file": "path-07-king-lear.md",
+   "lessons": 1,
+   "mcq": 15,
+   "number": 7,
+   "pages": "reported পৃ.৪০–৪৭; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "পাঠ ৭: কিং লিয়ার — উইলিয়াম শেকসপিয়র (রূপান্তর: জাহানারা ইমাম)"
+  },
+  {
+   "creative_questions": 3,
+   "file": "path-08-juddhokhetre-pitaputra.md",
+   "lessons": 1,
+   "mcq": 15,
+   "number": 8,
+   "pages": "reported পৃ.৪৮–৫৭; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "পাঠ ৮: যুদ্ধক্ষেত্রে পিতাপুত্র — আবুল কাসিম ফেরদৌসি (রূপান্তর: মমতাজউদ্দীন আহমদ)"
+  },
+  {
+   "creative_questions": 3,
+   "file": "path-09-jago-sundar.md",
+   "lessons": 1,
+   "mcq": 15,
+   "number": 9,
+   "pages": "reported পৃ.৫৮–৬৪; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "পাঠ ৯: জাগো সুন্দর (নাটিকা) — কাজী নজরুল ইসলাম"
+  }
+ ],
+ "class": 7,
+ "queue_number": 115,
+ "status": "qc সম্পূর্ণ (৯/৯ পাঠ)",
+ "subject": "বাংলা সহপাঠ",
+ "toc_note": "মোট ৯ পাঠ — তোতা-কাহিনি (রবীন্দ্রনাথ ঠাকুর), জিদ (জসীমউদ্দীন), খুদে গোয়েন্দার অভিযান (শহীদ সাবের), দীক্ষা (মোহাম্মদ নাসির আলী), পদ্য লেখার জোরে (মাহমুদুল হক), কোকিল (হান্স ক্রিশ্চিয়ান আন্দেরসেন, অনুবাদ বুদ্ধদেব বসু), কিং লিয়ার (উইলিয়াম শেকসপিয়র, রূপান্তর জাহানারা ইমাম), যুদ্ধক্ষেত্রে পিতাপুত্র (আবুল কাসিম ফেরদৌসি, রূপান্তর মমতাজউদ্দীন আহমদ), জাগো সুন্দর নাটিকা (কাজী নজরুল ইসলাম)। বই প্রায় ৭০ পৃষ্ঠা (এক সূত্রে ৭১), পাঠ reported পৃ.১–৬৪; ছাপা পৃষ্ঠা unverified।",
+ "toc_sources": [
+  "zntext.com সপ্তম শ্রেণির আনন্দপাঠ পাঠসূচি",
+  "admissionpaths.com Class 7 আনন্দপাঠ ৯ অধ্যায়",
+  "rehmanahmad.com আনন্দপাঠ Class 7 NCTB (2026 পরিমার্জিত, পৃষ্ঠাসহ)",
+  "boisomogro.com আনন্দপাঠ সপ্তম শ্রেণি 2026",
+  "allbook.bd Class 7 Bangla 1st Paper Guide 2026-27"
+ ],
+ "totals_qc": {
+  "chapters": 9,
+  "creative_questions": 27,
+  "lessons": 9,
+  "mcq": 135,
+  "practice": 90,
+  "short_questions": 72,
+  "svg_spec": 54
+ },
+ "version": "Bangla"
+}

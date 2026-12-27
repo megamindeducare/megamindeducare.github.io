@@ -1,0 +1,112 @@
+{
+  "class": 7,
+  "version": "Bangla",
+  "subject": "বাংলা ব্যাকরণ",
+  "book": "বাংলা ব্যাকরণ ও নির্মিতি",
+  "queue": 117,
+  "status": "qc সম্পূর্ণ (অধ্যায় ১১/১১)",
+  "lessons_qc": 66,
+  "mcq_qc": 165,
+  "toc_source": "nctbguide, bcsjobguide, ovikkha, boisomogro (2026) — নাম/ক্রম মিলেছে; ছাপা পৃষ্ঠা reported, সরাসরি যাচাই হয়নি (unverified)",
+  "chapters": [
+    {
+      "no": 1,
+      "title": "ভাষা",
+      "file": "chapter-01-bhasha.md",
+      "reported_pages": "১–৯",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 2,
+      "title": "ব্যাকরণ",
+      "file": "chapter-02-bakaron.md",
+      "reported_pages": "১০–১১",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 3,
+      "title": "ধ্বনি ও বর্ণ",
+      "file": "chapter-03-dhoni-o-borno.md",
+      "reported_pages": "১২–১৭",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 4,
+      "title": "সন্ধি",
+      "file": "chapter-04-shondhi.md",
+      "reported_pages": "১৮–২৬",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 5,
+      "title": "শব্দ ও পদ",
+      "file": "chapter-05-shobdo-o-pod.md",
+      "reported_pages": "২৭–৪২",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 6,
+      "title": "শব্দগঠন",
+      "file": "chapter-06-shobdogothon.md",
+      "reported_pages": "৪৩–৫৭",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 7,
+      "title": "বাক্য",
+      "file": "chapter-07-bakko.md",
+      "reported_pages": "৫৮–৬২",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 8,
+      "title": "বিরামচিহ্ন",
+      "file": "chapter-08-biramchinho.md",
+      "reported_pages": "৬৩–৬৭",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 9,
+      "title": "বানান",
+      "file": "chapter-09-banan.md",
+      "reported_pages": "৬৮–৭৩",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 10,
+      "title": "শব্দার্থ",
+      "file": "chapter-10-shobdartho.md",
+      "reported_pages": "৭৪–৯১",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    },
+    {
+      "no": 11,
+      "title": "নির্মিতি (রচনা ১৩টি, অনুবাদ, সারাংশ ও সারমর্ম, ভাবসম্প্রসারণ, আবেদনপত্র ও চিঠি)",
+      "file": "chapter-11-nirmiti.md",
+      "reported_pages": "৯২–১২৮",
+      "lessons": 6,
+      "mcq": 15,
+      "status": "qc"
+    }
+  ]
+}
