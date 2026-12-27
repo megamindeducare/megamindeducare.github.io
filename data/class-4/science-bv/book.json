@@ -1,0 +1,175 @@
+{
+  "batch": "Class 1–5 পর্যায়, 2026-12-27: ১৩ অধ্যায়, ৭৮ lesson, MCQ ১৯৫, ছোট ১০৪, অনুশীলনী ১৩০, svg-spec ৭৮; status qc",
+  "book": "প্রাথমিক বিজ্ঞান",
+  "class": "4",
+  "inventory_no": 34,
+  "subject": "Science",
+  "status": "qc",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "জীব ও পরিবেশ",
+      "file": "chapter-01.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 2,
+      "title": "উদ্ভিদ ও প্রাণী",
+      "file": "chapter-02.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 3,
+      "title": "মাটি",
+      "file": "chapter-03.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 4,
+      "title": "খাদ্য",
+      "file": "chapter-04.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 5,
+      "title": "স্বাস্থ্যবিধি",
+      "file": "chapter-05.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 6,
+      "title": "পদার্থ",
+      "file": "chapter-06.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 7,
+      "title": "প্রাকৃতিক সম্পদ",
+      "file": "chapter-07.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 8,
+      "title": "মহাবিশ্ব",
+      "file": "chapter-08.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 9,
+      "title": "আমাদের জীবনে প্রযুক্তি",
+      "file": "chapter-09.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 10,
+      "title": "আবহাওয়া ও জলবায়ু",
+      "file": "chapter-10.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 11,
+      "title": "জীবনের নিরাপত্তা এবং প্রাথমিক চিকিৎসা",
+      "file": "chapter-11.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 12,
+      "title": "আমাদের জীবনে তথ্য",
+      "file": "chapter-12.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 13,
+      "title": "জনসংখ্যা ও প্রাকৃতিক পরিবেশ",
+      "file": "chapter-13.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    }
+  ],
+  "totals": {
+    "chapters": 13,
+    "lessons": 78,
+    "mcq": 195,
+    "exercises": 130,
+    "short_questions": 104,
+    "svg_specs": 78
+  },
+  "sources": [
+    "rehmanahmad.com Primary Science Class 4 chapter guide (১৩ অধ্যায়, revised Oct 2024, 2026 তালিকা)",
+    "nctbguide.online Class 4 Science (১৩ অধ্যায়)",
+    "talimit.net Class 4 Science Guide 2026 (১৩ অধ্যায়ের তালিকা)",
+    "minibd.com EV Class 4 Science chapter list (একই সূচি)"
+  ],
+  "unverified_notes": [
+    "NCTB প্রাথমিক বই; নির্দিষ্ট লেখক/সংস্করণ/ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি",
+    "নতুন শিক্ষাক্রমের কিছু সূত্রে (zntext/kidsschoolbd/allbook) ১১ অধ্যায়ের ভিন্ন সূচি পাওয়া গেছে — হালনাগাদ revised Oct 2024 সংস্করণের ১৩ অধ্যায় গৃহীত, রূপভেদ নোটে রাখা",
+    "অধ্যায় ১১-এর শিরোনামে সূত্রভেদ (জীবনের নিরাপত্তা এবং প্রাথমিক চিকিৎসা / জীবন নিরাপত্তা ও প্রাথমিক চিকিৎসা) — প্রথমটি গৃহীত",
+    "প্রতি অধ্যায়ে ৬ lesson-এর ভাগ ও lesson নাম/ক্রম সম্পাদকীয়",
+    "সৃজনশীল প্রশ্ন বয়স-উপযোগী নয় বলে দেওয়া হয়নি; অনুশীলনী/MCQ/ছোট প্রশ্ন আছে",
+    "rendered পেজ ও Sakib-এর দেখার আগে verified নয়; status qc"
+  ]
+}
