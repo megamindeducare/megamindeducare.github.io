@@ -1,0 +1,209 @@
+{
+  "batch": "Class 1–5 পর্যায়, 2026-12-27: ১৬ অধ্যায়, ৯৬ lesson, MCQ ২৪০, ছোট ১২৮, অনুশীলনী ১৬০, svg-spec ৯৬; status qc",
+  "book": "বাংলাদেশ ও বিশ্বপরিচয়",
+  "class": "5",
+  "version": "Bangla Version",
+  "inventory_no": 53,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "জলবায়ু পরিবর্তন",
+      "file": "chapter-01.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 2,
+      "title": "আমরা মানুষ",
+      "file": "chapter-02.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 3,
+      "title": "বাংলাদেশের ক্ষুদ্র নৃগোষ্ঠী",
+      "file": "chapter-03.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 4,
+      "title": "আমাদের স্মরণীয় নেতা",
+      "file": "chapter-04.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 5,
+      "title": "আমাদের মুক্তিযুদ্ধ",
+      "file": "chapter-05.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 6,
+      "title": "বাংলাদেশের ঐতিহাসিক স্থান ও নিদর্শন",
+      "file": "chapter-06.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 7,
+      "title": "দক্ষিণ এশিয়ার সাংস্কৃতিক বৈচিত্র্য",
+      "file": "chapter-07.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 8,
+      "title": "আঞ্চলিক ও আন্তর্জাতিক সংস্থা",
+      "file": "chapter-08.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 9,
+      "title": "রাষ্ট্র এবং সমাজে আমার অধিকার ও কর্তব্য",
+      "file": "chapter-09.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 10,
+      "title": "নৈতিক ও সামাজিক আচরণ",
+      "file": "chapter-10.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 11,
+      "title": "বাংলাদেশের যোগাযোগ মানচিত্র",
+      "file": "chapter-11.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 12,
+      "title": "বাংলাদেশের বনভূমি ও প্রাকৃতিক পর্যটন স্থান",
+      "file": "chapter-12.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 13,
+      "title": "বাংলাদেশের প্রাকৃতিক সম্পদ",
+      "file": "chapter-13.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 14,
+      "title": "বাংলাদেশের জনসংখ্যা ও জনসম্পদ",
+      "file": "chapter-14.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 15,
+      "title": "ব্যক্তিগত বাজেট ও ব্যাংক",
+      "file": "chapter-15.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    },
+    {
+      "number": 16,
+      "title": "জরুরি পরিস্থিতি",
+      "file": "chapter-16.md",
+      "lessons": 6,
+      "mcq": 15,
+      "exercises": 10,
+      "short_questions": 8,
+      "svg_specs": 6,
+      "status": "qc"
+    }
+  ],
+  "totals": {
+    "chapters": 16,
+    "lessons": 96,
+    "mcq": 240,
+    "exercises": 160,
+    "short_questions": 128,
+    "svg_specs": 96
+  },
+  "status": "qc",
+  "sources": [
+    "eduminbd Class 5 BGS NCTB 2026 (১৬ অধ্যায়)",
+    "boisomogro Class 5 BGS 2026, জাতীয় শিক্ষাক্রম ২০২১ পরিমার্জিত ২০২৫ (১৬ অধ্যায়)",
+    "zntext NCTB Class 5 BGS (১৬ অধ্যায়)",
+    "sattacademy Class 5 BGS guide (১৬ অধ্যায়)",
+    "minibd Class 5 BGS guide 2026 (১৬ অধ্যায়)",
+    "rehmanahmad NCTB Class 5 BGS BV chapter guide (১৬ অধ্যায়)",
+    "nctbbooks Class 5 BGS 2026–2027 (১৬ অধ্যায়)"
+  ],
+  "unverified_notes": [
+    "NCTB প্রাথমিক বই; নির্দিষ্ট লেখক/সংস্করণ/ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি।",
+    "পুরনো সংস্করণে ১২ অধ্যায়ের ভিন্ন সূচি পাওয়া গেছে — হালনাগাদ ১৬ অধ্যায়ের সূচি গৃহীত, রূপভেদ নোটে রাখা।",
+    "প্রতি অধ্যায়ে ৬ lesson-এর ভাগ ও lesson নাম/ক্রম সম্পাদকীয়।",
+    "ইতিহাসে শুধু নিশ্চিত তারিখ; জনসংখ্যা/পরিসংখ্যান/দূরত্বের নির্দিষ্ট সংখ্যা দেওয়া হয়নি; বাজেটের টাকার হিসাব fictional practice চিহ্নিত।"
+  ]
+}

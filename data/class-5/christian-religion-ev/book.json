@@ -1,0 +1,29 @@
+{
+  "batch": "Class 1–5 পর্যায়, 2026-12-27: ৫ অধ্যায়, ৩০ lesson, MCQ ৭৫, ছোট ৪০, অনুশীলনী ৫০, svg-spec ৩০; status qc",
+  "book": "Christian Religion Studies",
+  "chapters": [
+    {"exercises": 10, "file": "chapter-01.md", "lessons": 6, "mcq": 15, "number": 1, "short_questions": 8, "status": "qc", "svg_specs": 6, "title": "The Creed and the Life of a Faithful"},
+    {"exercises": 10, "file": "chapter-02.md", "lessons": 6, "mcq": 15, "number": 2, "short_questions": 8, "status": "qc", "svg_specs": 6, "title": "The Crucifixion and Resurrection of Jesus"},
+    {"exercises": 10, "file": "chapter-03.md", "lessons": 6, "mcq": 15, "number": 3, "short_questions": 8, "status": "qc", "svg_specs": 6, "title": "Tolerance and Unity"},
+    {"exercises": 10, "file": "chapter-04.md", "lessons": 6, "mcq": 15, "number": 4, "short_questions": 8, "status": "qc", "svg_specs": 6, "title": "Sacraments and Religious Values"},
+    {"exercises": 10, "file": "chapter-05.md", "lessons": 6, "mcq": 15, "number": 5, "short_questions": 8, "status": "qc", "svg_specs": 6, "title": "God's Earth: Our Home"}
+  ],
+  "class": "5",
+  "inventory_no": 66,
+  "sources": [
+    "rehmanahmad.com Christian Religion Studies Class 5 NCTB English Version chapter guide (৫ অধ্যায়, ৪১ পাঠ, ১৫০ পৃষ্ঠা; 2026 experimental edition, National Curriculum 2021 Revised 2025)",
+    "BV batch (#57)-এ যাচাই করা সূচি: boisomogro 2026, medhabi, allbook.bd, rehmanahmad BV — একই ৫ অধ্যায় EV-তে একই NCTB পাঠক্রমে English শিরোনামে গৃহীত"
+  ],
+  "status": "qc",
+  "subject": "Christian Religion and Moral Education",
+  "totals": {"chapters": 5, "exercises": 50, "lessons": 30, "mcq": 75, "short_questions": 40, "svg_specs": 30},
+  "unverified_notes": [
+    "NCTB প্রাথমিক বই (English Version, ২০২৬ পরীক্ষামূলক সংস্করণ); নির্দিষ্ট লেখক/ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি",
+    "মূল বইয়ে মোট ৪১ পাঠ বলে সূত্রে আছে; এখানে প্রতি অধ্যায়ে ৬ lesson-এর ভাগ ও lesson নাম/ক্রম সম্পাদকীয়",
+    "পুরনো সংস্করণে ১৪/১৬ অধ্যায়ের ভিন্ন সূচি কিছু সূত্রে আছে — হালনাগাদ ৫ অধ্যায়ের সংস্করণ গৃহীত, রূপভেদ নোটে রাখা",
+    "Bible/Creed-এর দীর্ঘ হুবহু উদ্ধৃতি নয়, মূলভাব নিজের ভাষায়; chapter-verse নম্বর বানানো হয়নি",
+    "সৃজনশীল প্রশ্ন বয়স-উপযোগী নয় বলে দেওয়া হয়নি; অনুশীলনী/MCQ/ছোট প্রশ্ন আছে",
+    "rendered পেজ ও Sakib-এর দেখার আগে verified নয়; status qc"
+  ],
+  "version": "English Version"
+}
