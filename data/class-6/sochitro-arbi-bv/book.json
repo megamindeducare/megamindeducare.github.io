@@ -1,0 +1,83 @@
+{
+  "answer_key_pages": null,
+  "batch": "সচিত্র আরবি পাঠ batch ২ (শেষ, অধ্যায় ৪-৫) সম্পন্ন 2026-12-27: ১২ lesson, MCQ ৩০, ছোট ১৬, সৃজনশীল ৬, অনুশীলনী ২০, svg-spec ১২, নিরাপদ ব্যবহারিক ১২; বই qc সম্পূর্ণ ৫/৫ অধ্যায়, ৩০ lesson; status qc, verified নয়।",
+  "chapters": [
+    {
+      "creative_questions": 3,
+      "file": "chapter-01-bornomala-porichoy.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 1,
+      "pages": "unverified (২০২৬ ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি; সূত্রে অধ্যায় শুরু পৃ. ১/৩৪/৫৮/৮৬/৯২)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "ছবির মাধ্যমে আরবি বর্ণমালার পরিচয় ও ব্যবহার"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-02-shobdo-gothon.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 2,
+      "pages": "unverified (২০২৬ ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি; সূত্রে অধ্যায় শুরু পৃ. ১/৩৪/৫৮/৮৬/৯২)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "আরবি বর্ণমালার সাহায্যে শব্দ গঠন"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-03-shobder-byabohar.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 3,
+      "pages": "unverified (২০২৬ ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি; সূত্রে অধ্যায় শুরু পৃ. ১/৩৪/৫৮/৮৬/৯২)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "ছবির মাধ্যমে আরবি শব্দের ব্যবহার"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-04-obhibadon-o-kushol-binimoy.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 4,
+      "pages": "unverified (২০২৬ ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি; সূত্রে অধ্যায় শুরু পৃ. ১/৩৪/৫৮/৮৬/৯২)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "আরবিতে অভিবাদন ও কুশল বিনিময়"
+    },
+    {
+      "creative_questions": 3,
+      "file": "chapter-05-obhibyakti-prokash.md",
+      "lessons": 6,
+      "mcq": 15,
+      "number": 5,
+      "pages": "unverified (২০২৬ ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি; সূত্রে অধ্যায় শুরু পৃ. ১/৩৪/৫৮/৮৬/৯২)",
+      "practice": 10,
+      "short_questions": 8,
+      "status": "qc",
+      "title": "আরবিতে অভিব্যক্তি প্রকাশ"
+    }
+  ],
+  "class": 6,
+  "edition": "2026 শিক্ষাবর্ষ (NCTB তালিকায় ঐচ্ছিক ভাষা; দুই ভার্সনে একই বই — ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+  "group": null,
+  "publisher": "NCTB",
+  "slug": "class-6/sochitro-arbi-bv",
+  "status": "qc সম্পূর্ণ (৫/৫ অধ্যায়, ৩০ lesson); verified নয় — rendered পেজ ও সাকিবের দেখা বাকি",
+  "subject": "আরবি",
+  "title": "সচিত্র আরবি পাঠ",
+  "toc_note": "অধ্যায়ের নাম ও ক্রম factual তথ্য; lesson ব্যাখ্যা নিজের ভাষায় original, NCTB বইয়ের লেখা কপি নয়, ৬ Lesson করে সম্পাদকীয় সাজানো। ২০২৬ ছাপা পৃষ্ঠা, lesson নাম/ক্রম, ছবি ও শব্দতালিকা যাচাই হয়নি (unverified)। আরবি বর্ণ ২৮/২৯ গণনা-পদ্ধতির ভেদ সৎভাবে উল্লেখ; বাংলা উচ্চারণ কাছাকাছি নির্দেশনা মাত্র।",
+  "toc_sources": [
+    "https://nctb.gov.bd/pages/static-pages/695b987ac4774958d7b7040b (NCTB অফিসিয়াল Class 6 বই তালিকা, inventory-তে যাচাই; ঐচ্ছিক ভাষা, দুই ভার্সনে একই বই)",
+    "https://rehmanahmad.com/textbooks/bangladesh/class-6/arabic/ (৫ অধ্যায়ের নাম, ক্রম ও শুরুর পৃষ্ঠা ১/৩৪/৫৮/৮৬/৯২; ২০২৬ সংস্করণ, পরিমার্জন অক্টোবর ২০২৫)",
+    "https://boisomogro.com/product/sochitro-arbi-path-class-6-2026/ (৫ অধ্যায়ের নাম ও ক্রম, ২০২৬ সংস্করণ)",
+    "https://www.allbook.bd/2026/07/pdf-class-6-arabic-guide-pdf-download.html (মূল সূচিপত্রের ৫ অধ্যায়)"
+  ],
+  "toc_verified": true,
+  "version": "Bangla"
+}

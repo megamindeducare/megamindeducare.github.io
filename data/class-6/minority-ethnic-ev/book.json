@@ -1,0 +1,101 @@
+{
+ "batch": "Language and Culture of Minority Ethnic Groups (English Version) batch ২ (শেষ, অধ্যায় ৪–৬) সম্পন্ন 2026-12-27: ১৮ lesson, MCQ ৪৫, ছোট ২৪, সৃজনশীল ৯, অনুশীলনী ৩০, svg-spec ১৮, নিরাপদ ব্যবহারিক ১৮; বই qc সম্পূর্ণ ৬/৬ অধ্যায়, ৩৬ lesson, MCQ ৯০; status qc, verified নয় (rendered পেজ ও সাকিবের দেখা বাকি)।",
+ "book_title": "Language and Culture of Minority Ethnic Groups",
+ "chapters": [
+  {
+   "creative_questions": 3,
+   "file": "chapter-01-cultural-profile-of-bangladesh.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 1,
+   "pages": "reported pp.1–14 (old NCTB EV CONTENTS); 2026 ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Cultural Profile of Bangladesh"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-02-minority-ethnic-groups-in-bangladesh.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 2,
+   "pages": "reported pp.15–34 (old NCTB EV CONTENTS); 2026 ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Minority Ethnic Groups in Bangladesh"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-03-languages-of-the-minority-ethnic-groups.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 3,
+   "pages": "reported pp.35–44 (old NCTB EV CONTENTS); 2026 ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Languages of the Minority Ethnic Groups"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-04-archaeological-heritage-of-the-minority-ethnic-groups.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 4,
+   "pages": "reported pp.45–62 (old NCTB EV CONTENTS); 2026 ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Archaeological Heritage of the Minority Ethnic Groups"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-05-social-life-of-the-minority-ethnic-groups.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 5,
+   "pages": "reported pp.63–86 (old NCTB EV CONTENTS); 2026 ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Social Life of the Minority Ethnic Groups"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-06-festivals-of-the-minority-ethnic-groups.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 6,
+   "pages": "reported pp.87–103 (old NCTB EV CONTENTS); 2026 ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Festivals of the Minority Ethnic Groups"
+  }
+ ],
+ "class": 6,
+ "queue_number": 112,
+ "status": "qc সম্পূর্ণ (৬/৬ অধ্যায়)",
+ "subject": "Language and Culture of Minority Ethnic Groups",
+ "toc_note": "মোট ৬ অধ্যায় — 1 Cultural Profile of Bangladesh, 2 Minority Ethnic Groups in Bangladesh, 3 Languages of the Minority Ethnic Groups, 4 Archaeological Heritage of the Minority Ethnic Groups, 5 Social Life of the Minority Ethnic Groups, 6 Festivals of the Minority Ethnic Groups। ছাপা পৃষ্ঠা (বর্তমান সংস্করণ ৯৮ পৃষ্ঠা reported) ও lesson নাম/ক্রম unverified (৬ lesson সম্পাদকীয় সাজানো)।",
+ "toc_sources": [
+  "archive.org NCTB English Version CONTENTS (৬ অধ্যায়, পৃ.1–103)",
+  "ebidyaloy.com Class 6 ক্ষুদ্র নৃগোষ্ঠীর ভাষা ও সংস্কৃতি (৬ অধ্যায়ের নাম/ক্রম)",
+  "7rongs.com ষষ্ঠ শ্রেণির ক্ষুদ্র নৃগোষ্ঠীর ভাষা বই (৬ অধ্যায়)",
+  "nctbbooks.com Minority Language and Culture Class 6 (2026-2027, ৯৮ পৃষ্ঠা, ৬ অধ্যায়, Bangla+English Version)",
+  "NCTB অফিসিয়াল Class 6 তালিকা (inventory verified, ঐচ্ছিক)"
+ ],
+ "totals_qc": {
+  "chapters": 6,
+  "creative_questions": 18,
+  "lessons": 36,
+  "mcq": 90,
+  "practical": 36,
+  "practice": 60,
+  "short_questions": 48,
+  "svg_spec": 36
+ },
+ "version": "English"
+}

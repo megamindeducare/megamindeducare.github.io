@@ -1,0 +1,197 @@
+{
+  "class": 6,
+  "version": "English Version",
+  "subject": "Science",
+  "book_title": "Science",
+  "queue_number": 84,
+  "status": "qc সম্পূর্ণ (১৪/১৪ অধ্যায়, ৮৪ lesson)",
+  "toc_sources": [
+    "archive.org NCTB Science Class Six CONTENTS (14 chapters)",
+    "rehmanahmad 2026 revised edition guide (revised Oct 2025, 14 chapters)",
+    "inventory row 84 verified"
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Scientific Process and Measurement",
+      "file": "chapter-01-scientific-process-and-measurement.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc",
+      "pages": "unverified (archive.org পুরনো CONTENTS ও rehmanahmad 2026 সংস্করণে পৃষ্ঠা ভিন্ন)"
+    },
+    {
+      "number": 2,
+      "title": "Living World",
+      "file": "chapter-02-living-world.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc",
+      "pages": "unverified (archive.org পুরনো CONTENTS ও rehmanahmad 2026 সংস্করণে পৃষ্ঠা ভিন্ন)"
+    },
+    {
+      "number": 3,
+      "title": "Cellular Organization of Plants and Animals",
+      "file": "chapter-03-cellular-organization-of-plants-and-animals.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc",
+      "pages": "unverified (archive.org পুরনো CONTENTS ও rehmanahmad 2026 সংস্করণে পৃষ্ঠা ভিন্ন)"
+    },
+    {
+      "number": 4,
+      "title": "Morphology of Plants",
+      "file": "chapter-04-morphology-of-plants.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc",
+      "pages": "unverified (archive.org পুরনো CONTENTS ও rehmanahmad 2026 সংস্করণে পৃষ্ঠা ভিন্ন)"
+    },
+    {
+      "number": 5,
+      "title": "Photosynthesis",
+      "file": "chapter-05-photosynthesis.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc",
+      "pages": "unverified (archive.org পুরনো CONTENTS ও rehmanahmad 2026 সংস্করণে পৃষ্ঠা ভিন্ন)"
+    },
+    {
+      "number": 6,
+      "title": "Sensory Organs",
+      "file": "chapter-06-sensory-organs.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc",
+      "pages": "unverified (archive.org পুরনো CONTENTS ও rehmanahmad 2026 সংস্করণে পৃষ্ঠা ভিন্ন)"
+    },
+    {
+      "number": 7,
+      "title": "Properties of Matter and External Effect",
+      "file": "chapter-07-properties-of-matter-and-external-effect.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc",
+      "pages": "unverified (archive.org পুরনো CONTENTS ও rehmanahmad 2026 সংস্করণে পৃষ্ঠা ভিন্ন)"
+    },
+    {
+      "number": 8,
+      "title": "Mixture",
+      "file": "chapter-08-mixture.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc",
+      "pages": "unverified (archive.org পুরনো CONTENTS ও rehmanahmad 2026 সংস্করণে পৃষ্ঠা ভিন্ন)"
+    },
+    {
+      "number": 9,
+      "title": "Phenomenon of Light",
+      "file": "chapter-09-phenomenon-of-light.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc",
+      "pages": "unverified (archive.org পুরনো CONTENTS ও rehmanahmad 2026 সংস্করণে পৃষ্ঠা ভিন্ন)"
+    },
+    {
+      "number": 10,
+      "title": "Motion",
+      "file": "chapter-10-motion.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc",
+      "pages": "unverified (archive.org পুরনো CONTENTS ও rehmanahmad 2026 সংস্করণে পৃষ্ঠা ভিন্ন)"
+    },
+    {
+      "number": 11,
+      "title": "Force and Simple Machines",
+      "file": "chapter-11-force-and-simple-machines.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc",
+      "pages": "unverified (archive.org পুরনো CONTENTS ও rehmanahmad 2026 সংস্করণে পৃষ্ঠা ভিন্ন)"
+    },
+    {
+      "number": 12,
+      "title": "Origin and Formation of the Earth",
+      "file": "chapter-12-origin-and-formation-of-the-earth.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc",
+      "pages": "unverified (archive.org পুরনো CONTENTS ও rehmanahmad 2026 সংস্করণে পৃষ্ঠা ভিন্ন)"
+    },
+    {
+      "number": 13,
+      "title": "Food and Nutrition",
+      "file": "chapter-13-food-and-nutrition.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc",
+      "pages": "unverified (archive.org পুরনো CONTENTS ও rehmanahmad 2026 সংস্করণে পৃষ্ঠা ভিন্ন)"
+    },
+    {
+      "number": 14,
+      "title": "Environmental Balance and Our Life",
+      "file": "chapter-14-environmental-balance-and-our-life.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc",
+      "pages": "unverified (archive.org পুরনো CONTENTS ও rehmanahmad 2026 সংস্করণে পৃষ্ঠা ভিন্ন)"
+    }
+  ],
+  "totals_qc": {
+    "chapters": 14,
+    "lessons": 84,
+    "mcq": 210,
+    "short_questions": 112,
+    "creative_questions": 42,
+    "practice": 140,
+    "svg_spec": 84
+  },
+  "unverified": [
+    "2026 ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি",
+    "lesson নাম/ক্রম সম্পাদকীয় সাজানো"
+  ],
+  "note": "সব লেখা original English + বাংলা সহায়তা, BV-র অনুবাদ-কপি নয়; rendered পেজ ও সাকিবের দেখার আগে verified নয়।"
+}

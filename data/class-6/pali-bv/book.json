@@ -1,0 +1,172 @@
+{
+  "class": 6,
+  "version": "Bangla",
+  "subject": "পালি",
+  "book_title": "পালি",
+  "queue_number": 107,
+  "status": "qc সম্পূর্ণ (১২/১২ অধ্যায়)",
+  "batch": "পালি batch ৪ (অধ্যায় ১০–১২) সম্পন্ন 2026-12-27: ১৮ lesson, MCQ ৪৫, ছোট ২৪, সৃজনশীল ৯, অনুশীলনী ৩০, svg-spec ১৮, নিরাপদ ব্যবহারিক ১৮; বই qc সম্পূর্ণ ১২/১২ অধ্যায়, ৭২ lesson; status qc, verified নয় (rendered পেজ ও সাকিবের দেখা বাকি)।",
+  "toc_sources": [
+    "NCTB অফিসিয়াল Class 6 তালিকা (inventory verified, ঐচ্ছিক ভাষা, দুই ভার্সনে একই বই)",
+    "boisomogro.com পালি ষষ্ঠ শ্রেণি 2026 (১২ অধ্যায়)",
+    "rehmanahmad.com Pali Class 6 NCTB chapter guide (১২ অধ্যায়, ৬২ পৃষ্ঠা)",
+    "7rongs.com ষষ্ঠ শ্রেণির পালি বই ২০২৫ (১২ অধ্যায়)"
+  ],
+  "toc_note": "মোট ১২ অধ্যায়: ১ পালি শব্দমালা, ২ গদ্য, ৩ জাতকমালা, ৪ ধম্মপদট্ঠ কথা, ৫ পদ্য, ৬ লোকনীতি, ৭ চরিয়া পিটক, ৮ থের-থেরীগাথা, ৯ ব্যাকরণ, ১০ বচন, ১১ পদ প্রকরণ, ১২ অনুবাদ। নাম ও ক্রম সব সূত্রে মিলেছে; অধ্যায় ২-এর পাঠের নাম রতনত্তয়ং/রতনত্বং বানানভেদ unverified।",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "পালি শব্দমালা",
+      "file": "chapter-01-pali-shobdomala.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (২০২৬ ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি; সূত্রে অধ্যায় ১ পৃ. ১ থেকে শুরু)"
+    },
+    {
+      "number": 2,
+      "title": "গদ্য",
+      "file": "chapter-02-goddo.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)"
+    },
+    {
+      "number": 3,
+      "title": "জাতকমালা",
+      "file": "chapter-03-jatokmala.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি; সূত্রে পৃ. ১১)"
+    },
+    {
+      "number": 4,
+      "title": "ধম্মপদট্ঠ কথা",
+      "file": "chapter-04-dhammopodottho-kotha.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (সূত্রে পৃ. ১৭)"
+    },
+    {
+      "number": 5,
+      "title": "পদ্য",
+      "file": "chapter-05-poddo.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified"
+    },
+    {
+      "number": 6,
+      "title": "লোকনীতি",
+      "file": "chapter-06-lokniti.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (সূত্রে পৃ. ২৬)"
+    },
+    {
+      "number": 7,
+      "title": "চরিয়া পিটক",
+      "file": "chapter-07-choriya-pitok.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (সূত্রে পৃ. ৩০)"
+    },
+    {
+      "number": 8,
+      "title": "থের-থেরীগাথা",
+      "file": "chapter-08-ther-therigatha.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (সূত্রে পৃ. ৩৪)"
+    },
+    {
+      "number": 9,
+      "title": "ব্যাকরণ",
+      "file": "chapter-09-byakoron.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (সূত্রে পৃ. ৪১)"
+    },
+    {
+      "number": 10,
+      "title": "বচন",
+      "file": "chapter-10-bochon.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (সূত্রে পৃ. ৪৭)"
+    },
+    {
+      "number": 11,
+      "title": "পদ প্রকরণ",
+      "file": "chapter-11-pod-prokoron.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (সূত্রে পৃ. ৫০)"
+    },
+    {
+      "number": 12,
+      "title": "অনুবাদ",
+      "file": "chapter-12-onubad.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (সূত্রে পৃ. ৫৪)"
+    }
+  ],
+  "totals_qc": {
+    "chapters": 12,
+    "lessons": 72,
+    "mcq": 180,
+    "short_questions": 96,
+    "creative_questions": 36,
+    "practice": 120,
+    "svg_spec": 72,
+    "practical": 72
+  }
+}
