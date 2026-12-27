@@ -1,0 +1,80 @@
+{
+  "class": 7,
+  "subject": "Information and Communication Technology",
+  "version": "English Version",
+  "book_title": "Information and Communication Technology",
+  "queue_number": 126,
+  "toc_source": "5 chapters verified across sources: archive.org NCTB Class Seven ICT English Version CONTENTS (1 ICT in Daily Life pp.1-17, 2 Computer Oriented Devices 18-37, 3 Safe and Ethical Use 38-53, 4 Word Processing 54-61, 5 The Use of the Internet in Education 62-72), rehmanahmad Class 7 ICT English Version 2026 guide (same 5 chapters, pp.1-72, 78-page PDF), master-inventory NCTB 2026 list; printed pages not directly checked — unverified",
+  "batch": "Phase 2 Class 7 ICT EV final batch completed 2026-12-27: chapters 4-5, 12 lessons, MCQ 30, short 16, creative 6, practice 20, svg-spec 12; MCQ answer spread a=4/b=4/c=4/d=3 per chapter script-verified by coordinator; book qc complete 5/5 chapters, 30 lessons, MCQ 75; status qc, not verified (rendered page and Sakib viewing pending).",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Information and Communication Technology in Daily Life",
+      "pages": "reported pp.1-17 (unverified)",
+      "file": "chapter-01-ict-in-daily-life.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    },
+    {
+      "number": 2,
+      "title": "Computer Oriented Devices",
+      "pages": "reported pp.18-37 (unverified)",
+      "file": "chapter-02-computer-oriented-devices.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    },
+    {
+      "number": 3,
+      "title": "Safe and Ethical Use",
+      "pages": "reported pp.38-53 (unverified)",
+      "file": "chapter-03-safe-and-ethical-use.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    },
+    {
+      "number": 4,
+      "title": "Word Processing",
+      "pages": "reported pp.54-61 (unverified)",
+      "file": "chapter-04-word-processing.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    },
+    {
+      "number": 5,
+      "title": "The Use of the Internet in Education",
+      "pages": "reported pp.62-72 (unverified)",
+      "file": "chapter-05-internet-in-education.md",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "status": "qc"
+    }
+  ],
+  "totals_qc": {
+    "chapters": 5,
+    "lessons": 30,
+    "mcq": 75,
+    "short_questions": 40,
+    "creative_questions": 15,
+    "practice": 50,
+    "svg_spec": 30
+  }
+}

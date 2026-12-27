@@ -1,0 +1,80 @@
+{
+ "batch": "Phase 2 Class 7 তথ্য ও যোগাযোগ প্রযুক্তি batch ২ (শেষ) সম্পন্ন 2026-12-27: অধ্যায় ৪–৫, ১২ lesson, MCQ ৩০, ছোট ১৬, সৃজনশীল ৬, অনুশীলনী ২০, svg-spec ১২; বই qc সম্পূর্ণ ৫/৫ অধ্যায়, ৩০ lesson, MCQ ৭৫; status qc, verified নয় (rendered পেজ ও সাকিবের দেখা বাকি)।",
+ "book_title": "তথ্য ও যোগাযোগ প্রযুক্তি",
+ "chapters": [
+  {
+   "creative_questions": 3,
+   "file": "chapter-01-prattohik-jibone-ict.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 1,
+   "pages": "reported শুরু পৃ.১ (unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "প্রাত্যহিক জীবনে তথ্য ও যোগাযোগ প্রযুক্তি"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-02-computer-songslishto-jontropati.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 2,
+   "pages": "reported শুরু পৃ.২৫ (unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "কম্পিউটার-সংশ্লিষ্ট যন্ত্রপাতি"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-03-nirapod-o-noitik-babohar.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 3,
+   "pages": "reported শুরু পৃ.৫২ (unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "নিরাপদ ও নৈতিক ব্যবহার"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-04-word-processing.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 4,
+   "pages": "reported শুরু পৃ.৬৩ (unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "ওয়ার্ড প্রসেসিং"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-05-shikkhay-internet-er-babohar.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 5,
+   "pages": "reported শুরু পৃ.৭৮ (unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "শিক্ষায় ইন্টারনেটের ব্যবহার"
+  }
+ ],
+ "class": 7,
+ "queue_number": 125,
+ "subject": "তথ্য ও যোগাযোগ প্রযুক্তি",
+ "toc_source": "পূর্ণ সূচি ৫ অধ্যায় একাধিক সূত্রে মিলেছে: talimit.net Class 7 ICT guide 2026 অধ্যায় তালিকা, rehmanahmad.com Class 7 তথ্য ও যোগাযোগ প্রযুক্তি chapter guide (2026 পরিমার্জিত), mmritbd.com Class 7 ICT সূচিপত্র (অধ্যায় শুরু reported পৃ.১/২৫/৫২/৬৩/৭৮), archive.org NCTB CONTENTS পুরনো EV সংস্করণ (পরিসর ১–১৭/১৮–৩৭/৩৮–৫৩/৫৪–৬১/৬২–৭২); অধ্যায় ৩-এর নামভেদ: নিরাপদ ও নৈতিক ব্যবহার / তথ্য ও যোগাযোগ প্রযুক্তির নিরাপদ ও নৈতিক ব্যবহার; ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি — reported, unverified",
+ "totals_qc": {
+  "chapters": 5,
+  "creative_questions": 15,
+  "lessons": 30,
+  "mcq": 75,
+  "practice": 50,
+  "short_questions": 40,
+  "svg_spec": 30
+ },
+ "version": "Bangla Version"
+}

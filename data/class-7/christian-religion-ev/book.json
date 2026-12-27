@@ -1,0 +1,142 @@
+{
+ "batch": "Christian Religion Studies EV শেষ batch সম্পন্ন 2026-12-27: অধ্যায় ১০, ৬ lesson, MCQ ১৫, ছোট ৮, সৃজনশীল ৩, অনুশীলনী ১০, svg-spec ৬; বই qc সম্পূর্ণ ১০/১০ অধ্যায় (৬০ lesson, MCQ ১৫০); status qc, verified নয়।",
+ "book_title": "Christian Religion Studies",
+ "chapters": [
+  {
+   "creative_questions": 3,
+   "file": "chapter-01-lord-jesus-christ-gods-only-son.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 1,
+   "pages": "reported pp.1-8; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Lord Jesus Christ, God's Only Son"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-02-gods-creation-is-the-greatest.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 2,
+   "pages": "reported pp.9-16; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "God's Creation is the Greatest"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-03-man-of-body-mind-and-soul.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 3,
+   "pages": "reported pp.17-28; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Man — of Body, Mind and Soul"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-04-sin.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 4,
+   "pages": "reported pp.29-38; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Sin"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-05-life-and-work-of-savior-jesus.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 5,
+   "pages": "reported pp.39-47; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Life and Work of Savior Jesus"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-06-marys-response-to-gods-call.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 6,
+   "pages": "reported pp.48-56; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Mary's Response to God's Call"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-07-miracle-works-of-jesus-and-the-kingdom-of-god.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 7,
+   "pages": "reported pp.57-65; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Miracle Works of Jesus and the Kingdom of God"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-08-the-church-of-christ-is-one-holy-and-apostolic.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 8,
+   "pages": "reported pp.66-73; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "The Church of Christ is One, Holy and Apostolic"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-09-forgiveness-endurance-and-patriotism.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 9,
+   "pages": "reported pp.74-85; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Forgiveness, Endurance and Patriotism"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-10-father-charles-joseph-young.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 10,
+   "pages": "reported pp.86-96; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Father Charles Joseph Young"
+  }
+ ],
+ "class": 7,
+ "edition": "NCTB 2026 তালিকাভুক্ত সংস্করণ (১০ অধ্যায়; reported বই ১০২ পৃষ্ঠা, অধ্যায় pp.1–96, ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+ "group": null,
+ "publisher": "NCTB",
+ "slug": "class-7/christian-religion-ev",
+ "status": "qc সম্পূর্ণ (১০/১০ অধ্যায়, ৬০ lesson, MCQ ১৫০); verified নয় — rendered পেজ ও সাকিবের দেখা বাকি",
+ "subject": "Religion Studies",
+ "title": "Christian Religion Studies",
+ "toc_note": "অধ্যায়ের নাম/ক্রম factual তথ্য; lesson ব্যাখ্যা original, BV অনুবাদ-কপি বা NCTB বইয়ের লেখা কপি নয়। নামভেদ: অধ্যায় ২ God's Creation is the Greatest/Great, অধ্যায় ৩ Man-of Body, Mind and Soul (Man = humankind, ছেলে-মেয়ে সমান মর্যাদা), অধ্যায় ৫ Savior/Saviour বানানভেদ। Bible reference শুধু যাচাই করা ছোট reference ভাবার্থে, হুবহু দীর্ঘ উদ্ধৃতি নয়। svg-spec symbolic, যীশু/মরিয়ম/কোনো ব্যক্তির ছবি নয়। সব ধর্মে শ্রদ্ধা।",
+ "toc_sources": [
+  "https://archive.org/stream/ebookSE18/7_E18_Christian_djvu.txt (NCTB CONTENTS: ১০ অধ্যায়, reported পৃষ্ঠা 1-8/9-16/17-28/29-38/39-47/48-56/57-65/66-73/74-85/86-96)",
+  "https://rehmanahmad.com/textbooks/bangladesh/class-7/christian-religion-studies-english/ (2026 EV guide, ১০ অধ্যায়, বই ১০২ পৃষ্ঠা)",
+  "master-inventory NCTB 2026 তালিকা (queue #146)"
+ ],
+ "toc_verified": true,
+ "version": "English"
+}

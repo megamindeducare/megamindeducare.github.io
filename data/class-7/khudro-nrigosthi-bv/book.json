@@ -1,0 +1,98 @@
+{
+ "batch": "ক্ষুদ্র নৃগোষ্ঠীর ভাষা ও সংস্কৃতি শেষ batch (অধ্যায় ৪–৬) সম্পন্ন 2026-12-27: ১৮ lesson, MCQ ৪৫, ছোট ২৪, সৃজনশীল ৯, অনুশীলনী ৩০, svg-spec ১৮; বই qc সম্পূর্ণ ৬/৬ অধ্যায় (৩৬ lesson, MCQ ৯০); status qc, verified নয় (rendered পেজ ও সাকিবের দেখা বাকি)।",
+ "book_title": "ক্ষুদ্র নৃগোষ্ঠীর ভাষা ও সংস্কৃতি",
+ "class": 7,
+ "queue_number": 157,
+ "status": "qc সম্পূর্ণ (৬/৬ অধ্যায়)",
+ "subject": "ক্ষুদ্র নৃগোষ্ঠীর ভাষা ও সংস্কৃতি",
+ "version": "Bangla",
+ "toc_note": "মোট ৬ অধ্যায়: ১ ক্ষুদ্র নৃগোষ্ঠীর সাংস্কৃতিক পরিচিতি, ২ বিশ্বাস ও মূল্যবোধ, ৩ রাজনৈতিক জীবন, ৪ সংগ্রাম ও আন্দোলন, ৫ লোকজ জ্ঞান, ৬ জীববৈচিত্র্য ও পরিবেশ সংরক্ষণে ক্ষুদ্র নৃগোষ্ঠীর অবদান। ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি unverified।",
+ "toc_sources": [
+  "7rongs.com সপ্তম শ্রেণির ক্ষুদ্র নৃগোষ্ঠীর ভাষা ও সংস্কৃতি বই (৬ অধ্যায়ের বিবরণ)",
+  "nctbbooks.com Minority Language and Culture Class 7 (২০২৬-২৭, ৯০ পৃষ্ঠা, ৬ অধ্যায়)",
+  "sattacademy.com অধ্যায়ভিত্তিক পাঠ তালিকা (অধ্যায় ১–৬-এর পাঠ শিরোনাম)"
+ ],
+ "chapters": [
+  {
+   "number": 1,
+   "title": "ক্ষুদ্র নৃগোষ্ঠীর সাংস্কৃতিক পরিচিতি",
+   "file": "chapter-01-sangskritik-porichiti.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "status": "qc",
+   "pages": "unverified (ছাপা বইয়ে সরাসরি যাচাই বাকি)"
+  },
+  {
+   "number": 2,
+   "title": "বিশ্বাস ও মূল্যবোধ",
+   "file": "chapter-02-bishwas-mullobodh.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "status": "qc",
+   "pages": "unverified (ছাপা বইয়ে সরাসরি যাচাই বাকি)"
+  },
+  {
+   "number": 3,
+   "title": "রাজনৈতিক জীবন",
+   "file": "chapter-03-rajnoitik-jibon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "status": "qc",
+   "pages": "unverified (ছাপা বইয়ে সরাসরি যাচাই বাকি)"
+  },
+  {
+   "number": 4,
+   "title": "সংগ্রাম ও আন্দোলন",
+   "file": "chapter-04-songram-andolon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "status": "qc",
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "pages": "unverified (ছাপা বইয়ে সরাসরি যাচাই বাকি)"
+  },
+  {
+   "number": 5,
+   "title": "লোকজ জ্ঞান",
+   "file": "chapter-05-lokoj-gyan.md",
+   "lessons": 6,
+   "mcq": 15,
+   "status": "qc",
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "pages": "unverified (ছাপা বইয়ে সরাসরি যাচাই বাকি)"
+  },
+  {
+   "number": 6,
+   "title": "জীববৈচিত্র্য ও পরিবেশ সংরক্ষণে ক্ষুদ্র নৃগোষ্ঠীর অবদান",
+   "file": "chapter-06-jiboboichitro-poribesh.md",
+   "lessons": 6,
+   "mcq": 15,
+   "status": "qc",
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10,
+   "pages": "unverified (ছাপা বইয়ে সরাসরি যাচাই বাকি)"
+  }
+ ],
+ "totals_qc": {
+  "chapters": 6,
+  "lessons": 36,
+  "mcq": 90,
+  "short_questions": 48,
+  "creative_questions": 18,
+  "practice": 60,
+  "svg_spec": 36
+ }
+}

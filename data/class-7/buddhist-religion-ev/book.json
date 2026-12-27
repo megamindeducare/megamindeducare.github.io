@@ -1,0 +1,152 @@
+{
+ "class": 7,
+ "version": "English Version",
+ "subject": "Buddhist Religion Studies",
+ "queue": 148,
+ "toc_sources": [
+  "rehmanahmad.com Class 7 Buddhist Religion Studies English Version chapter guide (2026 পরিমার্জিত, 11 chapters, pp.1-136, 142-page book reported)",
+  "gamatrain.com Class 7 Buddhist Religion Studies topic list",
+  "master-inventory NCTB 2026 তালিকা"
+ ],
+ "batch": "Buddhist Religion Studies EV শেষ batch সম্পন্ন 2026-12-27: অধ্যায় ১০-১১, ১২ lesson, MCQ ৩০, ছোট ১৬, সৃজনশীল ৬, অনুশীলনী ২০, svg-spec ১২; বই qc সম্পূর্ণ ১১/১১ অধ্যায় (৬৬ lesson, MCQ ১৬৫); status qc, verified নয়।",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Gautama Buddha's Moral Education",
+   "file": "chapter-01-gautama-buddhas-moral-education.md",
+   "pages": "reported pp.1-12 (অনুমান; rehmanahmad 2026 EV guide-এ অধ্যায় ২ pp.13-20 reported; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  },
+  {
+   "number": 2,
+   "title": "Bandana (Worship)",
+   "file": "chapter-02-bandana.md",
+   "pages": "reported pp.13-20 (rehmanahmad 2026 EV guide; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  },
+  {
+   "number": 3,
+   "title": "Sila",
+   "file": "chapter-03-sila.md",
+   "pages": "reported pp.21-33 (অনুমান; অধ্যায় ৪ pp.34-42 reported; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  },
+  {
+   "number": 4,
+   "title": "Dana (Gift)",
+   "file": "chapter-04-dana.md",
+   "pages": "reported pp.34-42; unverified",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  },
+  {
+   "number": 5,
+   "title": "Sutra and Nithi Gatha",
+   "file": "chapter-05-sutra-and-nithi-gatha.md",
+   "pages": "ছাপা পৃষ্ঠা unverified",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  },
+  {
+   "number": 6,
+   "title": "Arya Astangik Marga",
+   "file": "chapter-06-arya-astangik-marga.md",
+   "pages": "ছাপা পৃষ্ঠা unverified",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  },
+  {
+   "number": 7,
+   "title": "Religious Rituals and Festivals",
+   "file": "chapter-07-religious-rituals-and-festivals.md",
+   "pages": "ছাপা পৃষ্ঠা unverified",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  },
+  {
+   "number": 8,
+   "title": "Biographies",
+   "file": "chapter-08-biographies.md",
+   "pages": "ছাপা পৃষ্ঠা unverified",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  },
+  {
+   "number": 9,
+   "title": "Jataka",
+   "file": "chapter-09-jataka.md",
+   "pages": "reported pp.97-112; unverified",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  },
+  {
+   "number": 10,
+   "title": "Buddhist Heritage and Worth Seeing Places",
+   "file": "chapter-10-buddhist-heritage-and-worth-seeing-places.md",
+   "pages": "ছাপা পৃষ্ঠা unverified",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  },
+  {
+   "number": 11,
+   "title": "Role of Buddhist Kings in Buddhism: Emperor Asoka",
+   "file": "chapter-11-role-of-buddhist-kings-emperor-asoka.md",
+   "pages": "reported p.126 থেকে, বই 142 পৃষ্ঠা reported; unverified",
+   "status": "qc",
+   "lessons": 6,
+   "mcq": 15,
+   "short_questions": 8,
+   "creative_questions": 3,
+   "practice": 10
+  }
+ ],
+ "totals": {
+  "lessons_qc": 66,
+  "mcq_qc": 165,
+  "chapters_qc": 11,
+  "chapters_total": 11
+ }
+}

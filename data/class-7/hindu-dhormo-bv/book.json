@@ -1,0 +1,120 @@
+{
+ "answer_key_pages": null,
+ "batch": "হিন্দুধর্ম শিক্ষা batch ৩ (শেষ) সম্পন্ন 2026-12-27: অধ্যায় ৭–৮, ১২ lesson, MCQ ৩০, ছোট ১৬, সৃজনশীল ৬, অনুশীলনী ২০, svg-spec ১২; বই qc সম্পূর্ণ ৮/৮ (৪৮ lesson, MCQ ১২০); status qc, verified নয়।",
+ "chapters": [
+  {
+   "creative_questions": 3,
+   "file": "chapter-01-ishwarer-swarup.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 1,
+   "pages": "reported pp.1-9; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "ঈশ্বরের স্বরূপ"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-02-dhormogrontho.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 2,
+   "pages": "reported pp.10-19; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "ধর্মগ্রন্থ"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-03-swarup-o-bishwas.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 3,
+   "pages": "reported pp.20-30; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "হিন্দুধর্মের স্বরূপ ও বিশ্বাস"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-04-nittokormo-o-jogason.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 4,
+   "pages": "reported pp.31-38; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "নিত্যকর্ম ও যোগাসন"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-05-deb-debi-o-puja-parbon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 5,
+   "pages": "reported pp.39-48; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "দেব-দেবী ও পূজা-পার্বণ"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-06-upakhane-noitik-shikkha.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 6,
+   "pages": "reported pp.49-57; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "ধর্মীয় উপাখ্যানে নৈতিক শিক্ষা"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-07-adorso-jibonchorit.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 7,
+   "pages": "reported pp.58-79; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "আদর্শ জীবনচরিত"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-08-noitik-mullyobodh.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 8,
+   "pages": "reported pp.80-88; ছাপা পৃষ্ঠা unverified",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "হিন্দুধর্ম ও নৈতিক মূল্যবোধ"
+  }
+ ],
+ "class": 7,
+ "edition": "২০২৬ শিক্ষাবর্ষের পরিমার্জিত সংস্করণ (৮ অধ্যায়; reported বই ~৯৬ পৃষ্ঠা, ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)",
+ "group": null,
+ "publisher": "NCTB",
+ "slug": "class-7/hindu-dhormo-bv",
+ "status": "qc সম্পূর্ণ (৮/৮ অধ্যায়, ৪৮ lesson, MCQ ১২০); verified নয় — rendered পেজ ও সাকিবের দেখা বাকি",
+ "subject": "ধর্ম শিক্ষা",
+ "title": "হিন্দুধর্ম শিক্ষা",
+ "toc_note": "অধ্যায়ের নাম/ক্রম factual তথ্য; lesson ব্যাখ্যা original, NCTB বইয়ের লেখা কপি নয়। কিছু গাইডে অধ্যায় ২/৩ ক্রম উল্টো (allbook) — accessiblebookbd/talimit/archive.org/bcsjobguide অনুযায়ী ধর্মগ্রন্থ অধ্যায় ২ গৃহীত, ভিন্নতা unverified। শ্লোক শুধু যাচাই করা ছোট reference (গীতা ৪/৭-৮, ১০/২০, ২/৪৭, ২/২২, ৪/১৩; মুণ্ডক ৩/১/৬; বৃহদারণ্যক ১/৩/২৮; মহা উপনিষদ ৬/৭১), হুবহু দীর্ঘ পাঠ নয়। svg-spec symbolic, দেব-দেবীর ছবি নয়। জাতপাত বৈষম্য মহিমান্বিত নয়, সমান মর্যাদা স্পষ্ট।",
+ "toc_sources": [
+  "accessiblebookbd.org NCTB epub সূচি (৮ অধ্যায়ের নাম/ক্রম)",
+  "https://www.talimit.net/2025/06/class-7-hindu-religion-studies-2026.html (২০২৬ গাইড, ৮ অধ্যায়)",
+  "https://archive.org/stream/ebookSE18/7_E18_Hindu_djvu.txt (পুরনো NCTB CONTENTS, reported পৃষ্ঠা 1-9/10-19/20-30/31-38/39-48/49-57/58-79/80-88)",
+  "https://bcsjobguide.com/bcs-exam-preparation/c/2169/course/ (৮ অধ্যায়ের নাম/ক্রম মিল)",
+  "rehmanahmad.com Class 7 Hindu Religion Studies guide (৮ অধ্যায়, বই ৯৬ পৃষ্ঠা, ২০২৬ পরিমার্জিত)"
+ ],
+ "toc_verified": true,
+ "version": "Bangla"
+}

@@ -1,0 +1,100 @@
+{
+ "answer_key_pages": null,
+ "batch": "কৃষিশিক্ষা batch ২ (শেষ) সম্পন্ন 2026-12-27: অধ্যায় ৪–৬, ১৮ lesson, MCQ ৪৫, ছোট ২৪, সৃজনশীল ৯, অনুশীলনী ৩০, svg-spec ১৮; বই qc সম্পূর্ণ ৬/৬ (৩৬ lesson, MCQ ৯০); status qc, verified নয়।",
+ "chapters": [
+  {
+   "creative_questions": 3,
+   "file": "chapter-01-krishi-o-amader-songskriti.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 1,
+   "pages": "১– (rehmanahmad অনুযায়ী অধ্যায় ১ পৃ.১ থেকে; ছাপা পৃষ্ঠা unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "কৃষি এবং আমাদের সংস্কৃতি"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-02-krishi-projukti.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 2,
+   "pages": "unverified (পুরনো সংস্করণে ১৮–৩৮)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "কৃষি প্রযুক্তি"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-03-krishi-upokoron.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 3,
+   "pages": "unverified (পুরনো সংস্করণে ৩৯–৫৮)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "কৃষি উপকরণ"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-04-krishi-o-jolbayu.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 4,
+   "pages": "৫৬–৭৩ (rehmanahmad reported; unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "কৃষি ও জলবায়ু"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-05-krishij-utpadon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 5,
+   "pages": "৭৪–১০৪ (rehmanahmad reported; unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "কৃষিজ উৎপাদন"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-06-bonayon.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 6,
+   "pages": "১০৫– (rehmanahmad reported, বই ১৩০ পৃষ্ঠা; unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "বনায়ন"
+  }
+ ],
+ "class": 7,
+ "edition": "২০২৬ শিক্ষাবর্ষের NCTB তালিকাভুক্ত (ঐচ্ছিক); ৬ অধ্যায়ের সূচি oriole, talimit, rehmanahmad, allbook.bd ও archive.org NCTB CONTENTS-এ মিলেছে; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি",
+ "group": null,
+ "publisher": "NCTB",
+ "slug": "class-7/krishi-bv",
+ "status": "qc সম্পূর্ণ (অধ্যায় ৬/৬, ৩৬ lesson, MCQ ৯০); verified নয় — rendered পেজ ও সাকিবের দেখা বাকি",
+ "subject": "কৃষিশিক্ষা",
+ "title": "কৃষিশিক্ষা",
+ "totals": {
+  "chapters": 6,
+  "creative_questions": 18,
+  "lessons": 36,
+  "mcq": 90,
+  "practice": 60,
+  "short_questions": 48,
+  "svg_spec": 36
+ },
+ "unverified": [
+  "ছাপা পৃষ্ঠা সরাসরি যাচাই হয়নি (rehmanahmad reported অধ্যায় ৪ পৃ.৫৬–৭৩, ৫ পৃ.৭৪–১০৪, ৬ পৃ.১০৫ থেকে, বই ১৩০ পৃষ্ঠা; পুরনো সংস্করণে ১–১৭/১৮–৩৮/৩৯–৫৮/৫৯–৭৬/৭৭–১০৮/১০৯–১৩২)",
+  "lesson নাম/ক্রম সম্পাদকীয় সাজানো"
+ ],
+ "version": "Bangla"
+}

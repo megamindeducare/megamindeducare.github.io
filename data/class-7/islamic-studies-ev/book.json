@@ -1,0 +1,82 @@
+{
+ "batch": "Phase 2 Class 7 Islamic Studies (English Version) শেষ batch সম্পন্ন 2026-12-27: অধ্যায় ৪–৫, ১২ lesson, MCQ ৩০, ছোট ১৬, সৃজনশীল ৬, অনুশীলনী ২০, svg-spec ১২; বই qc সম্পূর্ণ ৫/৫ অধ্যায় (৩০ lesson, MCQ ৭৫); status qc, verified নয় (rendered পেজ ও সাকিবের দেখা বাকি)।",
+ "book_title": "Islamic Studies",
+ "chapters": [
+  {
+   "creative_questions": 3,
+   "file": "chapter-01-aqaid.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 1,
+   "pages": "reported pp.1–25 (unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Aqaid"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-02-ibadat.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 2,
+   "pages": "reported pp.26–52 (unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Ibadat"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-03-al-quran-and-hadith-studies.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 3,
+   "pages": "reported pp.53–81 (unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Al-Quran and Hadith Studies"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-04-akhlaq.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 4,
+   "pages": "reported pp.82–103 (unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Akhlaq"
+  },
+  {
+   "creative_questions": 3,
+   "file": "chapter-05-characteristics-of-an-ideal-life.md",
+   "lessons": 6,
+   "mcq": 15,
+   "number": 5,
+   "pages": "reported pp.104–120 (unverified)",
+   "practice": 10,
+   "short_questions": 8,
+   "status": "qc",
+   "title": "Characteristics of an Ideal Life"
+  }
+ ],
+ "class": 7,
+ "edition": "NCTB English Version, ৫ অধ্যায় (reported 126-page book, chapters pp.1–120; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি — unverified)",
+ "group": null,
+ "publisher": "NCTB",
+ "slug": "class-7/islamic-studies-ev",
+ "status": "qc সম্পূর্ণ (৫/৫ অধ্যায়, ৩০ lesson, MCQ ৭৫); verified নয় — rendered পেজ ও সাকিবের দেখা বাকি",
+ "subject": "Religion Studies",
+ "title": "Islamic Studies",
+ "toc_note": "অধ্যায়ের নাম/ক্রম factual তথ্য; lesson ব্যাখ্যা original, BV অনুবাদ-কপি নয়, NCTB/guide কপি নয়। অধ্যায় ১-এর নামভেদ Aqai'd/Aqaid। অধ্যায় ৩-এর নির্বাচিত সূরা নিয়ে সূত্রভেদ — সারকথা দেওয়া, বইয়ে থাকার নিশ্চিত দাবি নয়; মুনাজাত আয়াত ও নৈতিক হাদিসের হুবহু তালিকা unverified। কুরআন reference শুধু নিশ্চিত সূরা:আয়াত, হাদিসে শুধু গ্রন্থের নাম, বানানো নম্বর নয়। svg-spec symbolic, আল্লাহ/নবী/ফেরেশতার ছবি নয়।",
+ "toc_sources": [
+  "https://dn790007.ca.archive.org/0/items/ebookSE18/7_E18_Islam_djvu.txt (archive.org NCTB CONTENTS — ৫ অধ্যায়, reported pp.1-25/26-52/53-81/82-103/104-120)",
+  "https://rehmanahmad.com/textbooks/bangladesh/class-7/islamic-studies-english/ (EV chapter guide — ৫ অধ্যায়, 126-page book, অধ্যায় ৫ pp.104 থেকে)",
+  "inventory/master-inventory.csv (NCTB 2026 তালিকা — Class 7 English Religion Studies, Islamic Studies)"
+ ],
+ "toc_verified": true,
+ "version": "English"
+}

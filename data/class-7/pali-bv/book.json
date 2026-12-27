@@ -1,0 +1,138 @@
+{
+  "class": 7,
+  "version": "Bangla",
+  "subject": "পালি",
+  "book_title": "পালি",
+  "queue_number": 153,
+  "status": "qc সম্পূর্ণ (১০/১০ অধ্যায়, ৬০ lesson, MCQ ১৫০)",
+  "batch": "পালি শেষ batch (অধ্যায় ১০ অনুবাদ) সম্পন্ন 2026-12-27: ৬ lesson, MCQ ১৫, ছোট ৮, সৃজনশীল ৩, অনুশীলনী ১০, svg-spec ৬; বই qc সম্পূর্ণ ১০/১০ অধ্যায় (৬০ lesson, MCQ ১৫০); status qc, verified নয় (rendered পেজ ও সাকিবের দেখা বাকি)।",
+  "toc_sources": [
+    "NCTB অফিসিয়াল Class 7 তালিকা (inventory verified, ঐচ্ছিক ভাষা, দুই ভার্সনে একই বই)",
+    "allbook.bd ২০২৬-২৭ (১০ অধ্যায়, reported পৃষ্ঠাসহ)",
+    "7rongs.com সপ্তম শ্রেণির পালি বই (১০ অধ্যায়, গদ্য/পদ্য/ব্যাকরণ তিন অংশ)",
+    "nctbbooks.com Pali Class 7 2026-2027 (১০ অধ্যায়, ১১৪ পৃষ্ঠা)"
+  ],
+  "toc_note": "মোট ১০ অধ্যায়: গদ্য ১ মহাবর্গ, ২ জাতকমালা, ৩ ধম্মপদট্ঠকথা; পদ্য ৪ সুত্তক পাঠ (7rongs-এ খুদ্দক পাঠ নামভেদ unverified), ৫ ধম্মপদ, ৬ চরিয়া পিটক; ব্যাকরণ ৭ সন্ধি ও লিঙ্গ, ৮ শব্দরূপ ও ধাতুরূপ, ৯ অসমাপিকা ক্রিয়া ও কারক, ১০ অনুবাদ। অধ্যায় ২-এর সঙ্কোচমান জাতক নামটি প্রচলিত জাতক তালিকায় পাওয়া যায়নি — সম্মোদমান জাতক হতে পারে, ছাপা বইয়ে যাচাই বাকি।",
+  "chapters": [
+    {
+      "number": 1,
+      "title": "মহাবর্গ",
+      "file": "chapter-01-mohaborggo.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (reported যসস পব্বজ্জা পৃ.১, ভদ্দবর্গীয় পৃ.৫; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)"
+    },
+    {
+      "number": 2,
+      "title": "জাতকমালা",
+      "file": "chapter-02-jatokmala.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (reported বট্টক পৃ.১০, সঙ্কোচমান পৃ.১৩, নকূল পৃ.১৭, সঞ্জীব পৃ.২০, সুনখ পৃ.২৩, উলূক পৃ.২৬; সঙ্কোচমান নামটি প্রচলিত জাতক তালিকায় পাওয়া যায়নি, সম্মোদমান জাতক হতে পারে — ছাপা বইয়ে যাচাই বাকি)"
+    },
+    {
+      "number": 3,
+      "title": "ধম্মপদট্ঠকথা",
+      "file": "chapter-03-dhammopodottho-kotha.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (reported দেবদত্তস্স বত্থু পৃ.২৯, সুমনাসেট্ঠীস্স বত্থু পৃ.৩৪; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)"
+    },
+    {
+      "number": 4,
+      "title": "সুত্তক পাঠ",
+      "file": "chapter-04-suttok-path.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (নামভেদ: allbook.bd সুত্তক পাঠ, 7rongs খুদ্দক পাঠ; reported করণীয় মেত্ত সুত্তং পৃ.৩৯, লোকনীতি পৃ.৪৩)"
+    },
+    {
+      "number": 5,
+      "title": "ধম্মপদ",
+      "file": "chapter-05-dhammopod.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (reported পুপ্ফ বগ্গো পৃ.৫০, বাল বগ্গো পৃ.৫৩)"
+    },
+    {
+      "number": 6,
+      "title": "চরিয়া পিটক",
+      "file": "chapter-06-choriya-pitok.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (reported সিবিরাজ চরিয়ং পৃ.৫৭, থের-থেরী গাথা পৃ.৬৩–৬৮)"
+    },
+    {
+      "number": 7,
+      "title": "সন্ধি ও লিঙ্গ",
+      "file": "chapter-07-sondhi-lingo.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (reported সন্ধি পৃ.৭৩, লিঙ্গ পৃ.৮০, বিশেষণের তারতম্য পৃ.৮১)"
+    },
+    {
+      "number": 8,
+      "title": "শব্দরূপ ও ধাতুরূপ",
+      "file": "chapter-08-shobdorup-dhaturup.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (reported শব্দরূপ পৃ.৮৩, ধাতুরূপ পৃ.৯৫)"
+    },
+    {
+      "number": 9,
+      "title": "অসমাপিকা ক্রিয়া ও কারক",
+      "file": "chapter-09-osomapika-karok.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (reported অসমাপিকা পৃ.১০২, কারক পৃ.১০৩–১০৪)"
+    },
+    {
+      "number": 10,
+      "title": "অনুবাদ",
+      "file": "chapter-10-onubad.md",
+      "status": "qc",
+      "lessons": 6,
+      "mcq": 15,
+      "short_questions": 8,
+      "creative_questions": 3,
+      "practice": 10,
+      "pages": "unverified (reported পৃ.১০৭; ছাপা পৃষ্ঠা সরাসরি যাচাই বাকি)"
+    }
+  ]
+}
