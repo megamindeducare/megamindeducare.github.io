@@ -5403,5 +5403,160 @@ scanReaders();
 })();
 </script>
 <!-- megamind build 2026-12-28 font readability + book-page reader -->
+<!-- ===== Real-book design reader (2026-12-28): cover + contents + paper pages ===== -->
+<style>
+/* hide the generic list heading while a book/chapter is open, book takes the stage */
+#allBooksView .abWrap:has(#abBook[style*="block"])>h2,
+#allBooksView .abWrap:has(#abChapter[style*="block"])>h2{display:none}
+#allBooksView .abWrap:has(#abChapter[style*="block"]){max-width:1180px}
+/* --- cover + contents spread --- */
+.mgSpread{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:16px auto;max-width:1020px;filter:drop-shadow(0 18px 34px rgba(60,35,10,.28))}
+.mgCover{position:relative;color:#fff;border-radius:10px 4px 4px 10px;padding:44px 34px 36px;min-height:560px;display:flex;flex-direction:column;text-align:center;overflow:hidden}
+.mgCover:before{content:"";position:absolute;inset:14px;border:2px solid rgba(255,255,255,.55);border-radius:8px;pointer-events:none}
+.mgCover:after{content:"";position:absolute;top:0;right:0;bottom:0;width:26px;background:linear-gradient(90deg,transparent,rgba(0,0,0,.28))}
+.mgCover .mgCovTop{font-size:15px;letter-spacing:.28em;font-weight:800;text-transform:uppercase;opacity:.95}
+.mgCover .mgCovSym{font-size:74px;line-height:1.15;margin:26px 0 6px}
+.mgCover h3{font-size:40px;line-height:1.35;margin:8px 0 10px;color:#fff}
+.mgCover .mgCovClass{font-size:21px;font-weight:800}
+.mgCover .mgCovSub{font-size:17px;opacity:.95;line-height:1.7}
+.mgCover .mgCovFoot{margin-top:auto;font-size:16.5px;font-weight:800;line-height:1.7}
+.mgCover .mgCovStats{font-size:15.5px;opacity:.95}
+.mgToc{background:#fffef9;border-radius:4px 10px 10px 4px;padding:34px 34px 30px;min-height:560px;box-shadow:inset 22px 0 30px -22px rgba(90,60,20,.45);text-align:left}
+.mgToc h3{font-size:30px;color:#7a1f4d;margin:2px 0 4px;text-align:center}
+.mgToc .mgTocBook{text-align:center;color:#5d4c36;font-size:15.5px;margin:0 0 16px}
+.mgTocRow{display:flex;align-items:baseline;gap:8px;width:100%;background:none;border:0;padding:9px 4px;cursor:pointer;text-align:left;font-size:17px;line-height:1.55;color:#241433;border-radius:8px}
+.mgTocRow:hover,.mgTocRow:focus-visible{background:#fdf0dc;outline:2px solid #d8b978}
+.mgTocRow .mgTocNo{font-weight:800;color:#7a1f4d;min-width:34px}
+.mgTocRow .mgTocDots{flex:1;border-bottom:2px dotted #cbb9a3;transform:translateY(-4px)}
+.mgTocRow .mgTocMeta{color:#5d4c36;font-size:14.5px;white-space:nowrap}
+.mgStartBtn{display:block;margin:18px auto 0;background:#7a1f4d;color:#fff;border:0;border-radius:999px;padding:13px 30px;font-size:17.5px;font-weight:800;cursor:pointer;min-height:50px}
+.mgStartBtn:hover{background:#96265f}
+/* --- paper pages --- */
+#abReader{background:transparent;border:0;padding:0}
+.mgPage{position:relative;background:linear-gradient(180deg,#fffef9,#fffaf0);border:1px solid #e7d6ba;border-left:1px solid #e7d6ba;border-radius:4px 12px 12px 4px;padding:52px 40px 56px;box-shadow:0 12px 28px rgba(90,60,20,.14)}
+.mgPage:before{content:attr(data-mg-head);position:absolute;top:16px;left:40px;right:40px;text-align:center;font-size:13.5px;font-weight:700;letter-spacing:.06em;color:#8a7350;border-bottom:1px solid #ead9c2;padding-bottom:7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mgPage:after{content:attr(data-mg-foot);position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:15px;font-weight:800;color:#8a7350}
+.mgPage h1{color:#7a1f4d}
+.mgPage h2{color:#96265f;border-bottom:2px solid #f0dcc0;padding-bottom:6px}
+.mgPage h3{color:#0b5f57}
+.mgPage h4{color:#7a4a12}
+.mgPage blockquote{background:#fdf6e7;border-left:5px solid #d8b978;border-radius:0 12px 12px 0;padding:12px 16px;margin:14px 0}
+.mgPage img,.mgPage svg{max-width:100%;height:auto;display:block;margin:14px auto}
+.mgExercise{background:#f3f8f3;border:2px solid #b9d8c0;border-radius:14px;padding:16px 18px 8px;margin:18px 0}
+.mgExercise>h1,.mgExercise>h2,.mgExercise>h3{color:#0b5f57;border-bottom:0;margin-top:4px}
+/* desktop: open-book two-page spread with binding shadow */
+@media(min-width:1024px){
+ .mgPageMode{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch}
+ .mgPageMode .mgPage{display:none;min-height:68vh}
+ .mgPageMode .mgPage.mgOn{display:block;border-radius:12px 3px 3px 12px;box-shadow:inset -26px 0 32px -26px rgba(90,60,20,.55),0 14px 30px rgba(90,60,20,.16)}
+ .mgPageMode .mgPage.mgOn+.mgPage{display:block;border-radius:3px 12px 12px 3px;box-shadow:inset 26px 0 32px -26px rgba(90,60,20,.55),0 14px 30px rgba(90,60,20,.16)}
+ .mgPageMode .mgPage.mgOn:last-child{grid-column:1/-1;max-width:640px;margin:auto;width:100%;border-radius:12px}
+}
+@media(max-width:1023px){
+ .mgSpread{grid-template-columns:1fr;max-width:560px}
+ .mgCover{min-height:460px;border-radius:12px 12px 4px 4px}
+ .mgCover:after{top:auto;left:0;right:0;bottom:0;width:auto;height:22px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.25))}
+ .mgToc{min-height:0;border-radius:4px 4px 12px 12px;box-shadow:inset 0 22px 30px -22px rgba(90,60,20,.45)}
+ .mgCover h3{font-size:32px}
+}
+@media(max-width:640px){
+ .mgPage{padding:48px 20px 52px}
+ .mgPage:before{left:20px;right:20px}
+ .mgCover{padding:36px 24px 30px;min-height:420px}
+ .mgToc{padding:26px 20px 24px}
+ .mgTocRow{font-size:16px}
+}
+</style>
+<script>
+(function(){
+"use strict";
+function mgBn(n){return String(n).replace(/\d/g,function(d){return "০১২৩৪৫৬৭৮৯"[+d];});}
+var SYMS=["📖","🔬","➗","🌍","🕌","🎨","💻","📐","🧪","🌱","🏛️","🎵"];
+/* --- cover + contents when a book opens (all 308 books) --- */
+window.abBookOpen=function(i){
+ AB_CUR=AB[i];var b=AB_CUR;
+ var col=(window.AB_COLORS&&AB_COLORS[i%AB_COLORS.length])||["#7a1f4d","#4d1030"];
+ var clsName=/English/.test(b.version||"")?("Class "+b["class"]):(mgBn(b["class"].replace("-","–"))+" শ্রেণি");
+ var toc=b.chapters.map(function(ch,j){
+  return '<button class="mgTocRow" onclick="abChapterOpen('+j+')"><span class="mgTocNo">'+mgBn(ch.number)+'.</span><span>'+abEsc(ch.title)+'</span><span class="mgTocDots"></span><span class="mgTocMeta">'+mgBn(ch.lessons)+' পাঠ · '+mgBn(ch.mcq)+' MCQ</span></button>';
+ }).join("");
+ document.getElementById("abBook").innerHTML=
+  '<button class="abBtn" onclick="'+(AB_FROM_SHELF?"abShelfBack()":"abShow('abList')")+'">← '+(AB_FROM_SHELF?"বইয়ের তাকে ফিরো":"বইয়ের তালিকা")+'</button> <button class="abBtn" onclick="abHome()">হোম</button>'+
+  '<p style="color:#5d4c36">হোম → বইয়ের তাক → Class '+abEsc(b["class"])+' → '+abEsc(b.book)+'</p>'+
+  '<div class="mgSpread">'+
+   '<div class="mgCover" style="background:linear-gradient(160deg,'+col[0]+','+col[1]+')">'+
+    '<div class="mgCovTop">Megamind Educare</div>'+
+    '<div class="mgCovSym">'+SYMS[i%SYMS.length]+'</div>'+
+    '<h3>'+abEsc(b.book)+'</h3>'+
+    '<div class="mgCovClass">'+abEsc(clsName)+'</div>'+
+    '<div class="mgCovSub">'+abEsc(b.subject||"")+(b.subject?" · ":"")+abEsc(b.version||"")+'</div>'+
+    '<div class="mgCovFoot">মেগামাইন্ড এডুকেয়ার<div class="mgCovStats">'+mgBn(b.chapters_count)+' অধ্যায় · '+mgBn(b.lessons)+' পাঠ · '+mgBn(b.mcq)+' MCQ</div></div>'+
+   '</div>'+
+   '<div class="mgToc"><h3>সূচিপত্র</h3><p class="mgTocBook">'+abEsc(b.book)+' · '+abEsc(clsName)+'</p>'+toc+
+    (b.chapters.length?'<button class="mgStartBtn" onclick="abChapterOpen(0)">📖 পড়া শুরু করো</button>':"")+
+   '</div>'+
+  '</div>';
+ abShow("abBook");
+};
+/* --- chapter reader: paper pages, exercise boxes --- */
+function mgEnhance(reader){
+ var kids=Array.prototype.slice.call(reader.children);
+ var i=0;
+ while(i<kids.length){
+  var el=kids[i],tag=el.tagName||"";
+  if(/^H[1-3]$/.test(tag)&&/(অনুশীলনী|MCQ|বহুনির্বাচনি|সৃজনশীল|প্রশ্ন|Exercise|Practice|Quiz)/i.test(el.textContent||"")){
+   var box=document.createElement("div");box.className="mgExercise";
+   reader.insertBefore(box,el);
+   var lvl=+tag[1];
+   while(i<kids.length){
+    var k=kids[i],kt=k.tagName||"";
+    if(k!==el&&/^H[1-3]$/.test(kt)&&+kt[1]<=lvl)break;
+    box.appendChild(k);i++;
+   }
+   continue;
+  }
+  i++;
+ }
+}
+window.abChapterOpen=function(j){
+ var b=AB_CUR,ch=b.chapters[j];
+ document.getElementById("abChapter").innerHTML=
+  '<button class="abBtn" onclick="abShow(\'abBook\')">← মলাট ও সূচিপত্র</button> <button class="abBtn" onclick="abHome()">হোম</button>'+
+  '<p style="color:#5d4c36">'+abEsc(b.book)+' · '+mgBn(ch.number)+'. '+abEsc(ch.title)+'</p>'+
+  '<div id="abReader" style="margin-top:8px">লোড হচ্ছে…</div>';
+ abShow("abChapter");
+ fetch(b.path+"/"+ch.file).then(function(r){if(!r.ok)throw new Error(r.status);return r.text();})
+ .then(function(md){
+   var reader=document.getElementById("abReader");
+   if(!reader)return;
+   reader.innerHTML=abMd(md);
+   mgEnhance(reader);
+ })
+ .catch(function(e){var r=document.getElementById("abReader");if(r)r.textContent="পাঠ লোড হয়নি: "+e;});
+};
+/* --- running head + printed page number on every paper page --- */
+function mgStampPages(){
+ document.querySelectorAll(".mgPage").forEach(function(p){
+  var sibs=Array.prototype.slice.call(p.parentNode.querySelectorAll(":scope > .mgPage"));
+  var idx=sibs.indexOf(p);
+  var head=(window.AB_CUR&&AB_CUR.book)?AB_CUR.book:"Megamind Educare";
+  if(p.getAttribute("data-mg-head")!==head)p.setAttribute("data-mg-head",head);
+  var foot="— "+mgBn(idx+1)+" —";
+  if(p.getAttribute("data-mg-foot")!==foot)p.setAttribute("data-mg-foot",foot);
+ });
+}
+var t=null;
+function mgSchedule(){clearTimeout(t);t=setTimeout(mgStampPages,80);}
+if(window.MutationObserver){
+ new MutationObserver(function(muts){
+  for(var i=0;i<muts.length;i++){
+   if(muts[i].addedNodes&&muts[i].addedNodes.length){mgSchedule();return;}
+  }
+ }).observe(document.body,{childList:true,subtree:true});
+}
+mgStampPages();
+})();
+</script>
+<!-- megamind build 2026-12-28 real-book design reader: cover+contents+paper pages -->
 </body>
 </html>
