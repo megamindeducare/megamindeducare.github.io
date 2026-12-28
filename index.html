@@ -338,7 +338,7 @@ function md(t){const lines=String(t).split("\n");let h="",inList=false,inTable=f
  if(inList)h+="</ul>";if(inTable)h+="</table>";return h}
 /* ---------- chapter load & parse ---------- */
 const chapterCache={};
-async function loadChapter(bi,ci){const b=BOOKS[bi],ch=b&&b.chapters[ci];if(!b||!ch)return null;const key=b.path+"/"+ch.file;
+async function loadChapter(bi,ci){const b=BOOKS[bi],ch=b&&b.chapters[ci];if(!b||!ch||!ch.file)return null;const key=b.path+"/"+ch.file;
  if(chapterCache[key])return chapterCache[key];
  if(SAMPLE_CHAPTERS[key]){chapterCache[key]=SAMPLE_CHAPTERS[key];return SAMPLE_CHAPTERS[key]}
  for(const base of ["","../megamind-deploy/","../../megamind-deploy/"]){try{const r=await fetch(base+key);if(r.ok){const t=await r.text();chapterCache[key]=t;return t}}catch(e){}}
@@ -380,27 +380,64 @@ function wordTable(body){const rows=[];
   if(lm)rows.push([lm[1].trim(),lm[2].trim()])}
  return rows}
 /* ---------- subject colours / covers ---------- */
-function subjStyle(b){const s=((b.subject||"")+" "+(b.book||"")).toLowerCase();
- const has=(...ws)=>ws.some(w=>s.includes(w));
- if(has("গণিত","math"))return{c:"#1d4ed8",c2:"#123a8f",deco:"π √x",dot:"#2563eb"};
- if(has("বাংলা","bangla"))return{c:"#15803d",c2:"#0d5c2c",deco:"অ আ ক খ",dot:"#16a34a"};
+/* ---------- বই সাজানো ও cover-এর সঠিক পরিচয় (data অপরিবর্তিত, শুধু দেখানোর স্তর) ---------- */
+function dispVersion(b){const v=String(b.version||"");if(/english/i.test(v))return "English Version";if(/bangla/i.test(v))return "Bangla Version";return v}
+function verShort(b){return dispVersion(b)==="English Version"?"EV":"BV"}
+function dispSubject(b){if(b.subject)return b.subject;return String(b.book||"").replace(/,?\s*Class\s*[0-9\-–]+\s*(\(.*\))?$/i,"").trim()||b.book}
+function cleanTitle(b){return String(b.book||"").toLowerCase().replace(/\(english version\)|\(bangla version\)/g,"")}
+function subjRank(b){const sub=dispSubject(b).toLowerCase(),bk=cleanTitle(b),t=sub+" "+bk;
+ const has=(...ws)=>ws.some(w=>t.includes(w));
+ if(has("গার্হস্থ্য","home science","home management","গৃহ ব্যবস্থাপনা","শারীরিক","physical education"))return 10;
+ if(has("english","ইংরেজি"))return 2;
+ if(has("বাংলা ব্যাকরণ","বাংলা ভাষার ব্যাকরণ"))return 3;
+ if(sub==="বাংলা"||sub.startsWith("বাংলা ")||has("আমার বাংলা","চারুপাঠ","সপ্তবর্ণা","সাহিত্য-কণিকা","আনন্দপাঠ","বাংলা সাহিত্য","বাংলা সহপাঠ","সাহিত্যপাঠ")||bk==="সহপাঠ")return 1;
+ if(has("গণিত","math"))return 4;
+ if(has("তথ্য ও যোগাযোগ","information and communication","ict"))return 5;
+ if(/হিসাব|accounting|ফিন্যান্স|finance|ব্যবসায় উদ্যোগ|business entrepreneurship|অর্থনীতি|economics/.test(bk))return 8;
+ if(has("পদার্থ","physics","রসায়ন","chemistry","জীববিজ্ঞান","biology","বিজ্ঞান","science","মনোবিজ্ঞান","psychology","মৃত্তিকা","soil"))return 6;
+ if(has("বাংলাদেশ","bangladesh","ইতিহাস","history","ভূগোল","geography","পৌরনীতি","civics"))return 7;
+ if(has("অর্থনীতি","economics","হিসাব","accounting","ফিন্যান্স","finance","ব্যবসায়","business","উৎপাদন","production","বিপণন","marketing"))return 8;
+ if(has("ইসলাম","islam","আরবি","arabic","arabi","হিন্দু","hindu","বৌদ্ধ","buddhist","খ্রিষ্ট","খ্রীষ্ট","christian","ধর্ম","religion"))return 9;
+ if(has("কৃষি","agriculture","চারু","arts","কর্ম ও জীবন","work and life","ক্যারিয়ার","career"))return 10;
+ return 11}
+const classRank=c=>({"1":1,"2":2,"3":3,"4":4,"5":5,"6":6,"7":7,"8":8,"9-10":9,"11-12":11}[c]||99);
+/* বাংলা মাধ্যম আগে, তারপর English Version; ভেতরে বিষয়ের স্বাভাবিক ক্রম। মূল index (i) অপরিবর্তিত থাকে। */
+function sortBooks(list){const tb=b=>(/সহপাঠ/.test(b.book)?1:0)+(/উচ্চতর|higher/i.test(b.book)?1:0);
+ return [...list].sort(([a],[b])=>classRank(a.class)-classRank(b.class)||(verShort(a)==="BV"?0:1)-(verShort(b)==="BV"?0:1)||subjRank(a)-subjRank(b)||tb(a)-tb(b)||a.book.localeCompare(b.book,"bn"))}
+function subjMatch(b,q){if(!q)return true;const sub=dispSubject(b),t=sub+" "+cleanTitle(b);
+ if(q==="গণিত")return /গণিত|math/i.test(t);
+ if(q==="বাংলা")return subjRank(b)===1||subjRank(b)===3;
+ if(q==="English")return /english|ইংরেজি/i.test(t);
+ if(q==="বিজ্ঞান")return /বিজ্ঞান|science|physics|chemistry|biology|পদার্থ|রসায়ন|জীববিজ্ঞান/i.test(sub)&&!/গার্হস্থ্য|শারীরিক/.test(sub);
+ if(q==="তথ্য ও যোগাযোগ প্রযুক্তি")return /তথ্য ও যোগাযোগ|information and communication|ict/i.test(t);
+ return sub===q||b.subject===q}
+function subjStyle(b){const sub=dispSubject(b).toLowerCase(),bk=cleanTitle(b),t=sub+" "+bk;
+ const has=(...ws)=>ws.some(w=>t.includes(w));
+ if(has("গার্হস্থ্য","home science","home management","গৃহ ব্যবস্থাপনা"))return{c:"#c2185b",c2:"#8f1143",deco:"🏠",dot:"#db2777"};
+ if(has("শারীরিক","physical education"))return{c:"#c2185b",c2:"#8f1143",deco:"🏃",dot:"#db2777"};
  if(has("english","ইংরেজি"))return{c:"#7c3aed",c2:"#5525b8",deco:"Aa",dot:"#7c3aed"};
- if(has("তথ্য","ict","information and communication"))return{c:"#ea580c",c2:"#b54408",deco:"</>",dot:"#f97316"};
- if(has("বিজ্ঞান","science","পদার্থ","physics","রসায়ন","chemistry","জীববিজ্ঞান","biology"))return{c:"#0f766e",c2:"#0a544e",deco:"⚗",dot:"#0d9488"};
- if(has("ইসলাম","islam","আরবি","arabi","ধর্ম","religion","হিন্দু","বৌদ্ধ","খ্রিষ্টান","পালি","সংস্কৃত"))return{c:"#0b6b5e",c2:"#074a40",deco:"☪",dot:"#0b6b5e"};
- if(has("হিসাব","accounting","ফিন্যান্স","finance","ব্যবসায়","business","অর্থনীতি","economics"))return{c:"#b45309",c2:"#8a3f06",deco:"৳",dot:"#d97706"};
- if(has("ভূগোল","geography","পরিবেশ","বাংলাদেশ","bangladesh","ইতিহাস","history","সমাজ","civics"))return{c:"#0369a1",c2:"#024e76",deco:"🌍",dot:"#0284c7"};
- if(has("চারু","arts","সংগীত","music","শারীরিক","physical","কৃষি","agriculture","গার্হস্থ্য","home"))return{c:"#c2185b",c2:"#8f1143",deco:"🎨",dot:"#db2777"};
+ if(has("bangladesh and global","বাংলাদেশ ও বিশ্ব","বাংলাদেশের ইতিহাস","history","ইতিহাস","geography","ভূগোল","civics","পৌরনীতি"))return{c:"#0369a1",c2:"#024e76",deco:"🌍",dot:"#0284c7"};
+ if(has("বাংলা","bangla","চারুপাঠ","সপ্তবর্ণা","সাহিত্য","আনন্দপাঠ","সহপাঠ"))return{c:"#15803d",c2:"#0d5c2c",deco:"অ আ ক খ",dot:"#16a34a"};
+ if(has("গণিত","math","পরিসংখ্যান","statistics"))return{c:"#1d4ed8",c2:"#123a8f",deco:"π √x",dot:"#2563eb"};
+ if(has("তথ্য ও যোগাযোগ","information and communication","ict"))return{c:"#ea580c",c2:"#b54408",deco:"</>",dot:"#f97316"};
+ if(has("ইসলাম","islam","আরবি","arabic","arabi"))return{c:"#0b6b5e",c2:"#074a40",deco:"☪",dot:"#0b6b5e"};
+ if(has("হিন্দু","hindu","বৌদ্ধ","buddhist","খ্রিষ্ট","খ্রীষ্ট","christian","ধর্ম","religion"))return{c:"#0b6b5e",c2:"#074a40",deco:"ধর্ম",dot:"#0b6b5e"};
+ if(has("পালি","pali","সংস্কৃত","sanskrit","ক্ষুদ্র নৃগোষ্ঠী","minority ethnic","language and culture"))return{c:"#5b3ea8",c2:"#402a7a",deco:"ভাষা",dot:"#6d4fc2"};
+ if(/হিসাব|accounting|ফিন্যান্স|finance|ব্যবসায় উদ্যোগ|business entrepreneurship|অর্থনীতি|economics/.test(bk))return{c:"#b45309",c2:"#8a3f06",deco:"৳",dot:"#d97706"};
+ if(has("বিজ্ঞান","science","পদার্থ","physics","রসায়ন","chemistry","জীববিজ্ঞান","biology","মনোবিজ্ঞান","psychology","মৃত্তিকা","soil"))return{c:"#0f766e",c2:"#0a544e",deco:"⚗",dot:"#0d9488"};
+ if(has("হিসাব","accounting","ফিন্যান্স","finance","ব্যবসায়","business","অর্থনীতি","economics","উৎপাদন","production","বিপণন","marketing"))return{c:"#b45309",c2:"#8a3f06",deco:"৳",dot:"#d97706"};
+ if(has("কৃষি","agriculture"))return{c:"#c2185b",c2:"#8f1143",deco:"🌿",dot:"#db2777"};
+ if(has("চারু","arts","সংগীত","music","কর্ম ও জীবন","work and life","ক্যারিয়ার","career"))return{c:"#c2185b",c2:"#8f1143",deco:"🎨",dot:"#db2777"};
  return{c:"#8a1538",c2:"#63102a",deco:"📖",dot:"#a91c46"}}
 function bookCard(b,i){const st=subjStyle(b);const done=bookDone(i);
  const pct=b.lessons?Math.min(100,Math.round(done/b.lessons*100)):0;
  return `<div class="bookcard">
  <a href="#/book/${i}" aria-label="${esc(b.book)}"><div class="cover" style="background:linear-gradient(150deg,${st.c},${st.c2})">
-  <span class="cbadge">👤 Class ${esc(b.class)}</span>
+  <span class="cbadge">👤 Class ${esc(b.class)}</span><span class="cver">${verShort(b)}</span>
   <div class="cdeco">${st.deco}</div>
   <div class="ctitle">${esc(b.book)}</div>
-  <div class="csub">${esc(b.subject||"")}</div>
-  <div class="cfoot">শ্রেণি ${clabel(b.class)} • ${esc(b.version)}</div>
+  <div class="csub">${esc(dispSubject(b))}</div>
+  <div class="cfoot">শ্রেণি ${clabel(b.class)} • ${esc(dispVersion(b))}</div>
  </div></a>
  <div class="bookmeta"><span>📖 ${bn(b.chapters_count)}টি অধ্যায়</span><span>${bn(b.lessons)} পাঠ</span></div>
  ${done?`<div class="prog"><div class="bar"><i style="width:${pct}%"></i></div><small>পড়া হয়েছে ${bn(pct)}% (${bn(done)}/${bn(b.lessons)} পাঠ)</small></div>`
@@ -410,7 +447,7 @@ const PASTELS=[["#fde8ec","#e4577a"],["#e6f3f1","#0e8574"],["#efe9fd","#7c3aed"]
 const BOOKSVG=c=>`<svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="M12 5c-2-1.6-4.7-2.2-8-2v14c3.3-.2 6 .4 8 2 2-1.6 4.7-2.2 8-2V3c-3.3-.2-6 .4-8 2z" fill="${c}"/><path d="M12 5v14" stroke="#fff" stroke-width="1.6"/></svg>`;
 function classCards12(){let h="";
  for(let n=1;n<=12;n++){const k=classKey(n);const bs=BOOKS.filter(b=>b.class===k);
-  const note=n>8?` (${clabel(k)})`:"";const[bg,fg]=PASTELS[n-1];
+  const note=(n===9||n===11)?` (${clabel(k)} একসাথে)`:(n===10?" (৯–১০ একই বই)":(n===12?" (১১–১২ একই বই)":""));const[bg,fg]=PASTELS[n-1];
   h+=`<a class="classcard" style="background:${bg}" href="#/class/${k}">
    <span class="cicon" style="background:${fg}">${BOOKSVG("#ffffff")}</span>
    <span><b>Class ${n}</b><small>${CNAME[n]}</small><span class="cnt">${bn(bs.length)}টি বই${note}</span></span>
@@ -568,8 +605,8 @@ function pClasses(){return `<div class="pagehead"><span class="badge">🎒 ক�
  <p class="secsub">ছোটদের রঙিন, বড়দের পরিষ্কার — নিজের শ্রেণি বেছে নাও। নবম–দশম ও একাদশ–দ্বাদশের বই একসাথে সাজানো।</p></div>
  <div class="classgrid">${classCards12()}</div>${statsStrip()}`}
 function filteredBooks(q){const t=(q.get("q")||"").toLowerCase();
- return BOOKS.map((b,i)=>[b,i]).filter(([b])=>(!q.get("class")||b.class===q.get("class"))&&(!q.get("subject")||b.subject===q.get("subject"))&&
- (!q.get("version")||b.version.toLowerCase().includes(q.get("version").toLowerCase()))&&(!t||(b.book+" "+(b.subject||"")+" শ্রেণি "+b.class+" class "+b.class).toLowerCase().includes(t)))}
+ return sortBooks(BOOKS.map((b,i)=>[b,i]).filter(([b])=>(!q.get("class")||b.class===q.get("class"))&&subjMatch(b,q.get("subject"))&&
+ (!q.get("version")||dispVersion(b).toLowerCase().includes(q.get("version").toLowerCase()))&&(!t||(b.book+" "+dispSubject(b)+" "+dispVersion(b)+" শ্রেণি "+b.class+" class "+b.class).toLowerCase().includes(t))))}
 const TOPSUBJ=[["গণিত","#2563eb"],["বাংলা","#16a34a"],["English","#7c3aed"],["বিজ্ঞান","#0d9488"],["তথ্য ও যোগাযোগ প্রযুক্তি","#f97316"]];
 function pLibrary(q){const list=filteredBooks(q);
  const page=Math.max(1,parseInt(q.get("page")||"1")||1),per=20,pages=Math.max(1,Math.ceil(list.length/per));
@@ -613,8 +650,8 @@ function pSearch(q){const t=(q.get("q")||"").toLowerCase();const books=filteredB
  <div class="shelfgrid">${books.slice(0,20).map(([b,i])=>bookCard(b,i)).join("")||"<p class=mut>বই মেলেনি</p>"}</div>
  ${books.length>20?`<p><a class="btn ghost" href="#/library?q=${encodeURIComponent(q.get("q")||"")}">সব ${bn(books.length)}টি বই বইয়ের তাকে দেখো →</a></p>`:""}
  <h2 class="sec">অধ্যায় (${bn(chapters.length)})</h2><div class="grid">${chapters.slice(0,60).map(([b,bi,c,ci])=>`<div class="card"><span class="tag">শ্রেণি ${clabel(b.class)}</span><h3><a href="#/chapter/${bi}/${ci}">${esc(c.title)}</a></h3><p class="mut">${esc(b.book)}</p></div>`).join("")||"<p class=mut>অধ্যায় মেলেনি</p>"}</div>`}
-function pClass(c){const bs=BOOKS.map((b,i)=>[b,i]).filter(([b])=>b.class===c);if(!bs.length)return p404();
- const subs=[...new Set(bs.map(([b])=>b.subject).filter(Boolean))];
+function pClass(c){const bs=sortBooks(BOOKS.map((b,i)=>[b,i]).filter(([b])=>b.class===c));if(!bs.length)return p404();
+ const subs=[...new Set(bs.map(([b])=>dispSubject(b)).filter(Boolean))].sort((x,y)=>subjRank({subject:x,book:x})-subjRank({subject:y,book:y})||x.localeCompare(y,"bn"));
  const junior=["1","2","3","4","5"].includes(c);
  return `${crumb([["হোম","#/"],["শ্রেণি","#/classes"],["শ্রেণি "+clabel(c)]])}
  <div class="pagehead"><span class="badge">${junior?"🎈 ছোটদের রঙিন পড়া":"📘 পরীক্ষা-কেন্দ্রিক পড়া"}</span>
@@ -622,7 +659,7 @@ function pClass(c){const bs=BOOKS.map((b,i)=>[b,i]).filter(([b])=>b.class===c);i
  <p class="secsub">${bn(bs.length)} বই • ${bn(bs.reduce((a,[b])=>a+b.lessons,0))} পাঠ • ${bn(bs.reduce((a,[b])=>a+b.mcq,0))} MCQ</p></div>
  <div class="chips"><span class="clab">বিষয়:</span>${subs.map(s=>`<a class="chip" href="#/subject/${c}/${encodeURIComponent(s)}"><span class="dot" style="background:${subjStyle({subject:s,book:s}).dot}"></span>${esc(s)}</a>`).join("")}</div>
  <h2 class="sec">সব বই</h2><div class="shelfgrid">${bs.map(([b,i])=>bookCard(b,i)).join("")}</div>`}
-function pSubject(c,s){const bs=BOOKS.map((b,i)=>[b,i]).filter(([b])=>b.class===c&&b.subject===s);
+function pSubject(c,s){const bs=sortBooks(BOOKS.map((b,i)=>[b,i]).filter(([b])=>b.class===c&&dispSubject(b)===s));
  return `${crumb([["হোম","#/"],["শ্রেণি "+clabel(c),"#/class/"+c],[s]])}
  <div class="pagehead"><h1>${esc(s)} <span class="m">— শ্রেণি ${clabel(c)}</span></h1></div>
  <div class="shelfgrid">${bs.map(([b,i])=>bookCard(b,i)).join("")||"<p>বই নেই</p>"}</div>`}
@@ -630,11 +667,11 @@ function pBook(i){const b=BOOKS[i];if(!b)return p404();const p=progress();const 
  return `${crumb([["হোম","#/"],["বইয়ের তাক","#/library"],["শ্রেণি "+clabel(b.class),"#/class/"+b.class],[b.book]])}
  <div class="card" style="display:flex;gap:24px;flex-wrap:wrap;align-items:center;padding:26px">
   <div style="width:190px;flex:none"><div class="cover" style="background:linear-gradient(150deg,${st.c},${st.c2});min-height:230px">
-   <span class="cbadge">👤 Class ${esc(b.class)}</span><div class="cdeco">${st.deco}</div>
-   <div class="ctitle">${esc(b.book)}</div><div class="csub">${esc(b.subject||"")}</div>
-   <div class="cfoot">শ্রেণি ${clabel(b.class)} • ${esc(b.version)}</div></div></div>
+   <span class="cbadge">👤 Class ${esc(b.class)}</span><span class="cver">${verShort(b)}</span><div class="cdeco">${st.deco}</div>
+   <div class="ctitle">${esc(b.book)}</div><div class="csub">${esc(dispSubject(b))}</div>
+   <div class="cfoot">শ্রেণি ${clabel(b.class)} • ${esc(dispVersion(b))}</div></div></div>
   <div style="flex:1;min-width:260px"><h1 style="margin:4px 0 8px;font-size:clamp(28px,4vw,42px)">${esc(b.book)}</h1>
-  <p><span class="tag">শ্রেণি ${clabel(b.class)}</span><span class="tag gold">${esc(b.version)}</span><span class="tag maroon">${esc(b.subject||"")}</span></p>
+  <p><span class="tag">শ্রেণি ${clabel(b.class)}</span><span class="tag gold">${esc(dispVersion(b))} (${verShort(b)})</span><span class="tag maroon">${esc(dispSubject(b))}</span></p>
   <p class="mut" style="font-size:17px">${bn(b.chapters_count)} অধ্যায় • ${bn(b.lessons)} পাঠ • ${bn(b.mcq)} MCQ</p>
   ${done?`<div class="bar" style="max-width:420px"><i style="width:${Math.min(100,Math.round(done/b.lessons*100))}%"></i></div>
   <p><b style="color:var(--teal)">পড়া হয়েছে ${bn(Math.min(100,Math.round(done/b.lessons*100)))}%</b> <span class="mut">(${bn(done)}/${bn(b.lessons)} পাঠ শেষ)</span></p>`:""}
@@ -642,6 +679,7 @@ function pBook(i){const b=BOOKS[i];if(!b)return p404();const p=progress();const 
   <a class="btn ghost" href="#/mcq?class=${b.class}">MCQ টেস্ট</a></p></div></div>
  <h2 class="sec">অধ্যায়সমূহ</h2>
  <div class="grid">${b.chapters.map((c,ci)=>{const d=Object.keys(p).filter(k=>k.startsWith(i+"/"+ci+"/")).length;
+  if(!c.file)return `<div class="card chapcard"><span class="tag gold">অধ্যায় ${bn(c.number)}</span><h3>${esc(c.title)}</h3><p class="mut">এই অংশটি শীঘ্রই আসছে।</p></div>`;
   return `<div class="card chapcard"><span class="tag">অধ্যায় ${bn(c.number)}</span>
   <h3><a href="#/chapter/${i}/${ci}">${esc(c.title)}</a></h3>
   <p class="mut">${bn(c.lessons)} পাঠ • ${bn(c.mcq)} MCQ ${d?"• ✅ "+bn(d)+" পাঠ শেষ":""}</p>
