@@ -405,7 +405,7 @@ footer a{color:#d8c9ae}
 <div class="topbar"><div class="wrap"><span>🎓 প্রথম থেকে দ্বাদশ শ্রেণির পাঠ্যবই · সম্পূর্ণ বাংলায় · বিনামূল্যে</span><span><b>১৭,১৫৮টি</b> পাঠ</span><span>·</span><span><b>৪৭,১৪৫টি</b> MCQ</span></div></div>
 <header><div class="wrap nav">
 <a class="logo" href="#top" aria-label="Megamind Educare — হোমে ফিরুন"><span class="logoMark"><img src="assets/megamind-logo.png" alt="Megamind Educare লোগো" width="54" height="54"></span><span><b>Megamind</b><small>Educare</small></span></a>
-<nav aria-label="প্রধান মেনু"><a href="#top">হোম</a><a href="#shelf">বইয়ের তাক</a><a href="#teachers">Teacher Panel</a><a href="#dashboard">আমার ড্যাশবোর্ড</a><a href="#parents">অভিভাবক ও শিক্ষক</a><a href="#notice">নোটিশ ও ভর্তি</a><a href="#contact">যোগাযোগ</a></nav>
+<nav aria-label="প্রধান মেনু"><a href="#top">হোম</a><a href="#shelf">বইয়ের তাক</a><a href="#vocabulary" onclick="vbOpen(curClass);return false">Vocabulary</a><a href="#teachers">Teacher Panel</a><a href="#dashboard">আমার ড্যাশবোর্ড</a><a href="#parents">অভিভাবক ও শিক্ষক</a><a href="#notice">নোটিশ ও ভর্তি</a><a href="#contact">যোগাযোগ</a></nav>
 <a class="btn btnP" href="#shelf">পড়া শুরু করো</a>
 </div></header>
 <div id="homeView">
@@ -415,7 +415,7 @@ footer a{color:#d8c9ae}
 <span class="heroKicker">প্রথম থেকে দ্বাদশ শ্রেণি · সম্পূর্ণ বাংলায়</span>
 <h1>পাঠ্যবই এবার <em>ডিজিটালে</em> পড়ো, বুঝো, পরীক্ষা দাও</h1>
 <p class="sub">Megamind Educare-এ প্রতিটি বই সাজানো অধ্যায়, পাঠ, অনুশীলনী আর MCQ পরীক্ষা দিয়ে। ধাপে ধাপে, সহজ বাংলায় — Class 1–12-এর সব ৩০৮ বই — বাংলা মাধ্যম ও English Version — এখনই পড়া যাচ্ছে: ১৭,১৫৮ পাঠ আর ৪৭,১৪৫ MCQ।</p>
-<div class="heroBtns"><a class="btn heroCta" href="#shelf">বইয়ের তাক খুলে দেখো</a> <button class="btn heroCta" type="button" onclick="abOpen()">সব ৩০৮ বই পড়ো</button></div>
+<div class="heroBtns"><a class="btn heroCta" href="#shelf">বইয়ের তাক খুলে দেখো</a> <button class="btn heroCta" type="button" onclick="abOpen()">সব ৩০৮ বই পড়ো</button> <button class="btn heroCta" type="button" onclick="vbOpen(curClass)">🔤 English Vocabulary</button></div>
 <div class="heroStats"><span><b>১২</b>টি শ্রেণি</span><span><b>১৭,১৫৮</b>টি পাঠ</span><span><b>৪৭,১৪৫</b>টি MCQ</span></div>
 </div>
 <div class="shelfArt" aria-hidden="true"><span class="floatIc fi1">🔬</span><span class="floatIc fi2">🧊</span><span class="floatIc fi3">▶️</span><span class="floatIc fi4">✅</span>
@@ -459,6 +459,12 @@ footer a{color:#d8c9ae}
 <div><b class="num2">৩</b><span>MCQ পরীক্ষা দিয়ে ফলাফল দেখো, ড্যাশবোর্ডে অগ্রগতি মাপো</span></div>
 </div>
 </div></section>
+
+<section id="vocabulary" style="padding-top:0"><div class="wrap"><div class="vocabBand">
+<span>🔤 ENGLISH VOCABULARY</span><h2>শব্দভাণ্ডার — প্রতি শ্রেণির নিজের শব্দ</h2>
+<p>প্রথম থেকে দ্বাদশ শ্রেণি পর্যন্ত মোট ১,৩৫০টি English শব্দ — বাংলা অর্থ, উচ্চারণ আর উদাহরণসহ। ছোটদের ছবি (emoji) দিয়ে সহজ শব্দ, বড়দের পরীক্ষা ও ভর্তির গুরুত্বপূর্ণ শব্দ। Search, category, flashcard আর quiz-ও আছে। নিজের শ্রেণিতে চাপ দাও:</p>
+<div class="vocabCls"><button type="button" onclick="vbOpen(1)">প্রথম শ্রেণি</button><button type="button" onclick="vbOpen(2)">দ্বিতীয় শ্রেণি</button><button type="button" onclick="vbOpen(3)">তৃতীয় শ্রেণি</button><button type="button" onclick="vbOpen(4)">চতুর্থ শ্রেণি</button><button type="button" onclick="vbOpen(5)">পঞ্চম শ্রেণি</button><button type="button" onclick="vbOpen(6)">ষষ্ঠ শ্রেণি</button><button type="button" onclick="vbOpen(7)">সপ্তম শ্রেণি</button><button type="button" onclick="vbOpen(8)">অষ্টম শ্রেণি</button><button type="button" onclick="vbOpen(9)">নবম শ্রেণি</button><button type="button" onclick="vbOpen(10)">দশম শ্রেণি</button><button type="button" onclick="vbOpen(11)">একাদশ শ্রেণি</button><button type="button" onclick="vbOpen(12)">দ্বাদশ শ্রেণি</button></div>
+</div></div></section>
 
 <section id="teacherBand" style="padding-top:0"><div class="wrap">
 <div class="tpHomeBand"><img class="tpBandLogo" src="assets/megamind-logo.png" alt="Megamind Educare লোগো" width="96" height="96" loading="lazy"><div><span class="kicker" style="color:var(--gold)">Teacher Panel</span>
@@ -6055,6 +6061,198 @@ scan();
 #abReader table{display:block;overflow-x:auto;max-width:100%}
 @media(max-width:640px){.tpRestRow{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 </style>
+<!-- English Vocabulary 2026-12-28 -->
+<style>
+#vocabView{display:none;position:fixed;inset:0;z-index:9998;overflow-y:auto;-webkit-overflow-scrolling:touch;background:#fdf8ee;padding:16px 12px 100px}
+#vocabView .vbWrap{max-width:980px;margin:auto}
+.vbHead{background:linear-gradient(135deg,#4c1d95,#9d2449);color:#fff;border-radius:20px;padding:24px 22px;margin-bottom:16px}
+.vbHead h2{margin:4px 0 6px;font-size:clamp(26px,5vw,38px)}
+.vbHead p{margin:0;opacity:.94;font-size:16.5px;line-height:1.55}
+.vbBar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;align-items:center}
+.vbBtn{background:#7a1f4d;color:#fff;border:0;border-radius:10px;padding:10px 16px;font-size:16px;font-weight:700;cursor:pointer}
+.vbBtn.alt{background:#fff;color:#4c1d95;border:2px solid #d9cbf5}
+.vbChip{border:2px solid #d9cbf5;background:#fff;color:#3b1166;border-radius:999px;padding:8px 15px;font-weight:700;font-size:15px;cursor:pointer;min-height:40px}
+.vbChip.on{background:linear-gradient(120deg,#7c3aed,#9d2449);color:#fff;border-color:transparent}
+.vbSearch{flex:1;min-width:210px;display:flex;align-items:center;gap:8px;background:#fff;border:2px solid #d9cbf5;border-radius:12px;padding:4px 12px}
+.vbSearch input{border:0;outline:0;font-size:16.5px;padding:9px 0;width:100%;background:transparent;font-family:inherit}
+.vbGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin:14px 0}
+.vbCard{background:#fff;border:1px solid #ead9c2;border-radius:16px;padding:16px;box-shadow:0 4px 14px rgba(76,29,149,.06)}
+.vbCard .vbEmoji{font-size:34px;line-height:1}
+.vbCard h3{margin:8px 0 2px;font-size:25px;color:#2a0a4a}
+.vbCard .vbPron{color:#7a1f4d;font-weight:700;font-size:15.5px}
+.vbCard .vbMean{font-size:19px;font-weight:800;color:#14532d;margin:6px 0}
+.vbCard .vbEx{font-size:15.5px;line-height:1.55;color:#333}
+.vbCard .vbExBn{font-size:15px;line-height:1.55;color:#665}
+.vbTag{display:inline-block;background:#f3e8ff;color:#5b21b6;border-radius:999px;padding:3px 11px;font-size:13.5px;font-weight:700;margin-top:9px}
+.vbSay{float:right;background:#f3e8ff;border:0;border-radius:50%;width:42px;height:42px;font-size:19px;cursor:pointer}
+.vbCount{font-weight:800;color:#4c1d95;font-size:17px}
+.vbFlash{background:linear-gradient(150deg,#4c1d95,#9d2449);color:#fff;border-radius:22px;padding:38px 22px;text-align:center;margin:16px 0;cursor:pointer;min-height:250px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.vbFlash .vbEmoji{font-size:56px}
+.vbFlash h3{font-size:clamp(34px,7vw,52px);margin:0}
+.vbFlash .vbMean{font-size:27px;font-weight:800;color:#fde68a}
+.vbFlash p{margin:0;font-size:16.5px;opacity:.95;line-height:1.6}
+.vbQuiz{background:#fff;border:1px solid #ead9c2;border-radius:18px;padding:22px;margin:16px 0}
+.vbQuiz h3{font-size:30px;margin:6px 0;color:#2a0a4a}
+.vbOpt{display:block;width:100%;text-align:left;background:#fdf8ee;border:2px solid #ead9c2;border-radius:12px;padding:13px 16px;font-size:17.5px;font-weight:700;margin:9px 0;cursor:pointer;font-family:inherit}
+.vbOpt.right{background:#dcfce7;border-color:#16a34a;color:#14532d}
+.vbOpt.wrong{background:#fee2e2;border-color:#dc2626;color:#7f1d1d}
+.vbScore{font-size:20px;font-weight:800;color:#4c1d95}
+.vocabBand{background:linear-gradient(135deg,#4c1d95,#9d2449);border-radius:22px;padding:26px 24px;color:#fff;margin:8px 0}
+.vocabBand h2{margin:6px 0 8px;font-size:clamp(25px,4.5vw,36px)}
+.vocabBand p{margin:0 0 16px;font-size:16.5px;line-height:1.6;opacity:.95}
+.vocabCls{display:flex;gap:8px;flex-wrap:wrap}
+.vocabCls button{background:#ffffff22;color:#fff;border:2px solid #ffffff66;border-radius:999px;padding:9px 16px;font-weight:800;font-size:15.5px;cursor:pointer;font-family:inherit}
+.vocabCls button:hover{background:#fff;color:#4c1d95}
+</style>
+<div id="vocabView" role="dialog" aria-label="English Vocabulary"><div class="vbWrap">
+<div class="vbBar"><button class="vbBtn alt" onclick="vbClose()">← হোমে ফিরুন</button></div>
+<div class="vbHead"><span>🔤 MEGAMIND EDUCARE · ENGLISH VOCABULARY</span><h2>English Vocabulary — শব্দভাণ্ডার</h2><p>প্রথম থেকে দ্বাদশ শ্রেণি পর্যন্ত প্রতি শ্রেণির নিজের শব্দের তালিকা — বাংলা অর্থ, উচ্চারণ আর উদাহরণসহ। শব্দ খুঁজো, category বেছে পড়ো, flashcard উল্টে মুখস্থ করো, quiz দিয়ে নিজেকে যাচাই করো।</p></div>
+<div class="vbBar" id="vbClassBar" aria-label="শ্রেণি বেছে নাও"></div>
+<div class="vbBar">
+<button class="vbChip on" id="vbModeList" onclick="vbMode('list')">📖 শব্দের তালিকা</button>
+<button class="vbChip" id="vbModeFlash" onclick="vbMode('flash')">🃏 Flashcard</button>
+<button class="vbChip" id="vbModeQuiz" onclick="vbMode('quiz')">❓ Quiz</button>
+<label class="vbSearch">🔎<input id="vbSearch" type="search" placeholder="শব্দ খুঁজো… যেমন: apple বা আপেল"></label>
+</div>
+<div class="vbBar" id="vbCatBar" aria-label="Category বেছে নাও"></div>
+<p class="vbCount" id="vbCount"></p>
+<div id="vbBody"></div>
+</div></div>
+<script>
+(function(){
+var VB=null,vbClass=1,vbCat="all",vbModeCur="list",vbFlashIdx=0,vbFlashShow=false,vbQuiz=null;
+var BN2="০১২৩৪৫৬৭৮৯";
+function vbBn(n){return String(n).replace(/\d/g,function(d){return BN2[d]})}
+var CLS=["","প্রথম","দ্বিতীয়","তৃতীয়","চতুর্থ","পঞ্চম","ষষ্ঠ","সপ্তম","অষ্টম","নবম","দশম","একাদশ","দ্বাদশ"];
+function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function words(){return (VB&&VB[String(vbClass)])||[]}
+function filtered(){
+ var q=(document.getElementById("vbSearch").value||"").trim().toLowerCase();
+ return words().filter(function(w){
+  if(vbCat!=="all"&&w[5]!==vbCat)return false;
+  if(!q)return true;
+  return w[0].toLowerCase().indexOf(q)>-1||w[1].indexOf(q)>-1||w[2].indexOf(q)>-1||w[5].indexOf(q)>-1;
+ });
+}
+function renderClassBar(){
+ var h="";
+ for(var c=1;c<=12;c++)h+='<button class="vbChip'+(c===vbClass?" on":"")+'" onclick="vbPickClass('+c+')">'+CLS[c]+' শ্রেণি</button>';
+ document.getElementById("vbClassBar").innerHTML=h;
+}
+function renderCatBar(){
+ var seen=[],cats=[];
+ words().forEach(function(w){if(seen.indexOf(w[5])<0){seen.push(w[5]);cats.push(w[5])}});
+ var h='<button class="vbChip'+(vbCat==="all"?" on":"")+'" onclick="vbPickCat(\'all\')">সব category</button>';
+ cats.forEach(function(c){h+='<button class="vbChip'+(vbCat===c?" on":"")+'" onclick="vbPickCat(this.dataset.c)" data-c="'+esc(c)+'">'+esc(c)+'</button>'});
+ document.getElementById("vbCatBar").innerHTML=h;
+}
+function card(w){
+ return '<div class="vbCard"><button class="vbSay" title="উচ্চারণ শুনো" onclick="vbSay(this.dataset.w)" data-w="'+esc(w[0])+'">🔊</button>'+
+ '<div class="vbEmoji">'+esc(w[6]||"🔤")+'</div><h3>'+esc(w[0])+'</h3>'+
+ '<div class="vbPron">উচ্চারণ: '+esc(w[2])+'</div><div class="vbMean">'+esc(w[1])+'</div>'+
+ '<div class="vbEx">'+esc(w[3])+'</div><div class="vbExBn">'+esc(w[4])+'</div>'+
+ '<span class="vbTag">'+esc(w[5])+'</span></div>';
+}
+function render(){
+ renderClassBar();renderCatBar();
+ ["List","Flash","Quiz"].forEach(function(m){
+  document.getElementById("vbMode"+m).classList.toggle("on",vbModeCur===m.toLowerCase());
+ });
+ var list=filtered(),body=document.getElementById("vbBody");
+ document.getElementById("vbCount").textContent=CLS[vbClass]+" শ্রেণি — মোট "+vbBn(words().length)+"টি শব্দ"+(list.length!==words().length?" · এখন দেখাচ্ছে "+vbBn(list.length)+"টি":"");
+ if(vbModeCur==="list"){
+  body.innerHTML=list.length?'<div class="vbGrid">'+list.map(card).join("")+'</div>':'<p style="font-size:17px;font-weight:700">এই খোঁজে কোনো শব্দ পাওয়া গেল না — অন্য শব্দ লিখে দেখো।</p>';
+ }else if(vbModeCur==="flash"){
+  if(!list.length){body.innerHTML='<p style="font-size:17px;font-weight:700">কোনো শব্দ নেই।</p>';return}
+  if(vbFlashIdx>=list.length)vbFlashIdx=0;
+  var w=list[vbFlashIdx];
+  body.innerHTML='<div class="vbFlash" onclick="vbFlip()"><div class="vbEmoji">'+esc(w[6]||"🔤")+'</div><h3>'+esc(w[0])+'</h3><p>উচ্চারণ: '+esc(w[2])+'</p>'+
+   (vbFlashShow?'<div class="vbMean">'+esc(w[1])+'</div><p>'+esc(w[3])+'<br>'+esc(w[4])+'</p>':'<p>অর্থ দেখতে কার্ডে চাপ দাও 👆</p>')+'</div>'+
+   '<div class="vbBar"><button class="vbBtn alt" onclick="vbFlashMove(-1)">← আগের শব্দ</button>'+
+   '<span class="vbCount">'+vbBn(vbFlashIdx+1)+' / '+vbBn(list.length)+'</span>'+
+   '<button class="vbBtn" onclick="vbFlashMove(1)">পরের শব্দ →</button>'+
+   '<button class="vbBtn alt" onclick="vbSay(this.dataset.w)" data-w="'+esc(w[0])+'">🔊 উচ্চারণ শুনো</button></div>';
+ }else{
+  if(!vbQuiz||vbQuiz.cls!==vbClass)vbNewQuiz();
+  var q=vbQuiz;
+  if(q.done){
+   body.innerHTML='<div class="vbQuiz"><p class="vbScore">🎉 Quiz শেষ! তোমার score: '+vbBn(q.score)+' / '+vbBn(q.qs.length)+'</p>'+
+    '<p style="font-size:16.5px">'+(q.score===q.qs.length?"সব ঠিক — অসাধারণ!":q.score>=q.qs.length*0.7?"খুব ভালো হয়েছে!":"আরেকবার শব্দগুলো পড়ে আবার চেষ্টা করো।")+'</p>'+
+    '<button class="vbBtn" onclick="vbNewQuiz();vbRender()">আবার Quiz দাও</button></div>';
+   return;
+  }
+  var cur=q.qs[q.i];
+  body.innerHTML='<div class="vbQuiz"><span class="vbTag">প্রশ্ন '+vbBn(q.i+1)+' / '+vbBn(q.qs.length)+' · score '+vbBn(q.score)+'</span>'+
+   '<h3>'+esc(cur.w[6]||"🔤")+' '+esc(cur.w[0])+'</h3><p style="font-size:16.5px;margin:0 0 8px">উচ্চারণ: '+esc(cur.w[2])+' — এই শব্দের বাংলা অর্থ কোনটি?</p>'+
+   cur.opts.map(function(o,oi){
+    var cls="vbOpt";
+    if(q.answered){if(o===cur.w[1])cls+=" right";else if(oi===q.picked)cls+=" wrong"}
+    return '<button class="'+cls+'" onclick="vbAnswer('+oi+')">'+esc(o)+'</button>';
+   }).join("")+
+   (q.answered?'<p style="font-size:16px;line-height:1.6"><b>'+esc(cur.w[0])+'</b> = '+esc(cur.w[1])+'<br>'+esc(cur.w[3])+'<br>'+esc(cur.w[4])+'</p><button class="vbBtn" onclick="vbNextQ()">'+(q.i+1>=q.qs.length?"ফলাফল দেখো":"পরের প্রশ্ন →")+'</button>':"")+
+   '</div>';
+ }
+}
+window.vbRender=render;
+window.vbPickClass=function(c){vbClass=c;vbCat="all";vbFlashIdx=0;vbFlashShow=false;vbQuiz=null;render();document.getElementById("vocabView").scrollTop=0};
+window.vbPickCat=function(c){vbCat=c;vbFlashIdx=0;vbFlashShow=false;render()};
+window.vbMode=function(m){vbModeCur=m;vbFlashShow=false;if(m==="quiz")vbQuiz=null;render()};
+window.vbFlip=function(){vbFlashShow=!vbFlashShow;render()};
+window.vbFlashMove=function(d){var n=filtered().length;if(!n)return;vbFlashIdx=(vbFlashIdx+d+n)%n;vbFlashShow=false;render()};
+window.vbSay=function(w){try{var u=new SpeechSynthesisUtterance(w);u.lang="en-US";u.rate=0.85;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
+window.vbNewQuiz=function(){
+ var pool=words().slice(),qs=[],used={};
+ function rnd(a){return a[Math.floor(Math.random()*a.length)]}
+ var tries=0;
+ while(qs.length<Math.min(10,pool.length)&&tries<500){
+  tries++;
+  var w=rnd(pool);
+  if(used[w[0]])continue;used[w[0]]=1;
+  var opts=[w[1]],guard=0;
+  while(opts.length<4&&guard<200){guard++;var o=rnd(pool)[1];if(opts.indexOf(o)<0)opts.push(o)}
+  opts.sort(function(){return Math.random()-0.5});
+  qs.push({w:w,opts:opts});
+ }
+ vbQuiz={cls:vbClass,qs:qs,i:0,score:0,answered:false,picked:-1,done:false};
+};
+window.vbAnswer=function(oi){
+ var q=vbQuiz;if(!q||q.answered)return;
+ q.answered=true;q.picked=oi;
+ if(q.qs[q.i].opts[oi]===q.qs[q.i].w[1])q.score++;
+ render();
+};
+window.vbNextQ=function(){
+ var q=vbQuiz;if(!q)return;
+ q.i++;q.answered=false;q.picked=-1;
+ if(q.i>=q.qs.length)q.done=true;
+ render();
+};
+function load(cb){
+ if(VB){cb();return}
+ fetch("assets/vocabulary-data.json").then(function(r){return r.json()}).then(function(d){VB=d;cb()})
+ .catch(function(){document.getElementById("vbBody").innerHTML='<p style="font-size:17px;font-weight:700">শব্দের তালিকা load হয়নি — internet চালু করে আবার চেষ্টা করো।</p>'});
+}
+window.vbOpen=function(c){
+ if(c)vbClass=c;
+ vbCat="all";vbModeCur="list";vbFlashIdx=0;vbQuiz=null;
+ var v=document.getElementById("vocabView");
+ v.style.display="block";v.scrollTop=0;document.body.style.overflow="hidden";
+ try{history.pushState({view:"vocab",cls:vbClass},"")}catch(e){}
+ document.getElementById("vbBody").innerHTML='<p style="font-size:17px;font-weight:700">শব্দ load হচ্ছে…</p>';
+ load(render);
+};
+window.vbClose=function(){
+ document.getElementById("vocabView").style.display="none";
+ document.body.style.overflow="";
+};
+document.getElementById("vbSearch").addEventListener("input",function(){vbFlashIdx=0;vbFlashShow=false;if(VB)render()});
+window.addEventListener("popstate",function(){
+ var v=document.getElementById("vocabView");
+ if(v&&v.style.display==="block"){v.style.display="none";document.body.style.overflow=""}
+});
+})();
+</script>
+
 <script>
 if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
 </script>
