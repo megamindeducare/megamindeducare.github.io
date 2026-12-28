@@ -1,63 +1,286 @@
 <!DOCTYPE html>
 <html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Megamind Educare — বাংলায় ডিজিটাল পাঠ্যবই</title>
+<title>Megamind Educare — শেখা হোক আনন্দময় | শ্রেণি ১–১২ ডিজিটাল পাঠ্যবই</title>
 <meta name="description" content="শ্রেণি ১–১২, ৩০৮ বই, ১৭,১৫৮ পাঠ, ৪৭,১৪৫ MCQ — Megamind Educare, Joramtol, Kumira, Sitakunda">
-<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b5a54"><link rel="icon" href="assets/megamind-logo.png">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b6b5e"><link rel="icon" href="assets/megamind-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#fff7e8;--teal:#0b5a54;--teal2:#0e7a6e;--maroon:#7f1d2d;--gold:#e9a820;--ink:#20242e;--mut:#5c6470;--card:#fff;--line:#f0e2c8;--r:16px}
-*{box-sizing:border-box}body{margin:0;font-family:'Hind Siliguri',system-ui,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:76px}
+<style>:root{--bg:#fff9ec;--bg2:#fff3da;--teal:#0b6b5e;--teal2:#0e8574;--teald:#084f45;--maroon:#8a1538;--maroon2:#a91c46;--gold:#f2a104;--ink:#20242e;--mut:#5c6470;--card:#fff;--line:#f0e2c8;--r:18px;--shadow:0 4px 18px rgba(120,80,10,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Hind Siliguri',system-ui,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:0}
 a{color:var(--teal);text-decoration:none}img{max-width:100%}
-header{position:sticky;top:0;z-index:50;background:rgba(255,247,232,.96);border-bottom:2px solid var(--line);backdrop-filter:blur(6px)}
-.hwrap{max-width:1180px;margin:auto;display:flex;gap:12px;align-items:center;padding:10px 14px;flex-wrap:wrap}
-.logo{font-weight:700;font-size:22px;color:var(--maroon)}.logo span{color:var(--teal)}.logo small{display:block;font-size:11px;color:var(--mut);font-weight:500}
-nav.main{display:flex;gap:4px;flex-wrap:wrap}nav.main a{padding:7px 11px;border-radius:99px;color:var(--ink);font-weight:600;font-size:15px}nav.main a:hover,nav.main a.on{background:var(--teal);color:#fff}
-.search{margin-left:auto;display:flex;gap:6px}.search input{padding:9px 13px;border:2px solid var(--line);border-radius:99px;font-family:inherit;min-width:170px;background:#fff}
-.btn{display:inline-block;background:var(--teal);color:#fff;border:0;padding:10px 18px;border-radius:99px;font-family:inherit;font-weight:700;cursor:pointer;font-size:15px}
-.btn.gold{background:var(--gold);color:#3a2403}.btn.maroon{background:var(--maroon)}.btn.ghost{background:#fff;color:var(--teal);border:2px solid var(--teal)}.btn.sm{padding:6px 13px;font-size:14px}
-.wrap{max-width:1180px;margin:auto;padding:18px 14px 40px}
-.hero{background:linear-gradient(135deg,var(--teal),#083f3a 60%,var(--maroon));color:#fff;border-radius:24px;padding:38px 26px;position:relative;overflow:hidden}
-.hero h1{font-size:clamp(28px,5vw,46px);margin:0 0 8px;line-height:1.25}.hero p{opacity:.92;max-width:640px;font-size:17px}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:16px 0}
-.stat{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:16px;text-align:center}.stat b{font-size:28px;color:var(--maroon);display:block}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
-.card{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:0 2px 10px rgba(90,60,0,.05)}
-.card h3{margin:4px 0 6px}.mut{color:var(--mut)}.tag{display:inline-block;background:#e6f3f1;color:var(--teal);border-radius:99px;padding:2px 10px;font-size:13px;font-weight:600;margin:2px}
-.classcard{color:#fff;border:0;cursor:pointer;text-align:left;font-family:inherit;width:100%}.classcard b{font-size:30px;display:block}.classcard span{opacity:.92}
-h2.sec{font-size:26px;color:var(--maroon);margin:30px 0 12px}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.filters select,.filters input,.field input,.field select,.field textarea{padding:10px 13px;border:2px solid var(--line);border-radius:12px;font-family:inherit;background:#fff;font-size:15px}
-.field{margin:12px 0}.field label{display:block;font-weight:600;margin-bottom:5px}.field input,.field select,.field textarea{width:100%}
-.formcard{max-width:480px;margin:20px auto}
-.crumb{color:var(--mut);font-size:14px;margin-bottom:10px}.crumb a{font-weight:600}
-.lesson{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:24px;line-height:1.85;font-size:17px}
-.lesson h1,.lesson h2{color:var(--maroon)}.lesson h3{color:var(--teal)}.lesson table{border-collapse:collapse;width:100%;overflow-x:auto;display:block}
-.lesson td,.lesson th{border:1px solid var(--line);padding:7px 10px}.lesson blockquote{background:#fff7e8;border-left:5px solid var(--gold);margin:12px 0;padding:10px 16px;border-radius:8px}
-.q{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:18px;margin:12px 0}
-.opt{display:block;width:100%;text-align:left;background:#fff7e8;border:2px solid var(--line);border-radius:12px;padding:11px 14px;margin:7px 0;font-family:inherit;font-size:16px;cursor:pointer}
-.opt.right{background:#dff5e6;border-color:#2e9e5b}.opt.wrong{background:#fde3e3;border-color:#d64545}.exp{background:#eef7f5;border-radius:10px;padding:10px 14px;margin-top:8px}
-.bar{height:12px;background:#f0e2c8;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--teal2),var(--gold))}
-.bottomnav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:2px solid var(--line);display:flex;z-index:60}
-.bottomnav a{flex:1;text-align:center;padding:9px 2px;font-size:12.5px;color:var(--mut);font-weight:600}.bottomnav a b{display:block;font-size:20px}.bottomnav a.on{color:var(--teal)}
-footer{background:#083f3a;color:#d8ece9;padding:34px 14px;margin-top:30px}footer a{color:var(--gold)}
-.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.tcard{text-align:center}.avatar{position:relative;width:110px;height:110px;border-radius:50%;margin:auto;background:linear-gradient(135deg,var(--teal),var(--gold));color:#fff;font-size:38px;font-weight:700;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.avatar img{width:100%;height:100%;object-fit:cover}
-.notice{background:#fff3d6;border:2px solid var(--gold);border-radius:12px;padding:12px 16px;margin:12px 0}
-table.tbl{width:100%;border-collapse:collapse;background:#fff}table.tbl td,table.tbl th{border:1px solid var(--line);padding:9px;text-align:left}
-.kid .classcard{border-radius:24px}.senior .card{border-color:#dfe5ea}
-@media(max-width:700px){nav.main{display:none}.search{margin-left:0;width:100%}.search input{flex:1}.tgrid{grid-template-columns:1fr 1fr}.lesson{padding:16px}}
-</style></head><body>
+h1{line-height:1.3}.mut{color:var(--mut)}
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(255,249,236,.97);border-bottom:2px solid var(--line);backdrop-filter:blur(6px)}
+.hwrap{max-width:1240px;margin:auto;display:flex;gap:14px;align-items:center;padding:9px 16px}
+.logo{display:flex;align-items:center;gap:9px;flex:none}
+.logo .lt{line-height:1.05}.logo .lt b{font-size:21px;color:var(--teal);display:block}.logo .lt b span{color:var(--maroon)}
+.logo .lt small{font-size:10.5px;color:var(--mut);font-weight:600}
+.hsearch{flex:1;max-width:430px;display:flex;background:#fff;border:2px solid var(--line);border-radius:99px;padding:3px;align-items:center}
+.hsearch input{flex:1;border:0;outline:0;padding:7px 12px;font-family:inherit;font-size:14.5px;background:transparent;min-width:0}
+.hsearch button{background:var(--teal);color:#fff;border:0;border-radius:99px;padding:8px 18px;font-family:inherit;font-weight:700;cursor:pointer}
+nav.main{display:flex;gap:2px;align-items:center;margin-left:auto}
+nav.main a{padding:8px 10px;border-radius:99px;color:var(--ink);font-weight:600;font-size:15px;white-space:nowrap}
+nav.main a:hover{color:var(--teal)}nav.main a.on{color:var(--maroon);box-shadow:inset 0 -3px 0 var(--gold);border-radius:0}
+.hbtns{display:flex;gap:8px;align-items:center;flex:none}
+.btn{display:inline-flex;align-items:center;gap:7px;justify-content:center;background:var(--teal);color:#fff;border:0;padding:11px 22px;border-radius:99px;font-family:inherit;font-weight:700;cursor:pointer;font-size:15.5px;box-shadow:0 3px 10px rgba(11,107,94,.25)}
+.btn:hover{filter:brightness(1.07)}
+.btn.gold{background:var(--gold);color:#3a2403;box-shadow:0 3px 10px rgba(242,161,4,.35)}
+.btn.maroon{background:linear-gradient(135deg,var(--maroon2),var(--maroon));box-shadow:0 3px 12px rgba(138,21,56,.35)}
+.btn.ghost{background:#fff;color:var(--teal);border:2px solid #bfe0da;box-shadow:none}
+.btn.ghostm{background:#fff;color:var(--maroon);border:2px solid #f0c9d4;box-shadow:none}
+.btn.sm{padding:7px 15px;font-size:14px}
+.wrap{max-width:1240px;margin:auto;padding:20px 16px 46px}
+/* ---------- hero ---------- */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center;padding:26px 6px 8px;position:relative}
+.badge{display:inline-flex;gap:7px;align-items:center;background:#fff;border:2px solid var(--line);color:#8a6d1f;font-weight:700;border-radius:99px;padding:6px 16px;font-size:14.5px;box-shadow:var(--shadow)}
+.hero h1{font-size:clamp(42px,6vw,72px);margin:16px 0 6px;line-height:1.12;font-weight:700}
+.hero h1 .t1{color:var(--teald);display:block}
+.hero h1 .t2{color:var(--maroon);display:block;position:relative;width:fit-content}
+.hero h1 .t2 svg{position:absolute;left:0;right:0;bottom:-8px;width:100%;height:14px}
+.hero p.sub{font-size:18px;color:#3d4450;max-width:560px;line-height:1.65;margin:18px 0 22px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .cta .btn{padding:14px 28px;font-size:17px}
+.trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:26px;color:#3d4450;font-weight:600;font-size:14.5px}
+.trust span{display:inline-flex;gap:7px;align-items:center}
+.heroart{position:relative}
+.heroart .arch{background:linear-gradient(160deg,#e7f4ef,#fdf3d8);border-radius:46% 46% 26px 26px/38% 38% 26px 26px;padding:18px 10px 0;overflow:hidden}
+.fcard{position:absolute;background:#fff;border-radius:16px;box-shadow:0 10px 28px rgba(90,60,0,.16);padding:12px 16px;display:flex;gap:11px;align-items:center;z-index:3}
+.fcard b{display:block;font-size:15.5px;line-height:1.25}.fcard small{color:var(--mut);font-weight:600}
+.fcard .fic{width:44px;height:44px;border-radius:13px;display:flex;align-items:center;justify-content:center;font-size:23px;flex:none}
+.fc1{top:16px;left:-14px}.fc2{top:34px;right:-8px}.fc3{bottom:26px;right:2px;min-width:230px}
+.fc3 .bar{flex:1}
+/* ---------- sections / cards ---------- */
+h2.sec{font-size:clamp(25px,3.4vw,34px);color:var(--ink);margin:38px 0 4px;font-weight:700}
+h2.sec .hl{color:var(--maroon)}
+.secsub{color:var(--mut);margin:0 0 18px;font-size:16px}
+.sechead{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:var(--shadow)}
+.card h3{margin:5px 0 7px}
+.tag{display:inline-block;background:#e6f3f1;color:var(--teal);border-radius:99px;padding:2px 11px;font-size:13px;font-weight:700;margin:2px}
+.tag.maroon{background:#fbe7ee;color:var(--maroon)}.tag.gold{background:#fdf0d2;color:#8a6d1f}
+.bar{height:11px;background:#f0e2c8;border-radius:99px;overflow:hidden;min-width:70px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--teal2),var(--gold));border-radius:99px}
+.notice{background:#fff3d6;border:2px solid var(--gold);border-radius:14px;padding:13px 17px;margin:14px 0}
+/* class cards */
+.classgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.classcard{display:flex;gap:12px;align-items:center;border-radius:18px;padding:18px 16px;color:var(--ink);border:2px solid rgba(0,0,0,.04);transition:transform .15s,box-shadow .15s;position:relative}
+.classcard:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(90,60,0,.14)}
+.classcard .cicon{width:52px;height:52px;border-radius:15px;display:flex;align-items:center;justify-content:center;flex:none;color:#fff;box-shadow:inset 0 -4px 0 rgba(0,0,0,.15)}
+.classcard b{font-size:19px;display:block;line-height:1.2}
+.classcard small{display:block;color:#4a505c;font-weight:600}
+.classcard .cnt{font-weight:700;color:var(--maroon);font-size:14px}
+.classcard .arr{position:absolute;right:13px;bottom:11px;color:var(--maroon);font-weight:700}
+/* stats strip */
+.statsstrip{margin:34px 0 6px;background:linear-gradient(120deg,var(--teald),var(--teal) 55%,#0a5a63);border-radius:22px;color:#fff;display:grid;grid-template-columns:repeat(4,1fr);padding:24px 14px;box-shadow:0 14px 30px rgba(8,79,69,.3)}
+.statsstrip .st{display:flex;gap:13px;align-items:center;justify-content:center;padding:4px 10px}
+.statsstrip .st+.st{border-left:1px solid rgba(255,255,255,.22)}
+.statsstrip .sic{width:52px;height:52px;border-radius:15px;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;font-size:26px;flex:none}
+.statsstrip b{font-size:29px;display:block;line-height:1.1}
+.statsstrip small{opacity:.88;font-weight:600}
+/* feature cards */
+.feat .fic2{width:56px;height:56px;border-radius:17px;display:flex;align-items:center;justify-content:center;font-size:28px;margin-bottom:10px}
+/* ---------- shelf ---------- */
+.shelfhead{padding:14px 4px 2px}
+.shelfhead h1{font-size:clamp(30px,4vw,46px);margin:14px 0 6px}
+.shelfhead h1 .m{color:var(--maroon)}.shelfhead h1 .g{color:#d98a04}
+.shelfstats{display:flex;gap:0;background:#fff;border:2px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.shelfstats .ss{padding:14px 22px;text-align:center}
+.shelfstats .ss+.ss{border-left:2px solid var(--line)}
+.shelfstats b{font-size:23px;color:var(--maroon);display:block;line-height:1.15}
+.shelfstats small{color:var(--mut);font-weight:700}
+.searchbar{display:flex;gap:10px;margin:20px 0 6px;flex-wrap:wrap}
+.searchbar .sbox{flex:1;min-width:240px;display:flex;background:#fff;border:2px solid var(--line);border-radius:99px;padding:4px;align-items:center;box-shadow:var(--shadow)}
+.searchbar .sbox input{flex:1;border:0;outline:0;padding:9px 15px;font-family:inherit;font-size:15.5px;background:transparent;min-width:0}
+.searchbar select{padding:11px 14px;border:2px solid var(--line);border-radius:99px;font-family:inherit;background:#fff;font-weight:600;font-size:15px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:13px 0 2px}
+.chips .clab{font-weight:700;margin-right:2px}
+.chip{display:inline-flex;gap:7px;align-items:center;background:#fff;border:2px solid var(--line);color:var(--ink);border-radius:99px;padding:7px 15px;font-weight:700;font-size:14.5px;cursor:pointer;font-family:inherit}
+.chip:hover{border-color:var(--teal2)}
+.chip.on{background:var(--maroon);border-color:var(--maroon);color:#fff}
+.chip.ont{background:var(--teal);border-color:var(--teal);color:#fff}
+.chip .dot{width:11px;height:11px;border-radius:50%;flex:none}
+.shelfgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:30px 20px;margin:26px 0 8px}
+.bookcard{height:100%;background:#fff;border:2px solid var(--line);border-radius:18px;padding:14px 14px 16px;box-shadow:var(--shadow);position:relative;display:flex;flex-direction:column}
+.bookcard::after{content:"";position:absolute;left:-11px;right:-11px;bottom:-17px;height:13px;border-radius:4px;background:linear-gradient(180deg,#c98d54,#a96f38 60%,#8a5727);box-shadow:0 6px 10px rgba(90,55,10,.35)}
+.cover{border-radius:6px 14px 14px 6px;color:#fff;padding:16px 16px 14px 24px;min-height:196px;position:relative;overflow:hidden;box-shadow:inset 6px 0 0 rgba(0,0,0,.22),inset 11px 0 0 rgba(255,255,255,.16),4px 6px 14px rgba(0,0,0,.22);display:flex;flex-direction:column}
+.cover .cbadge{align-self:flex-start;background:rgba(0,0,0,.32);border-radius:99px;padding:3px 11px;font-size:12.5px;font-weight:700}
+.cover .cver{position:absolute;top:14px;right:13px;font-size:11.5px;font-weight:700;opacity:.9}
+.cover .ctitle{position:relative;z-index:1;font-size:25px;font-weight:700;line-height:1.28;margin:auto 0 4px;text-shadow:0 2px 6px rgba(0,0,0,.25)}
+.cover .csub{font-size:14px;font-weight:600;opacity:.94}
+.cover .cdeco{position:absolute;right:8px;bottom:38px;font-size:36px;opacity:.18;font-weight:700;line-height:1}
+.cover .cfoot{font-size:12.5px;font-weight:700;opacity:.92;border-top:1px solid rgba(255,255,255,.4);padding-top:7px;margin-top:9px}
+.bookmeta{margin-top:13px;font-size:14.5px;color:#3d4450;font-weight:600;display:flex;justify-content:space-between;gap:8px}
+.bookcard .prog{margin-top:9px}
+.bookcard .prog small{font-weight:700;color:var(--teal)}
+.bookcard .btn{margin-top:auto;align-self:flex-end}
+.bookcard .prog{margin-bottom:12px}
+.pager{display:flex;gap:8px;justify-content:center;align-items:center;margin:38px 0 6px;flex-wrap:wrap}
+.pager a,.pager span{min-width:42px;height:42px;padding:0 12px;border-radius:13px;background:#fff;border:2px solid var(--line);display:inline-flex;align-items:center;justify-content:center;font-weight:700;color:var(--ink)}
+.pager a.on{background:var(--maroon);border-color:var(--maroon);color:#fff}
+/* ---------- lesson ---------- */
+.lessonlayout{display:grid;grid-template-columns:292px 1fr;gap:22px;align-items:start}
+.sidebar{background:#fff;border:2px solid var(--line);border-radius:22px;padding:18px;box-shadow:var(--shadow);position:sticky;top:84px;max-height:calc(100vh - 104px);overflow:auto}
+.sidebar .slogo{display:flex;gap:9px;align-items:center;margin-bottom:14px}
+.ringwrap{display:flex;gap:13px;align-items:center;background:linear-gradient(120deg,#e7f4ef,#fdf3d8);border-radius:17px;padding:13px 15px;margin-bottom:16px}
+.ring{width:62px;height:62px;flex:none}
+.sidebar h3{margin:8px 0 10px;font-size:18px}
+.litem{display:flex;gap:11px;align-items:center;background:#fffdf6;border:2px solid var(--line);border-radius:15px;padding:11px 13px;margin-bottom:9px;color:var(--ink)}
+.litem .lnum{width:34px;height:34px;border-radius:11px;background:#eef0f2;color:#4a505c;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none}
+.litem small{display:block;color:var(--mut);font-weight:700;font-size:12.5px}
+.litem b{line-height:1.3;display:block}
+.litem .lst{margin-left:auto;flex:none;font-size:19px}
+.litem.done .lst{color:#2e9e5b}
+.litem.active{background:linear-gradient(120deg,var(--teal2),var(--teal));border-color:var(--teal);color:#fff}
+.litem.active small{color:#cdeee6}.litem.active .lnum{background:var(--gold);color:#3a2403}
+.todaycard{background:linear-gradient(130deg,#fdeec9,#fbd9a8);border-radius:17px;padding:16px;margin-top:14px}
+.todaycard b{color:var(--maroon);font-size:18px}
+.crumb{color:var(--mut);font-size:14.5px;margin-bottom:12px;font-weight:600}
+.crumb a{font-weight:700}
+.lessonmain{background:#fffdf7;border:2px solid var(--line);border-radius:24px;padding:24px 26px;box-shadow:var(--shadow)}
+.lessonmain h1.ltitle{font-size:clamp(30px,4.4vw,50px);margin:12px 0 4px;line-height:1.25}
+.lessonmain h1.ltitle .w0{color:var(--teal)}.lessonmain h1.ltitle .w1{color:var(--maroon)}.lessonmain h1.ltitle .w2{color:#d98a04}.lessonmain h1.ltitle .w3{color:#4361ee}
+.ltools{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:14px 0}
+.ltools .sp{flex:1}
+.abtn{background:#fff;border:2px solid var(--line);border-radius:99px;padding:8px 17px;font-family:inherit;font-weight:700;font-size:15px;cursor:pointer;color:var(--ink)}
+.abtn:hover{border-color:var(--teal2)}
+.banner{border-radius:20px;overflow:hidden;margin:8px 0 20px;border:2px solid var(--line)}
+.banner svg{display:block;width:100%;height:auto}
+.sentences{background:#fff;border:2px solid var(--line);border-radius:20px;padding:10px 20px}
+.srow{display:flex;gap:14px;align-items:flex-start;padding:13px 0;border-bottom:1.5px dashed #f0e2c8}
+.srow:last-child{border-bottom:0}
+.snum{width:34px;height:34px;border-radius:50%;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none;margin-top:2px}
+.stext{flex:1;line-height:1.75}
+.stext mark{border-radius:6px;padding:0 5px;font-weight:700;color:inherit}
+.spk{flex:none;width:40px;height:40px;border-radius:13px;border:2px solid #cfe8e2;background:#eef7f4;font-size:18px;cursor:pointer}
+.spk:hover{background:#dff0ea}
+.lsec{background:#fff;border:2px solid var(--line);border-radius:20px;padding:20px 22px;margin-top:18px;line-height:1.8}
+.lsec>h2{margin:0 0 10px;font-size:23px;color:var(--teal)}
+.lsec.warn{border-color:#f3c6c6;background:#fff8f8}.lsec.warn>h2{color:var(--maroon)}
+.lsec.fun{border-color:#f5ddab;background:#fffaf0}.lsec.fun>h2{color:#b97a04}
+.lsec table{border-collapse:collapse;width:100%}
+.lsec td,.lsec th{border:1.5px solid var(--line);padding:8px 12px;text-align:left}
+.lsec blockquote{background:#fff7e8;border-left:5px solid var(--gold);margin:12px 0;padding:10px 16px;border-radius:8px}
+.lsec code{background:#eef7f4;padding:1px 7px;border-radius:6px;font-family:inherit;font-weight:700}
+.wordgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:13px}
+.wordcard{border-radius:17px;padding:16px 13px;text-align:center;border:2px solid rgba(0,0,0,.04)}
+.wordcard .wemoji{font-size:40px;line-height:1.2}
+.wordcard b{font-size:21px;display:block}
+.wordcard small{color:#4a505c;font-weight:600;display:block;margin:2px 0 9px}
+.minquiz{background:linear-gradient(140deg,#f3efff,#fff);border:2px solid #ddd2fb;border-radius:20px;padding:20px 22px;margin-top:18px}
+.minquiz h2{margin:0 0 4px;font-size:23px;color:#5b3ea8}
+.q{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:19px;margin:13px 0}
+.opt{display:block;width:100%;text-align:left;background:#fff7e8;border:2px solid var(--line);border-radius:13px;padding:12px 15px;margin:8px 0;font-family:inherit;font-size:16px;cursor:pointer}
+.opt:hover{border-color:var(--gold)}
+.opt.right{background:#dff5e6;border-color:#2e9e5b;font-weight:700}
+.opt.wrong{background:#fde3e3;border-color:#d64545}
+.exp{background:#eef7f5;border-radius:11px;padding:11px 15px;margin-top:9px;line-height:1.7}
+.lnav{display:flex;gap:11px;align-items:center;flex-wrap:wrap;margin-top:22px}
+.lnav .dots{flex:1;text-align:center;color:var(--mut);font-weight:700}
+.lnav .dots i{display:inline-block;width:9px;height:9px;border-radius:99px;background:#e8dcc0;margin:0 3px;vertical-align:middle}
+.lnav .dots i.on{width:26px;background:var(--teal2)}
+/* generic pages */
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}
+.filters select,.filters input,.field input,.field select,.field textarea{padding:11px 14px;border:2px solid var(--line);border-radius:13px;font-family:inherit;background:#fff;font-size:15.5px}
+.field{margin:13px 0}.field label{display:block;font-weight:700;margin-bottom:5px}
+.field input,.field select,.field textarea{width:100%}
+.formcard{max-width:500px;margin:26px auto}
+.pagehead{padding:12px 4px 4px}
+.pagehead h1{font-size:clamp(30px,4.4vw,46px);margin:12px 0 6px}
+.pagehead h1 .m{color:var(--maroon)}.pagehead h1 .t{color:var(--teal)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:18px 0}
+.stat{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:18px;text-align:center;box-shadow:var(--shadow)}
+.stat b{font-size:30px;color:var(--maroon);display:block;line-height:1.15}
+table.tbl{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden}
+table.tbl td,table.tbl th{border:1.5px solid var(--line);padding:10px;text-align:left}
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tcard{text-align:center}
+.avatar{position:relative;width:118px;height:118px;border-radius:50%;margin:auto;background:linear-gradient(135deg,var(--teal),var(--gold));color:#fff;font-size:40px;font-weight:700;display:flex;align-items:center;justify-content:center;overflow:hidden;border:4px solid #fff;box-shadow:0 8px 20px rgba(90,60,0,.2)}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.chapcard .bar{margin:10px 0}
+footer{background:linear-gradient(140deg,#6d0f2c,var(--maroon) 55%,#5c0d24);color:#f6dfe7;padding:38px 16px 30px;margin-top:44px}
+footer a{color:#ffd98a;font-weight:600}
+.fwrap{max-width:1240px;margin:auto;display:flex;gap:30px;flex-wrap:wrap;justify-content:space-between}
+.bottomnav{display:none}
+.only-mobile{display:none}
+/* mobile home */
+.mgreet{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.mgreet h1{font-size:33px;margin:6px 0 2px;line-height:1.25}
+.mbanner{margin:18px 0 6px;border-radius:22px;padding:22px;color:#fff;background:linear-gradient(115deg,var(--teald),var(--teal) 45%,var(--maroon));position:relative;overflow:hidden;box-shadow:0 14px 28px rgba(8,79,69,.28)}
+.mbanner h2{margin:8px 0 4px;font-size:27px}
+.mbanner .pill{background:var(--gold);color:#3a2403;font-weight:700;border-radius:99px;padding:3px 13px;font-size:13.5px;display:inline-block}
+.mclassgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.mclass{border-radius:20px;padding:16px 14px;color:#fff;position:relative;min-height:128px;overflow:hidden;box-shadow:0 8px 18px rgba(90,60,0,.16)}
+.mclass small{font-weight:700;opacity:.92;display:block}
+.mclass b{font-size:42px;line-height:1.05;display:block}
+.mclass .mb{position:absolute;right:8px;bottom:6px;font-size:44px;filter:drop-shadow(0 4px 6px rgba(0,0,0,.25))}
+.continuecard{display:flex;gap:15px;align-items:center;background:#fff;border:2px solid var(--line);border-radius:20px;padding:16px;box-shadow:var(--shadow)}
+.playbtn{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--maroon2),var(--maroon));color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;flex:none;box-shadow:0 8px 18px rgba(138,21,56,.35)}
+.tile2{display:none;grid-template-columns:1fr 1fr;gap:13px;margin-top:14px}
+.tile{display:flex;gap:12px;align-items:center;border-radius:19px;padding:17px 16px;color:var(--ink);border:2px solid rgba(0,0,0,.04)}
+.tile .tic{width:50px;height:50px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;color:#fff;flex:none}
+.tile b{display:block;font-size:17.5px}.tile small{color:#4a505c;font-weight:600}
+@media(max-width:1080px){
+ .classgrid{grid-template-columns:repeat(4,1fr)}
+ .shelfgrid{grid-template-columns:repeat(3,1fr)}
+ nav.main{display:none}
+ .hsearch{max-width:none}
+}
+@media(max-width:820px){
+ body{padding-bottom:82px}
+ .tile2{display:grid}
+ .only-mobile{display:block}.only-desktop{display:none!important}
+ .hero{grid-template-columns:1fr;padding-top:8px}
+ .fc1{left:0}.fc2{right:0}
+ .classgrid{grid-template-columns:repeat(3,1fr);gap:10px}
+ .classcard{flex-direction:column;align-items:flex-start;padding:14px 12px;gap:8px}
+ .classcard .cnt{display:none}
+ .classcard .arr{display:none}
+ .classcard b{font-size:16px}
+ .statsstrip{grid-template-columns:1fr 1fr;gap:16px 0}
+ .statsstrip .st{justify-content:flex-start}
+ .statsstrip .st:nth-child(3){border-left:0}
+ .shelfgrid{grid-template-columns:repeat(2,1fr);gap:28px 14px}
+ .cover{min-height:172px}.cover .ctitle{font-size:21px}
+ .lessonlayout{grid-template-columns:1fr}
+ .sidebar{position:static;max-height:none;order:2}
+ .lessonmain{padding:18px 15px}
+ .tgrid{grid-template-columns:1fr 1fr}
+ .hsearch{display:none}
+ .hbtns .btn.ghost{display:none}
+ .bottomnav{position:fixed;bottom:0;left:0;right:0;background:rgba(255,255,255,.98);border-top:2px solid var(--line);display:flex;z-index:60;padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+ .bottomnav a{flex:1;text-align:center;padding:7px 2px;font-size:12.5px;color:var(--mut);font-weight:700;border-radius:14px}
+ .bottomnav a b{display:block;font-size:21px;line-height:1.25}
+ .bottomnav a.on{color:var(--teal);background:#e2f2ee}
+ footer{padding-bottom:96px}
+ .shelfstats .ss{padding:12px 13px}.shelfstats b{font-size:18px}
+}
+@media(max-width:460px){.tgrid{grid-template-columns:1fr}.mclass b{font-size:36px}.statsstrip b{font-size:23px}}
+</style></head>
+<body>
 <header><div class="hwrap">
-<a class="logo" href="#/">Megamind <span>Educare</span><small>শ্রেণি ১–১২ • বাংলায় ডিজিটাল পাঠ্যবই</small></a>
+<a class="logo" href="#/"><svg width="46" height="46" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 20C26 14 17 12 8 13v34c9-1 18 1 24 7 6-6 15-8 24-7V13c-9-1-18 1-24 7z" fill="#8a1538"/><path d="M32 20C26 14 17 12 8 13v34c9-1 18 1 24 7z" fill="#0b6b5e"/><path d="M32 20v34" stroke="#fff9ec" stroke-width="2.5"/><circle cx="32" cy="14" r="8" fill="#f2a104"/><path d="M32 3v3M20 6l2 2.6M44 6l-2 2.6" stroke="#f2a104" stroke-width="2.6" stroke-linecap="round"/><path d="M28.5 14h7M32 10.5v7" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg><span class="lt"><b>Megamind <span>Educare</span></b><small>শেখা সহজ, ভবিষ্যৎ উজ্জ্বল</small></span></a>
+<form class="hsearch" onsubmit="event.preventDefault();location.hash='#/search?q='+encodeURIComponent(this.q.value)"><input name="q" placeholder="🔍 বই, অধ্যায় বা বিষয় খুঁজুন... (যেমন: পদার্থবিজ্ঞান ১ম পত্র)"><button type="submit">খুঁজুন</button></form>
 <nav class="main" id="topnav"></nav>
-<form class="search" onsubmit="event.preventDefault();location.hash='#/search?q='+encodeURIComponent(this.q.value)"><input name="q" placeholder="🔍 বই, বিষয়, অধ্যায় খুঁজুন"><button class="btn sm">খুঁজুন</button></form>
+<div class="hbtns" id="hbtns"></div>
 </div></header>
 <main class="wrap" id="app">লোড হচ্ছে…</main>
-<footer><div style="max-width:1180px;margin:auto">
-<b style="font-size:20px;color:#fff">Megamind Educare</b> — Since 2017<br>
-📍 Joramtol, Kumira, Sitakunda, Chattogram &nbsp;|&nbsp; 📞 <a href="tel:+8801836923013">01836-923013</a> | <a href="tel:+8801854165959">01854-165959</a><br>
-<a href="#/about">আমাদের সম্পর্কে</a> · <a href="#/teachers">শিক্ষক প্যানেল</a> · <a href="#/contact">যোগাযোগ</a> · <a href="#/privacy">গোপনীয়তা নীতি</a> · <a href="#/terms">শর্তাবলি</a>
-<p style="opacity:.8;font-size:14px">পাঠের ব্যাখ্যা Megamind Educare-এর নিজস্ব ভাষায় লেখা; অধ্যায়ের নাম পাঠ্যক্রমের তথ্য (NCTB অনুসরণে)। বইয়ের বিকল্প নয় — পড়া সহজ করার সহায়ক।</p>
-</div></footer>
+<footer><div class="fwrap">
+<div style="max-width:420px"><b style="font-size:22px;color:#fff">Megamind Educare</b> — Since 2017<br>
+শিখি • পড়ি • এগিয়ে যাই<br>
+📍 Joramtol, Kumira, Sitakunda, Chattogram<br>
+📞 <a href="tel:+8801836923013">01836-923013</a> | <a href="tel:+8801854165959">01854-165959</a></div>
+<div><b style="color:#fff">দ্রুত লিংক</b><br>
+<a href="#/">হোম</a> · <a href="#/library">বইয়ের তাক</a> · <a href="#/classes">ক্লাস ১-১২</a><br>
+<a href="#/mcq">MCQ প্র্যাকটিস</a> · <a href="#/resources">Vocabulary ও Formula</a><br>
+<a href="#/teachers">শিক্ষক প্যানেল</a> · <a href="#/videos">ভিডিও</a></div>
+<div><b style="color:#fff">আমাদের সম্পর্কে</b><br>
+<a href="#/about">আমাদের সম্পর্কে</a> · <a href="#/contact">যোগাযোগ</a><br>
+<a href="#/privacy">গোপনীয়তা নীতি</a> · <a href="#/terms">শর্তাবলি</a><br>
+<a href="#/login">লগইন</a> · <a href="#/register">ফ্রি রেজিস্ট্রেশন</a></div>
+</div>
+<p style="max-width:1240px;margin:22px auto 0;opacity:.85;font-size:14px">পাঠের ব্যাখ্যা Megamind Educare-এর নিজস্ব ভাষায় লেখা; NCTB সিলেবাস অনুসরণে তৈরি। মূল পাঠ্যবইয়ের বিকল্প নয় — পড়া সহজ করার সহায়ক। © 2026 Megamind Educare</p>
+</footer>
 <nav class="bottomnav" id="bnav"></nav>
 <script>
 "use strict";
@@ -76,27 +299,34 @@ const TEACHERS=[
 {name:"Abdul Hadi",role:"Instructor & Mentor",area:"Instructor & Mentor",img:"assets/teacher-abdul-hadi.jpg"}];
 const CLASSES=["1","2","3","4","5","6","7","8","9-10","11-12"];
 const CLABEL={"9-10":"৯–১০","11-12":"১১–১২"};
-const BN="০১২৩৪৫৬৭৮৯";const bn=n=>String(n).replace(/\d/g,d=>BN[d]).replace(/\B(?=(\d{3})+(?!\d))/g,",");
+const CNAME={1:"প্রথম শ্রেণি",2:"দ্বিতীয় শ্রেণি",3:"তৃতীয় শ্রেণি",4:"চতুর্থ শ্রেণি",5:"পঞ্চম শ্রেণি",6:"ষষ্ঠ শ্রেণি",7:"সপ্তম শ্রেণি",8:"অষ্টম শ্রেণি",9:"নবম শ্রেণি",10:"দশম শ্রেণি",11:"একাদশ শ্রেণি",12:"দ্বাদশ শ্রেণি"};
+const BN="০১২৩৪৫৬৭৮৯";const bn=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,",").replace(/\d/g,d=>BN[d]);
 const clabel=c=>CLABEL[c]||bn(c);
-const COLORS=["#e4572e","#f2a104","#2e9e5b","#1b9aaa","#4361ee","#7209b7","#c2185b","#0b5a54","#7f1d2d","#33415c"];
+const classKey=n=>n<=8?String(n):(n<=10?"9-10":"11-12");
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){localStorage.setItem(k,JSON.stringify(v))}};
-/* ---------- auth (localStorage demo; live = Supabase, দেখুন ADMIN-SETUP.md) ---------- */
+/* ---------- auth (localStorage; live backend পরে Supabase) ---------- */
 async function sha256(t){try{const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}catch(e){let h=0;for(const c of t)h=(h*31+c.charCodeAt(0))>>>0;return "fallback-"+h}}
 const users=()=>store.get("mm_users",[]);
 const session=()=>store.get("mm_session",null);
 const me=()=>{const s=session();return s?users().find(u=>u.email===s.email)||null:null};
 function logout(){localStorage.removeItem("mm_session");location.hash="#/";render()}
-/* ---------- progress / saved / scores ---------- */
+/* ---------- progress / saved / scores (আসল localStorage data) ---------- */
 const progress=()=>store.get("mm_progress",{}), saved=()=>store.get("mm_saved",[]), scores=()=>store.get("mm_scores",[]);
 function toggleDone(key){const p=progress();p[key]=!p[key];if(!p[key])delete p[key];store.set("mm_progress",p);render()}
-function toggleSave(item){let s=saved();const i=s.findIndex(x=>x.key===item.key);if(i>=0)s.splice(i,1);else s.push(item);store.set("mm_saved",s);render()}
+function toggleSaveKey(key){let s=saved();const i=s.findIndex(x=>x.key===key);
+ if(i>=0)s.splice(i,1);else if(window.__curLesson&&window.__curLesson.key===key)s.push(window.__curLesson);
+ store.set("mm_saved",s);render()}
+function bookDone(i){const p=progress();return Object.keys(p).filter(k=>k.startsWith(i+"/")).length}
+function lastLesson(){const p=progress();const keys=Object.keys(p);if(!keys.length)return null;
+ const k=keys[keys.length-1];const[a,b,c]=k.split("/").map(Number);const bk=BOOKS[a];if(!bk)return null;
+ return{key:k,book:bk,bi:a,ci:b,li:c,href:"#/lesson/"+k}}
 /* ---------- markdown-lite ---------- */
 function md(t){const lines=String(t).split("\n");let h="",inList=false,inTable=false;
  const inline=s=>esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/!\[([^\]]*)\]\(([^)]+)\)/g,'<img alt="$1" src="$2" loading="lazy">').replace(/`([^`]+)`/g,"<code>$1</code>");
  for(const raw of lines){const l=raw.trim();
-  if(/^\|.*\|$/.test(l)){if(/^\|[\s:|-]+\|$/.test(l))continue;const cells=l.slice(1,-1).split("|").map(c=>"<td>"+inline(c.trim())+"</td>").join("");if(!inTable){h+="<table>";inTable=true}h+="<tr>"+cells+"</tr>";continue}
+  if(/^\|.*\|$/.test(l)){if(/^[\s:|-]+$/.test(l.replace(/\|/g,"")))continue;const cells=l.slice(1,-1).split("|").map(c=>"<td>"+inline(c.trim())+"</td>").join("");if(!inTable){h+="<table>";inTable=true}h+="<tr>"+cells+"</tr>";continue}
   if(inTable){h+="</table>";inTable=false}
   if(!l){if(inList){h+="</ul>";inList=false}continue}
   if(l==="---")continue;
@@ -108,200 +338,570 @@ function md(t){const lines=String(t).split("\n");let h="",inList=false,inTable=f
  if(inList)h+="</ul>";if(inTable)h+="</table>";return h}
 /* ---------- chapter load & parse ---------- */
 const chapterCache={};
-async function loadChapter(bi,ci){const b=BOOKS[bi],ch=b.chapters[ci];if(!b||!ch)return null;const key=b.path+"/"+ch.file;
+async function loadChapter(bi,ci){const b=BOOKS[bi],ch=b&&b.chapters[ci];if(!b||!ch)return null;const key=b.path+"/"+ch.file;
  if(chapterCache[key])return chapterCache[key];
  if(SAMPLE_CHAPTERS[key]){chapterCache[key]=SAMPLE_CHAPTERS[key];return SAMPLE_CHAPTERS[key]}
  for(const base of ["","../megamind-deploy/","../../megamind-deploy/"]){try{const r=await fetch(base+key);if(r.ok){const t=await r.text();chapterCache[key]=t;return t}}catch(e){}}
  return null}
-function parseChapter(t){const lessons=[];const parts=t.split(/\n(?=##\s+(?:Lesson|পাঠ)\s)/);
- for(const p of parts.slice(1)){const title=(p.match(/^##\s+(.+)/)||[])[1]||"পাঠ";lessons.push({title:title.trim(),body:p})}
+function parseChapter(t){const lessons=[];
+ const parts=t.split(/\n(?=#{2,3}\s+(?:[০-৯0-9]+[.।]\s*)?(?:Lesson|পাঠ)\s*[০-৯0-9])/);
+ for(const p of parts.slice(1)){const title=(p.match(/^#{2,3}\s+(.+)/)||[])[1]||"পাঠ";
+  const body=p.split(/\n(?=##\s+(?:MCQ|ছোট প্রশ্ন|সৃজনশীল|অনুশীলনী|সারসংক্ষেপ|অধ্যায় সারসংক্ষেপ))/)[0];
+  lessons.push({title:title.trim(),body})}
+ if(!lessons.length){const main=t.split(/\n(?=##\s+(?:MCQ|ছোট প্রশ্ন|সৃজনশীল))/)[0];
+  const title=(t.match(/^#\s+(.+)/m)||[])[1]||"পুরো অধ্যায়";
+  lessons.push({title:title.trim(),body:main})}
  const sec=name=>{const m=t.match(new RegExp("##\\s*"+name+"[^\\n]*\\n([\\s\\S]*?)(?=\\n##\\s|$)"));return m?m[1]:""};
  const mcq=[];const mtxt=sec("MCQ");
- for(const block of mtxt.split(/\n(?=[০-৯0-9]+[.।]\s)/)){const qm=block.match(/^[০-৯0-9]+[.।]\s*([\s\S]*?)\s*ক\)\s*([\s\S]*?)\s*খ\)\s*([\s\S]*?)\s*গ\)\s*([\s\S]*?)\s*ঘ\)\s*([^\n]+)/);
-  const am=block.match(/\*\*উত্তর:\s*([কখগঘ])\)\s*([^*]*)\*\*\s*([^\n]*)/);
-  if(qm&&am)mcq.push({q:qm[1].trim(),opts:[qm[2],qm[3],qm[4],qm[5]].map(x=>x.trim()),ans:"কখগঘ".indexOf(am[1]),exp:(am[2].trim()+" "+am[3].trim()).trim()})}
+ for(const block0 of mtxt.split(/\n(?=\*{0,2}[০-৯0-9]+[.।]\s)/)){const block=block0.trim();
+  const qm=block.match(/^[০-৯0-9]+[.।]\s*([\s\S]*?)\s*ক\)\s*([\s\S]*?)\s*খ\)\s*([\s\S]*?)\s*গ\)\s*([\s\S]*?)\s*ঘ\)\s*([^\n]+)/);
+  const am=block.match(/\*\*উত্তর:\s*([কখগঘ])\)\s*([^*]*)\*\*\s*([^\n]*)/)||block.match(/উত্তর:\s*([কখগঘ])\)\s*([^\n—–-]*)\s*[—–-]?\s*([^\n]*)/);
+  if(qm&&am)mcq.push({q:qm[1].trim(),opts:[qm[2],qm[3],qm[4],qm[5]].map(x=>x.trim()),ans:"কখগঘ".indexOf(am[1]),exp:((am[2]||"").trim()+" "+(am[3]||"").trim()).trim()});
+  else{const em=block.match(/^\*{0,2}[০-৯0-9]+[.।]\s*([\s\S]*?)\*{0,2}\s*\na\)\s*([\s\S]*?)\s*\nb\)\s*([\s\S]*?)\s*\nc\)\s*([\s\S]*?)\s*\nd\)\s*([^\n]+)/);
+   const ea=block.match(/\*\*Answer:\s*([abcd])[.)]?\*\*\s*([^\n]*)/i)||block.match(/Answer:\s*([abcd])[.)]\s*([^\n]*)/i);
+   if(em&&ea)mcq.push({q:em[1].replace(/\*\*/g,"").trim(),opts:[em[2],em[3],em[4],em[5]].map(x=>x.trim()),ans:"abcd".indexOf(ea[1].toLowerCase()),exp:(ea[2]||"").trim()})}}
  const qa=name=>{const out=[];for(const block of sec(name).split(/\n(?=(?:[০-৯0-9]+[.।]|###)\s)/)){const m=block.match(/^(?:[০-৯0-9]+[.।]|###[^\n]*)\s*([\s\S]*?)\*\*উত্তর[:：]?\*\*\s*([\s\S]*)/)||block.match(/^(?:[০-৯0-9]+[.।]|###[^\n]*)\s*([\s\S]*?)(?:\*\*সমাধান[:：]?\*\*|\*\*উত্তর[:：]?\*\*)([\s\S]*)/);
    if(m)out.push({q:m[1].trim(),a:m[2].trim()})}return out};
  return{intro:parts[0],lessons,mcq,short:qa("ছোট প্রশ্ন"),creative:qa("সৃজনশীল প্রশ্ন")}}
-/* ---------- shared UI ---------- */
-function bookCard(b,i){return `<div class="card"><span class="tag">শ্রেণি ${clabel(b.class)}</span><span class="tag">${esc(b.version)}</span>
-<h3><a href="#/book/${i}">${esc(b.book)}</a></h3><p class="mut">${esc(b.subject||"")} • ${bn(b.chapters_count)} অধ্যায় • ${bn(b.lessons)} পাঠ • ${bn(b.mcq)} MCQ</p>
-<a class="btn sm" href="#/book/${i}">বই খুলুন →</a></div>`}
-function classCards(){return CLASSES.map((c,i)=>{const bs=BOOKS.filter(b=>b.class===c);const les=bs.reduce((a,b)=>a+b.lessons,0);
- return `<a href="#/class/${c}"><button class="card classcard" style="background:linear-gradient(135deg,${COLORS[i]},${COLORS[i]}cc)"><b>শ্রেণি ${clabel(c)}</b><span>${bn(bs.length)} বই • ${bn(les)} পাঠ</span></button></a>`}).join("")}
-function crumb(items){return `<div class="crumb">${items.map(x=>x[1]?`<a href="${x[1]}">${esc(x[0])}</a>`:esc(x[0])).join(" › ")}</div>`}
-const NAV=[["#/","হোম"],["#/classes","শ্রেণি"],["#/library","বইঘর"],["#/videos","ভিডিও"],["#/resources","রিসোর্স"],["#/teachers","শিক্ষক"],["#/contact","যোগাযোগ"]];
-function paintNav(){const u=me();const h=location.hash||"#/";
- $("topnav").innerHTML=NAV.map(n=>`<a href="${n[0]}" class="${h===n[0]?"on":""}">${n[1]}</a>`).join("")+
- (u?`<a href="#/dashboard">👤 ${esc(u.name.split(" ")[0])} (${u.role})</a><a href="#" onclick="logout();return false">লগআউট</a>`:`<a href="#/login">লগইন</a><a class="on" href="#/register">ভর্তি / রেজিস্টার</a>`);
- $("bnav").innerHTML=[["#/","🏠","হোম"],["#/classes","🎓","শ্রেণি"],["#/library","📚","বইঘর"],["#/videos","▶️","ভিডিও"],["#/dashboard","👤","আমার"]].map(n=>`<a href="${n[0]}" class="${h===n[0]?"on":""}"><b>${n[1]}</b>${n[2]}</a>`).join("")}
+/* lesson body → ### sections */
+function lessonSections(body){
+ const clean=body.replace(/^#{1,3}\s+.+\n/,"");
+ const parts=clean.split(/\n(?=#{3,4}\s|\*\*[^*\n]{2,40}[:：]\*\*)/m);const out=[];
+ for(const p of parts){const m=p.match(/^#{3,4}\s+(.+)\n?([\s\S]*)$/)||p.match(/^\*\*([^*\n]+?)[:：]\*\*\s*([\s\S]*)$/);
+  if(m)out.push({head:m[1].trim(),body:m[2].trim()});
+  else if(p.trim())out.push({head:"",body:p.trim()})}
+ return out}
+function wordTable(body){const rows=[];
+ for(const line of body.split("\n")){const l=line.trim();
+  if(/^\|.*\|$/.test(l)&&!/^[\s:|-]+$/.test(l.replace(/\|/g,""))){
+   const cells=l.slice(1,-1).split("|").map(c=>c.trim());
+   if(cells.length>=2&&!/শব্দ|Word/i.test(cells[0]))rows.push([cells[0],cells[1]])}
+  const lm=l.match(/^[-*]\s+\*\*(.+?)\*\*\s*[—–-]\s*(.+)$/);
+  if(lm)rows.push([lm[1].trim(),lm[2].trim()])}
+ return rows}
+/* ---------- subject colours / covers ---------- */
+function subjStyle(b){const s=((b.subject||"")+" "+(b.book||"")).toLowerCase();
+ const has=(...ws)=>ws.some(w=>s.includes(w));
+ if(has("গণিত","math"))return{c:"#1d4ed8",c2:"#123a8f",deco:"π √x",dot:"#2563eb"};
+ if(has("বাংলা","bangla"))return{c:"#15803d",c2:"#0d5c2c",deco:"অ আ ক খ",dot:"#16a34a"};
+ if(has("english","ইংরেজি"))return{c:"#7c3aed",c2:"#5525b8",deco:"Aa",dot:"#7c3aed"};
+ if(has("তথ্য","ict","information and communication"))return{c:"#ea580c",c2:"#b54408",deco:"</>",dot:"#f97316"};
+ if(has("বিজ্ঞান","science","পদার্থ","physics","রসায়ন","chemistry","জীববিজ্ঞান","biology"))return{c:"#0f766e",c2:"#0a544e",deco:"⚗",dot:"#0d9488"};
+ if(has("ইসলাম","islam","আরবি","arabi","ধর্ম","religion","হিন্দু","বৌদ্ধ","খ্রিষ্টান","পালি","সংস্কৃত"))return{c:"#0b6b5e",c2:"#074a40",deco:"☪",dot:"#0b6b5e"};
+ if(has("হিসাব","accounting","ফিন্যান্স","finance","ব্যবসায়","business","অর্থনীতি","economics"))return{c:"#b45309",c2:"#8a3f06",deco:"৳",dot:"#d97706"};
+ if(has("ভূগোল","geography","পরিবেশ","বাংলাদেশ","bangladesh","ইতিহাস","history","সমাজ","civics"))return{c:"#0369a1",c2:"#024e76",deco:"🌍",dot:"#0284c7"};
+ if(has("চারু","arts","সংগীত","music","শারীরিক","physical","কৃষি","agriculture","গার্হস্থ্য","home"))return{c:"#c2185b",c2:"#8f1143",deco:"🎨",dot:"#db2777"};
+ return{c:"#8a1538",c2:"#63102a",deco:"📖",dot:"#a91c46"}}
+function bookCard(b,i){const st=subjStyle(b);const done=bookDone(i);
+ const pct=b.lessons?Math.min(100,Math.round(done/b.lessons*100)):0;
+ return `<div class="bookcard">
+ <a href="#/book/${i}" aria-label="${esc(b.book)}"><div class="cover" style="background:linear-gradient(150deg,${st.c},${st.c2})">
+  <span class="cbadge">👤 Class ${esc(b.class)}</span>
+  <div class="cdeco">${st.deco}</div>
+  <div class="ctitle">${esc(b.book)}</div>
+  <div class="csub">${esc(b.subject||"")}</div>
+  <div class="cfoot">শ্রেণি ${clabel(b.class)} • ${esc(b.version)}</div>
+ </div></a>
+ <div class="bookmeta"><span>📖 ${bn(b.chapters_count)}টি অধ্যায়</span><span>${bn(b.lessons)} পাঠ</span></div>
+ ${done?`<div class="prog"><div class="bar"><i style="width:${pct}%"></i></div><small>পড়া হয়েছে ${bn(pct)}% (${bn(done)}/${bn(b.lessons)} পাঠ)</small></div>`
+       :`<div class="prog"><small class="mut" style="color:var(--mut)">${bn(b.mcq)} MCQ • এখনো শুরু হয়নি</small></div>`}
+ <a class="btn sm maroon" href="#/book/${i}">${done?"পড়া চালিয়ে যান":"বই পড়ুন"} ›</a></div>`}
+const PASTELS=[["#fde8ec","#e4577a"],["#e6f3f1","#0e8574"],["#efe9fd","#7c3aed"],["#e3f0fd","#2563eb"],["#fdf0d2","#d98a04"],["#fdeadd","#ea580c"],["#e2f5e9","#16a34a"],["#fde8ec","#c2185b"],["#e6f3f1","#0b6b5e"],["#efe9fd","#5b3ea8"],["#e3f0fd","#1d4ed8"],["#fdf0d2","#b45309"]];
+const BOOKSVG=c=>`<svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="M12 5c-2-1.6-4.7-2.2-8-2v14c3.3-.2 6 .4 8 2 2-1.6 4.7-2.2 8-2V3c-3.3-.2-6 .4-8 2z" fill="${c}"/><path d="M12 5v14" stroke="#fff" stroke-width="1.6"/></svg>`;
+function classCards12(){let h="";
+ for(let n=1;n<=12;n++){const k=classKey(n);const bs=BOOKS.filter(b=>b.class===k);
+  const note=n>8?` (${clabel(k)})`:"";const[bg,fg]=PASTELS[n-1];
+  h+=`<a class="classcard" style="background:${bg}" href="#/class/${k}">
+   <span class="cicon" style="background:${fg}">${BOOKSVG("#ffffff")}</span>
+   <span><b>Class ${n}</b><small>${CNAME[n]}</small><span class="cnt">${bn(bs.length)}টি বই${note}</span></span>
+   <span class="arr">→</span></a>`}
+ return h}
+function crumb(items){return `<div class="crumb">🏠 ${items.map(x=>x[1]?`<a href="${x[1]}">${esc(x[0])}</a>`:esc(x[0])).join(" › ")}</div>`}
+/* ---------- SVG illustrations (নিজেদের আঁকা) ---------- */
+const LOGOSVG=`<svg width="46" height="46" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 20C26 14 17 12 8 13v34c9-1 18 1 24 7 6-6 15-8 24-7V13c-9-1-18 1-24 7z" fill="#8a1538"/><path d="M32 20C26 14 17 12 8 13v34c9-1 18 1 24 7z" fill="#0b6b5e"/><path d="M32 20v34" stroke="#fff9ec" stroke-width="2.5"/><circle cx="32" cy="14" r="8" fill="#f2a104"/><path d="M32 3v3M20 6l2 2.6M44 6l-2 2.6" stroke="#f2a104" stroke-width="2.6" stroke-linecap="round"/><path d="M28.5 14h7M32 10.5v7" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>`;
+function heroSVG(){return `<svg viewBox="0 0 520 430" role="img" aria-label="ছাত্রছাত্রী বই পড়ছে" style="width:100%;height:auto;display:block">
+<circle cx="452" cy="62" r="30" fill="#fbd34d"/><g stroke="#f2a104" stroke-width="5" stroke-linecap="round"><path d="M452 14v-8M492 34l7-7M412 34l-7-7M500 62h9M404 62h-9"/></g>
+<path d="M40 120q14-26 40-22M60 96q4-16 20-20" stroke="#7fc8bc" stroke-width="6" fill="none" stroke-linecap="round"/>
+<ellipse cx="260" cy="408" rx="230" ry="20" fill="#e8dcc0"/>
+<!-- বইয়ের স্তূপ -->
+<g><rect x="150" y="368" width="220" height="34" rx="8" fill="#8a1538"/><rect x="150" y="368" width="26" height="34" fill="#63102a"/><text x="260" y="392" text-anchor="middle" font-size="19" font-weight="700" fill="#fff" font-family="Hind Siliguri">বাংলা</text>
+<rect x="162" y="334" width="196" height="34" rx="8" fill="#a91c46"/><rect x="162" y="334" width="24" height="34" fill="#7c1434"/><text x="260" y="358" text-anchor="middle" font-size="19" font-weight="700" fill="#fff" font-family="Hind Siliguri">বিজ্ঞান</text>
+<rect x="176" y="300" width="168" height="34" rx="8" fill="#0b6b5e"/><rect x="176" y="300" width="22" height="34" fill="#074a40"/><text x="260" y="324" text-anchor="middle" font-size="19" font-weight="700" fill="#fff" font-family="Hind Siliguri">গণিত</text></g>
+<!-- ছাত্র -->
+<g><rect x="96" y="196" width="20" height="86" rx="10" fill="#4361ee"/><rect x="196" y="196" width="20" height="86" rx="10" fill="#4361ee"/>
+<path d="M104 300v-96q0-22 24-24h56q24 2 24 24v96z" fill="#ffffff"/><path d="M104 300v-96q0-22 24-24h10v120z" fill="#eef2f5"/>
+<path d="M146 180l10 22 10-22-10-6z" fill="#0b6b5e"/>
+<circle cx="156" cy="128" r="46" fill="#f2c49b"/><path d="M108 132q-6-62 48-62t48 62q-4-40-26-48-26 14-50 4-16 10-20 44z" fill="#26221f"/>
+<circle cx="140" cy="130" r="5" fill="#26221f"/><circle cx="174" cy="130" r="5" fill="#26221f"/>
+<path d="M140 152q16 14 34 0" stroke="#8a4b2a" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="124" cy="146" r="8" fill="#f6a58c" opacity=".7"/><circle cx="190" cy="146" r="8" fill="#f6a58c" opacity=".7"/>
+<path d="M104 220q-34 26-22 62" stroke="#f2c49b" stroke-width="19" fill="none" stroke-linecap="round"/>
+<g transform="rotate(-9 240 268)"><rect x="196" y="226" width="92" height="76" rx="7" fill="#15803d"/><rect x="196" y="226" width="14" height="76" fill="#0d5c2c"/><text x="248" y="272" text-anchor="middle" font-size="26" font-weight="700" fill="#fff" font-family="Hind Siliguri">বই</text></g>
+<path d="M206 222q30 20 34 48" stroke="#f2c49b" stroke-width="19" fill="none" stroke-linecap="round"/></g>
+<!-- ছাত্রী (হিজাব) -->
+<g><path d="M322 402V238q0-64 58-64t58 64v164z" fill="#fdf6ec"/>
+<path d="M322 402V238q0-64 58-64v228z" fill="#f3e7d3"/>
+<path d="M340 402V262q0-40 40-40t40 40v140z" fill="#0b6b5e"/>
+<circle cx="380" cy="140" r="40" fill="#f2c49b"/>
+<path d="M334 148q-6-74 46-74t46 74q-2 26-16 34 4-44-8-62-22 10-44 0-12 18-8 62-14-8-16-34z" fill="#ffffff" stroke="#e3d5bd" stroke-width="3"/>
+<circle cx="366" cy="142" r="5" fill="#26221f"/><circle cx="396" cy="142" r="5" fill="#26221f"/>
+<path d="M366 164q15 12 30 0" stroke="#8a4b2a" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="350" cy="158" r="8" fill="#f6a58c" opacity=".7"/><circle cx="412" cy="158" r="8" fill="#f6a58c" opacity=".7"/>
+<g transform="rotate(8 330 300)"><rect x="288" y="262" width="86" height="72" rx="7" fill="#8a1538"/><rect x="288" y="262" width="13" height="72" fill="#63102a"/><text x="338" y="306" text-anchor="middle" font-size="24" font-weight="700" fill="#fff" font-family="Hind Siliguri">পাঠ</text></g>
+<path d="M348 268q-22 22-16 50" stroke="#0b6b5e" stroke-width="20" fill="none" stroke-linecap="round"/></g>
+<!-- গাছপালা ও তারা -->
+<g fill="#2e9e5b"><path d="M56 402q-6-44 16-66 8 34-4 66z"/><path d="M84 402q2-38 26-54 2 32-12 54z"/><path d="M452 402q-4-40 16-60 8 32-4 60z"/></g>
+<g fill="#f2a104"><path d="M84 52l4 10 10 1-8 7 2 10-8-6-8 6 2-10-8-7 10-1z"/><path d="M452 150l3 8 8 1-6 5 2 8-7-5-7 5 2-8-6-5 8-1z"/></g>
+</svg>`}
+function mascotSVG(size){return `<svg width="${size||120}" height="${size||120}" viewBox="0 0 160 160" role="img" aria-label="বই বন্ধু"><rect x="30" y="34" width="100" height="104" rx="16" fill="#4361ee"/><rect x="30" y="34" width="20" height="104" fill="#2f47b8"/><rect x="58" y="52" width="56" height="66" rx="12" fill="#dbeafe"/><circle cx="76" cy="78" r="6" fill="#20242e"/><circle cx="98" cy="78" r="6" fill="#20242e"/><path d="M74 96q13 12 26 0" stroke="#20242e" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="64" cy="92" r="7" fill="#f6a58c"/><circle cx="110" cy="92" r="7" fill="#f6a58c"/><path d="M80 8l52 20-52 20L28 28z" fill="#20242e"/><path d="M132 28v30" stroke="#f2a104" stroke-width="6" stroke-linecap="round"/><circle cx="132" cy="64" r="7" fill="#f2a104"/><path d="M30 96q-22 6-24 26M130 96q22 6 24 26" stroke="#4361ee" stroke-width="13" fill="none" stroke-linecap="round"/></svg>`}
+function villageBanner(){return `<svg viewBox="0 0 900 300" role="img" aria-label="গ্রামের ছবি" style="width:100%;height:auto;display:block">
+<rect width="900" height="300" fill="#bfe8f5"/><circle cx="790" cy="52" r="34" fill="#fbd34d"/><g stroke="#f2a104" stroke-width="6" stroke-linecap="round"><path d="M790 4v-2M838 22l8-8M742 22l-8-8M846 52h10"/></g>
+<g fill="#fff" opacity=".92"><ellipse cx="150" cy="56" rx="62" ry="20"/><ellipse cx="196" cy="44" rx="42" ry="17"/><ellipse cx="520" cy="44" rx="56" ry="18"/></g>
+<path d="M0 196q220-46 450-18t450 6v116H0z" fill="#7cc46a"/><path d="M0 232q260-34 520-12t380 2v78H0z" fill="#57a84b"/>
+<!-- বাড়ি --><g><rect x="96" y="150" width="150" height="92" fill="#f3e0c2"/><path d="M78 152l93-58 93 58z" fill="#8a5a33"/><rect x="150" y="188" width="42" height="54" fill="#6d4525"/><rect x="108" y="172" width="30" height="30" fill="#7fc8bc"/><rect x="206" y="172" width="30" height="30" fill="#7fc8bc"/></g>
+<!-- গাছ --><g><rect x="322" y="168" width="16" height="76" fill="#6d4525"/><circle cx="330" cy="128" r="52" fill="#2e9e5b"/><circle cx="292" cy="152" r="34" fill="#3cb56b"/><circle cx="368" cy="152" r="34" fill="#3cb56b"/><circle cx="312" cy="118" r="7" fill="#e4572e"/><circle cx="348" cy="140" r="7" fill="#e4572e"/></g>
+<!-- পুকুর --><ellipse cx="640" cy="248" rx="196" ry="42" fill="#5db9dd"/><ellipse cx="640" cy="240" rx="168" ry="33" fill="#7fcbe8"/>
+<g><ellipse cx="612" cy="238" rx="34" ry="17" fill="#fff"/><circle cx="642" cy="224" r="14" fill="#fff"/><path d="M654 224l20 5-20 7z" fill="#f2a104"/><circle cx="646" cy="221" r="3" fill="#20242e"/></g>
+<g fill="#f28bb4"><circle cx="520" cy="252" r="9"/><circle cx="742" cy="258" r="9"/><circle cx="688" cy="232" r="7"/></g>
+<!-- গরু --><g><ellipse cx="462" cy="206" rx="44" ry="27" fill="#fff"/><circle cx="440" cy="198" r="15" fill="#b07a4f"/><circle cx="482" cy="214" r="12" fill="#b07a4f"/><circle cx="508" cy="192" r="17" fill="#fff"/><circle cx="514" cy="188" r="3.4" fill="#20242e"/><path d="M498 178q-8-12-18-12M518 178q8-12 18-12" stroke="#d9c8a8" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M432 228v26M492 228v26" stroke="#e8dcc8" stroke-width="11" stroke-linecap="round"/></g>
+<!-- পাখি ও প্রজাপতি --><g><path d="M408 84q14-16 30-4-16 4-20 14-4-8-10-10z" fill="#e4572e"/><circle cx="436" cy="80" r="3" fill="#20242e"/></g>
+<g fill="#b388ff"><ellipse cx="852" cy="140" rx="17" ry="11" transform="rotate(-28 852 140)"/><ellipse cx="880" cy="140" rx="17" ry="11" transform="rotate(28 880 140)"/></g><rect x="862" y="128" width="7" height="26" rx="3.5" fill="#5b3ea8"/>
+<g fill="#f2a104"><circle cx="60" cy="262" r="7"/><circle cx="286" cy="272" r="7"/><circle cx="402" cy="262" r="7"/></g>
+</svg>`}
+function subjectBanner(b){const st=subjStyle(b);
+ return `<svg viewBox="0 0 900 240" role="img" aria-label="${esc(b.subject||b.book)}" style="width:100%;height:auto;display:block">
+<rect width="900" height="240" fill="${st.c}"/><rect width="900" height="240" fill="url(#g)"/>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".16"/><stop offset="1" stop-color="#000000" stop-opacity=".22"/></linearGradient></defs>
+<g fill="#ffffff" opacity=".14" font-family="Hind Siliguri" font-weight="700"><text x="40" y="120" font-size="92">${st.deco}</text><text x="640" y="196" font-size="120">${st.deco}</text><text x="430" y="80" font-size="54">${st.deco}</text></g>
+<g transform="translate(742 42)"><rect width="104" height="132" rx="12" fill="#fff9ec"/><rect width="20" height="132" fill="${st.c2}"/><text x="62" y="80" text-anchor="middle" font-size="40" font-weight="700" fill="${st.c}" font-family="Hind Siliguri">বই</text></g>
+<text x="56" y="196" font-size="34" font-weight="700" fill="#ffffff" font-family="Hind Siliguri">${esc(b.book)}</text>
+<text x="56" y="228" font-size="20" fill="#ffffff" opacity=".88" font-family="Hind Siliguri">শ্রেণি ${clabel(b.class)} • ${esc(b.version)}</text></svg>`}
+/* ---------- nav ---------- */
+const NAV=[["#/","হোম"],["#/library","সব বই"],["#/classes","ক্লাস ১-১২"],["#/mcq","MCQ প্র্যাকটিস"],["#/about","আমাদের সম্পর্কে"]];
+function paintNav(){const u=me();const h=(location.hash||"#/").split("?")[0];
+ const on=n=>h===n||(n!=="#/"&&h.startsWith(n));
+ $("topnav").innerHTML=NAV.map(n=>`<a href="${n[0]}" class="${on(n[0])?"on":""}">${n[1]}</a>`).join("");
+ $("hbtns").innerHTML=u
+  ?`<a class="btn ghost sm" href="#/dashboard">👤 ${esc(u.name.split(" ")[0])}</a><button class="btn maroon sm" onclick="logout()">লগআউট</button>`
+  :`<a class="btn ghost sm" href="#/login">👤 লগইন</a><a class="btn maroon sm" href="#/register">ফ্রি রেজিস্ট্রেশন →</a>`;
+ $("bnav").innerHTML=[["#/","🏠","হোম"],["#/library","📚","Books<br>বই"],["#/mcq","📝","MCQ Test<br>MCQ টেস্ট"],["#/dashboard","👤","Profile<br>প্রোফাইল"]]
+  .map(n=>`<a href="${n[0]}" class="${on(n[0])?"on":""}"><b>${n[1]}</b>${n[2]}</a>`).join("")}
 /* ---------- pages ---------- */
-function pHome(){const u=me(),done=Object.keys(progress()).length;
- return `<section class="hero"><h1>শ্রেণি ১–১২, সম্পূর্ণ বাংলায়<br>ডিজিটাল পাঠ্যবই 📖</h1>
- <p>প্রতিটি অধ্যায়ে ধাপে ধাপে পাঠ, উদাহরণ, MCQ কুইজ, ছোট ও সৃজনশীল প্রশ্ন — মোবাইলেই, login ছাড়াই পড়া যায়। Progress রাখতে free account খুলুন।</p>
- <p><a class="btn gold" href="#/classes">🎓 শ্রেণি বেছে পড়া শুরু করুন</a> <a class="btn ghost" href="#/library">📚 বইঘর</a></p></section>
- <div class="stats"><div class="stat"><b>${bn(TOT.total_books)}</b>বই</div><div class="stat"><b>${bn(TOT.total_lessons)}</b>পাঠ</div>
- <div class="stat"><b>${bn(TOT.total_mcq)}</b>MCQ প্রশ্ন</div><div class="stat"><b>১০</b>শিক্ষক</div><div class="stat"><b>${bn(done)}</b>আপনার শেষ করা পাঠ</div></div>
- ${store.get("mm_notices",[]).slice(0,2).map(n=>`<div class="notice">📢 <b>${esc(n.title)}</b> — ${esc(n.body)}</div>`).join("")}
- <h2 class="sec">🎒 শ্রেণি বেছে নিন</h2><div class="grid kid">${classCards()}</div>
- <h2 class="sec">✨ পাঠে যা যা থাকে</h2><div class="grid">
- ${[["📖","ধাপে ধাপে পাঠ","ছোট ছোট অংশে ব্যাখ্যা, উদাহরণ ও নিজে করো অনুশীলনী।"],["❓","কুইজ ও প্রশ্ন","MCQ-তে সাথে সাথে উত্তর ও ব্যাখ্যা, ছোট ও সৃজনশীল প্রশ্নের সমাধান।"],["🔤","Vocabulary ও Formula","শ্রেণিভিত্তিক English শব্দ, গণিত-বিজ্ঞানের সূত্র ও chemistry বিক্রিয়া।"],["▶️","ভিডিও পাঠ","অধ্যায়ভিত্তিক ভিডিও লাইব্রেরি (ধীরে ধীরে যোগ হচ্ছে)।"],["📈","Progress tracking","কোন পাঠ শেষ, কুইজে কত পেলেন — সব dashboard-এ।"],["👨‍🏫","শিক্ষক প্যানেল","Megamind-এর ১০ জন শিক্ষকের সরাসরি তত্ত্বাবধান।"]].map(f=>`<div class="card"><h3>${f[0]} ${f[1]}</h3><p class="mut">${f[2]}</p></div>`).join("")}</div>
- <h2 class="sec">🏫 Megamind Educare-এ ভর্তি চলছে</h2><div class="card"><p>শ্রেণি ৬–১০ (সহ সব শ্রেণি) — Joramtol, Kumira, Sitakunda। কল করুন: <a href="tel:+8801836923013"><b>01836-923013</b></a> | <a href="tel:+8801854165959"><b>01854-165959</b></a></p>
- <a class="btn maroon" href="#/register">Free account খুলুন</a> <a class="btn ghost" href="#/teachers">শিক্ষকদের দেখুন</a></div>`}
-function pAbout(){return `<h1>আমাদের সম্পর্কে</h1><div class="card"><p><b>Megamind Educare</b> (Since 2017) — Sitakunda-র Kumira, Joramtol-এ অবস্থিত শিক্ষা প্রতিষ্ঠান। এই ওয়েবসাইটে শ্রেণি ১–১২-এর বাংলা ও English Version-এর ${bn(TOT.total_books)}টি বইয়ের ${bn(TOT.total_lessons)}টি পাঠ ও ${bn(TOT.total_mcq)}টি MCQ সবার জন্য খোলা রাখা হয়েছে।</p>
-<p>প্রতিটি পাঠ নিজস্ব ভাষায় লেখা: ব্যাখ্যা, উদাহরণ, সাধারণ ভুল, নিজে করো, MCQ (উত্তর+ব্যাখ্যা), ছোট ও সৃজনশীল প্রশ্ন। এটি NCTB পাঠ্যবইয়ের বিকল্প নয় — বইয়ের পড়া সহজ করার সহায়ক।</p>
-<p>ছোটদের (শ্রেণি ১–৫) জন্য রঙিন ও সহজ, বড়দের (৯–১২) জন্য পরিষ্কার পরীক্ষা-কেন্দ্রিক সাজানো।</p>
-<p>📞 <a href="tel:+8801836923013">01836-923013</a> | <a href="tel:+8801854165959">01854-165959</a></p></div>`}
-function pClasses(){return `<h1>🎓 সব শ্রেণি</h1><p class="mut">ছোটদের রঙিন, বড়দের পরিষ্কার — নিজের শ্রেণি বেছে নিন।</p><div class="grid kid">${classCards()}</div>`}
-function filterBar(q){const subs=[...new Set(BOOKS.map(b=>b.subject).filter(Boolean))].sort();
- return `<form class="filters" onsubmit="event.preventDefault();const f=new FormData(this);location.hash='#/library?'+new URLSearchParams(f)">
- <input name="q" placeholder="বই/বিষয় খুঁজুন" value="${esc(q.get("q")||"")}">
- <select name="class"><option value="">সব শ্রেণি</option>${CLASSES.map(c=>`<option value="${c}" ${q.get("class")===c?"selected":""}>শ্রেণি ${clabel(c)}</option>`).join("")}</select>
- <select name="version"><option value="">BV + EV</option><option ${q.get("version")==="Bangla"?"selected":""}>Bangla</option><option ${q.get("version")==="English"?"selected":""}>English</option></select>
- <select name="subject"><option value="">সব বিষয়</option>${subs.map(s=>`<option ${q.get("subject")===s?"selected":""}>${esc(s)}</option>`).join("")}</select>
- <button class="btn sm">ফিল্টার</button></form>`}
+function statsStrip(){return `<div class="statsstrip">
+ <div class="st"><span class="sic">📚</span><span><b>${bn(TOT.total_books)}</b><small>বই • Textbooks</small></span></div>
+ <div class="st"><span class="sic">🎓</span><span><b>${bn(TOT.total_lessons)}</b><small>লেসন • Chapter Lessons</small></span></div>
+ <div class="st"><span class="sic">📝</span><span><b>${bn(TOT.total_mcq)}</b><small>MCQ • Practice Questions</small></span></div>
+ <div class="st"><span class="sic">🏫</span><span><b>১২</b><small>শ্রেণি • Class 1–12</small></span></div></div>`}
+function pHome(){const u=me(),done=Object.keys(progress()).length,last=lastLesson();
+ const notices=store.get("mm_notices",[]).slice(0,2);
+ const cont=last?`<div class="continuecard"><span class="playbtn">▶</span>
+   <div style="flex:1;min-width:0"><b style="font-size:18px">${esc(last.book.book)}</b>
+   <div class="mut">শ্রেণি ${clabel(last.book.class)} • অধ্যায় ${bn(last.ci+1)} • পাঠ ${bn(last.li+1)} পর্যন্ত পড়েছো</div>
+   <div class="bar" style="margin-top:8px"><i style="width:${last.book.lessons?Math.min(100,Math.round(bookDone(last.bi)/last.book.lessons*100)):0}%"></i></div>
+   <small class="mut">এই বইয়ে ${bn(bookDone(last.bi))}/${bn(last.book.lessons)} পাঠ শেষ • মোট শেষ করা পাঠ ${bn(done)}টি</small></div>
+   <a class="btn maroon sm" href="${last.href}">চালিয়ে যাও →</a></div>`:"";
+ return `
+ <!-- mobile greeting -->
+ <div class="only-mobile"><div class="mgreet"><div>
+  <h1>আসসালামু<br>আলাইকুম 👋</h1><p class="mut" style="margin:2px 0 0;font-size:16.5px">আজ কী শিখবে, বন্ধু? 😊</p></div>
+  <div>${mascotSVG(96)}</div></div>
+  <form class="searchbar" style="margin-top:14px" onsubmit="event.preventDefault();location.hash='#/search?q='+encodeURIComponent(this.q.value)">
+   <div class="sbox"><input name="q" placeholder="বই, অধ্যায় বা MCQ খুঁজুন..."><button class="btn sm" type="submit">খুঁজুন</button></div></form>
+  <div class="mbanner"><span class="pill">ক্লাস ১–১২</span><h2>সব বই এক জায়গায়!</h2>
+   <p style="margin:0 0 13px;opacity:.94">বাংলা, English, গণিতসহ সব বিষয় — ${bn(TOT.total_books)} বই, ${bn(TOT.total_lessons)} পাঠ</p>
+   <a class="btn gold sm" href="#/library">এখনই শুরু করো ›</a>
+   <div style="position:absolute;right:6px;bottom:-8px;opacity:.95">${mascotSVG(104)}</div></div>
+ </div>
+ <!-- desktop hero -->
+ <section class="hero only-desktop"><div>
+  <span class="badge">⭐ বাংলাদেশের শিক্ষার্থীদের জন্য ডিজিটাল পাঠশালা</span>
+  <h1><span class="t1">শেখা হোক</span><span class="t2">আনন্দময়<svg viewBox="0 0 300 14" preserveAspectRatio="none"><path d="M4 10Q150-4 296 8" stroke="#f2a104" stroke-width="6" fill="none" stroke-linecap="round"/></svg></span></h1>
+  <p class="sub">১ম থেকে ১২শ শ্রেণি পর্যন্ত সকল পাঠ্যপুস্তক, অধ্যায়ভিত্তিক লেসন ও MCQ এখন এক জায়গায় — সহজ, সুন্দর ও সম্পূর্ণ ফ্রি।</p>
+  <div class="cta"><a class="btn maroon" href="#/classes">পড়া শুরু করো <span style="background:rgba(255,255,255,.25);border-radius:50%;width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center">→</span></a>
+  <a class="btn ghost" href="#/library">📖 সব বই দেখো</a></div>
+  <div class="trust"><span>📚 ${bn(TOT.total_books)} বই • ${bn(TOT.total_lessons)} পাঠ</span>
+  <span>🛡️ NCTB সিলেবাস অনুসরণে তৈরি</span><span>▶️ login ছাড়াই পড়া যায়</span></div>
+ </div>
+ <div class="heroart"><div class="arch">${heroSVG()}</div>
+  <div class="fcard fc1"><span class="fic" style="background:#fde8ec">🎓</span><span><b>সব পাঠ্যবই</b><small>${bn(TOT.total_books)}টি বই, শ্রেণি ১–১২</small></span></div>
+  <div class="fcard fc2"><span class="fic" style="background:#fdf0d2">🏆</span><span><b>MCQ প্র্যাকটিস</b><small>${bn(TOT.total_mcq)}টি প্রশ্ন</small></span></div>
+  ${done?`<div class="fcard fc3"><span class="fic" style="background:#e6f3f1">📈</span><span style="flex:1"><b>তোমার পড়া</b><small>${bn(done)}টি পাঠ শেষ করেছো</small><span class="bar" style="display:block;margin-top:6px"><i style="width:${Math.min(100,Math.round(done/TOT.total_lessons*100))}%"></i></span></span></div>`
+        :`<div class="fcard fc3"><span class="fic" style="background:#e6f3f1">🌱</span><span><b>আজই শুরু করো</b><small>প্রথম পাঠ পড়লেই progress দেখাবে</small></span></div>`}
+ </div></section>
+ ${notices.map(n=>`<div class="notice">📢 <b>${esc(n.title)}</b> — ${esc(n.body)}</div>`).join("")}
+ <div class="sechead"><div><h2 class="sec">শ্রেণি অনুযায়ী <span class="hl">বই বেছে নাও</span></h2>
+ <p class="secsub">তোমার শ্রেণি সিলেক্ট করো এবং শুরু করো তোমার পড়া</p></div>
+ <a href="#/classes" style="font-weight:700">সব শ্রেণি দেখো →</a></div>
+ <div class="classgrid">${classCards12()}</div>
+ ${statsStrip()}
+ ${cont?`<h2 class="sec">পড়া <span class="hl">চালিয়ে যাও</span></h2><p class="secsub">যেখানে থেমেছিলে, সেখান থেকেই আবার শুরু করো</p>${cont}`:""}
+ <div class="tile2 only-mobile">
+  <a class="tile" style="background:#e2f2ee" href="#/mcq"><span class="tic" style="background:var(--teal)">📝</span><span><b>MCQ টেস্ট</b><small>প্রতিদিন প্র্যাকটিস</small></span><span style="margin-left:auto">›</span></a>
+  <a class="tile" style="background:#fdeadd" href="#/library"><span class="tic" style="background:var(--maroon)">📚</span><span><b>সব বই</b><small>বই • পাঠ • নোট</small></span><span style="margin-left:auto">›</span></a>
+ </div>
+ <h2 class="sec">পাঠে <span class="hl">যা যা থাকে</span></h2><p class="secsub">প্রতিটি অধ্যায় সাজানো ধাপে ধাপে — বুঝে বুঝে পড়ার জন্য</p>
+ <div class="grid">
+ ${[["📖","#e6f3f1","ধাপে ধাপে পাঠ","ছোট ছোট অংশে সহজ ব্যাখ্যা, উদাহরণ, সাধারণ ভুল আর নিজে করো অনুশীলনী।","#/classes","পড়া শুরু করো"],
+    ["❓","#fde8ec","কুইজ ও প্রশ্ন","MCQ-তে সাথে সাথে উত্তর ও ব্যাখ্যা, স্কোরসহ। ছোট ও সৃজনশীল প্রশ্নের সমাধানও আছে।","#/mcq","MCQ টেস্ট দাও"],
+    ["🔤","#fdf0d2","Vocabulary ও Formula","শ্রেণিভিত্তিক ১,৩৫০ English শব্দ আর ৫৮৪ সূত্র ও রাসায়নিক বিক্রিয়া এক জায়গায়।","#/resources","রিসোর্স দেখো"],
+    ["👨‍🏫","#efe9fd","শিক্ষক প্যানেল","Megamind Educare-এর ১০ জন শিক্ষক — সরাসরি ভর্তি ও পড়ার জন্য যোগাযোগ করো।","#/teachers","শিক্ষকদের দেখো"]]
+  .map(f=>`<div class="card feat"><div class="fic2" style="background:${f[1]}">${f[0]}</div><h3>${f[2]}</h3><p class="mut">${f[3]}</p><a href="${f[4]}" style="font-weight:700">${f[5]} →</a></div>`).join("")}
+ </div>
+ <h2 class="sec">Megamind Educare-এ <span class="hl">ভর্তি চলছে</span></h2>
+ <div class="card" style="display:flex;gap:20px;flex-wrap:wrap;align-items:center">
+  <div style="flex:1;min-width:250px"><p style="margin-top:0;font-size:17px">শ্রেণি ৬–১০সহ সব শ্রেণি — Joramtol, Kumira, Sitakunda, Chattogram।<br>
+  কল করুন: <a href="tel:+8801836923013"><b>01836-923013</b></a> | <a href="tel:+8801854165959"><b>01854-165959</b></a></p>
+  <a class="btn maroon" href="#/register">Free account খুলুন</a> <a class="btn ghost" href="#/teachers">শিক্ষকদের দেখুন</a></div>
+  ${teacherCard(TEACHERS[0],0)}${teacherCard(TEACHERS[1],1)}
+ </div>`}
+function pAbout(){return `<div class="pagehead"><span class="badge">🏫 Megamind Educare • Since 2017</span>
+ <h1>আমাদের <span class="m">সম্পর্কে</span></h1></div>
+ <div class="card" style="line-height:1.85;font-size:17px">
+ <p><b>Megamind Educare</b> — Sitakunda-র Kumira, Joramtol-এ অবস্থিত শিক্ষা প্রতিষ্ঠান। এই ওয়েবসাইটে শ্রেণি ১–১২-এর বাংলা ও English Version-এর ${bn(TOT.total_books)}টি বইয়ের ${bn(TOT.total_lessons)}টি পাঠ ও ${bn(TOT.total_mcq)}টি MCQ সবার জন্য ফ্রি।</p>
+ <p>প্রতিটি পাঠ নিজস্ব ভাষায় লেখা: ব্যাখ্যা, উদাহরণ, সাধারণ ভুল, নিজে করো, MCQ (উত্তর+ব্যাখ্যা), ছোট ও সৃজনশীল প্রশ্ন। এটি NCTB পাঠ্যবইয়ের বিকল্প নয় — বইয়ের পড়া সহজ করার সহায়ক, NCTB সিলেবাস অনুসরণে তৈরি।</p>
+ <p>ছোটদের (শ্রেণি ১–৫) জন্য রঙিন ও সহজ, বড়দের (৬–১২) জন্য পরিষ্কার পরীক্ষা-কেন্দ্রিক সাজানো।</p>
+ <p>📍 Joramtol, Kumira, Sitakunda, Chattogram<br>📞 <a href="tel:+8801836923013"><b>01836-923013</b></a> | <a href="tel:+8801854165959"><b>01854-165959</b></a></p>
+ <p><a class="btn maroon" href="#/teachers">শিক্ষক প্যানেল দেখুন</a> <a class="btn ghost" href="#/contact">যোগাযোগ</a></p></div>
+ ${statsStrip()}`}
+function pClasses(){return `<div class="pagehead"><span class="badge">🎒 ক্লাস ১–১২</span>
+ <h1>শ্রেণি অনুযায়ী <span class="m">বই বেছে নাও</span></h1>
+ <p class="secsub">ছোটদের রঙিন, বড়দের পরিষ্কার — নিজের শ্রেণি বেছে নাও। নবম–দশম ও একাদশ–দ্বাদশের বই একসাথে সাজানো।</p></div>
+ <div class="classgrid">${classCards12()}</div>${statsStrip()}`}
 function filteredBooks(q){const t=(q.get("q")||"").toLowerCase();
  return BOOKS.map((b,i)=>[b,i]).filter(([b])=>(!q.get("class")||b.class===q.get("class"))&&(!q.get("subject")||b.subject===q.get("subject"))&&
- (!q.get("version")||b.version.toLowerCase().includes(q.get("version").toLowerCase()))&&(!t||(b.book+" "+b.subject+" শ্রেণি "+b.class).toLowerCase().includes(t)))}
+ (!q.get("version")||b.version.toLowerCase().includes(q.get("version").toLowerCase()))&&(!t||(b.book+" "+(b.subject||"")+" শ্রেণি "+b.class+" class "+b.class).toLowerCase().includes(t)))}
+const TOPSUBJ=[["গণিত","#2563eb"],["বাংলা","#16a34a"],["English","#7c3aed"],["বিজ্ঞান","#0d9488"],["তথ্য ও যোগাযোগ প্রযুক্তি","#f97316"]];
 function pLibrary(q){const list=filteredBooks(q);
- return `<h1>📚 বইঘর (Book Library)</h1>${filterBar(q)}<p class="mut">${bn(list.length)}টি বই পাওয়া গেছে</p>
- <div class="grid">${list.slice(0,120).map(([b,i])=>bookCard(b,i)).join("")||"<p>কোনো বই মেলেনি।</p>"}</div>
- ${list.length>120?`<p class="mut">প্রথম ১২০টি দেখানো হলো — ফিল্টার করে ছোট করুন।</p>`:""}`}
+ const page=Math.max(1,parseInt(q.get("page")||"1")||1),per=20,pages=Math.max(1,Math.ceil(list.length/per));
+ const cur=Math.min(page,pages),slice=list.slice((cur-1)*per,cur*per);
+ const totalCh=BOOKS.reduce((a,b)=>a+b.chapters_count,0);
+ const link=(patch)=>{const p=new URLSearchParams(q);Object.entries(patch).forEach(([k,v])=>v?p.set(k,v):p.delete(k));return "#/library?"+p};
+ let classChips=`<a class="chip ${!q.get("class")?"on":""}" href="${link({class:"",page:""})}">সব</a>`;
+ for(let n=1;n<=12;n++){const k=classKey(n);
+  classChips+=`<a class="chip ${q.get("class")===k?"on":""}" href="${link({class:k,page:""})}">Class ${n}</a>`}
+ const subjChips=`<a class="chip ${!q.get("subject")?"ont":""}" href="${link({subject:"",page:""})}">▦ সব বিষয়</a>`+
+  TOPSUBJ.map(([s,c])=>`<a class="chip ${q.get("subject")===s?"ont":""}" href="${link({subject:s,page:""})}"><span class="dot" style="background:${c}"></span>${s==="তথ্য ও যোগাযোগ প্রযুক্তি"?"ICT":s}</a>`).join("");
+ const subs=[...new Set(BOOKS.map(b=>b.subject).filter(Boolean))].sort();
+ let pager="";if(pages>1){const nums=[...new Set([1,2,3,cur-1,cur,cur+1,pages].filter(n=>n>=1&&n<=pages))].sort((a,b)=>a-b);
+  pager=`<div class="pager">${cur>1?`<a href="${link({page:cur-1})}">‹</a>`:""}`+
+   nums.map((n,idx)=>(idx&&n-nums[idx-1]>1?"<span>…</span>":"")+`<a class="${n===cur?"on":""}" href="${link({page:n})}">${bn(n)}</a>`).join("")+
+   `${cur<pages?`<a href="${link({page:cur+1})}">›</a>`:""}<span style="border:0;background:transparent">মোট ${bn(list.length)}টি বই দেখানো হচ্ছে</span></div>`}
+ return `<div class="shelfhead"><span class="badge">📚 ডিজিটাল টেক্সটবুক লাইব্রেরি • NCTB সিলেবাস অনুসরণে</span>
+ <div style="display:flex;gap:22px;flex-wrap:wrap;align-items:flex-end;justify-content:space-between">
+ <div style="flex:1;min-width:280px"><h1><span class="m">বইয়ের তাক</span> তোমার সব পাঠ্যবই, <span class="g">এক জায়গায়</span></h1>
+ <p class="secsub" style="margin-bottom:0">ক্লাস ১ থেকে ১২ পর্যন্ত সব বিষয়ের ডিজিটাল বই পড়ো, অধ্যায় অনুযায়ী এগিয়ে যাও এবং তোমার অগ্রগতি ট্র্যাক করো।</p></div>
+ <div class="shelfstats"><div class="ss"><b>${bn(TOT.total_books)}</b><small>ডিজিটাল বই</small></div>
+ <div class="ss"><b>১–১২</b><small>শ্রেণি</small></div>
+ <div class="ss"><b>${bn(totalCh)}</b><small>অধ্যায়</small></div></div></div></div>
+ <form class="searchbar" onsubmit="event.preventDefault();const f=new FormData(this);const p=new URLSearchParams(location.hash.split('?')[1]||'');p.set('q',f.get('q'));p.set('version',f.get('version'));p.set('subject',f.get('subject'));p.delete('page');location.hash='#/library?'+p">
+  <div class="sbox"><input name="q" placeholder="বই, বিষয় বা অধ্যায় খুঁজুন... যেমন: গণিত, বিজ্ঞান" value="${esc(q.get("q")||"")}">
+  <button class="btn maroon sm" type="submit" style="padding:10px 22px">খুঁজুন 🔍</button></div>
+  <select name="subject"><option value="">সব বিষয় (ফিল্টার)</option>${subs.map(s=>`<option ${q.get("subject")===s?"selected":""}>${esc(s)}</option>`).join("")}</select>
+  <select name="version"><option value="">BV + EV</option><option ${q.get("version")==="Bangla"?"selected":""}>Bangla</option><option ${q.get("version")==="English"?"selected":""}>English</option></select>
+ </form>
+ <div class="chips"><span class="clab">শ্রেণি নির্বাচন করুন:</span>${classChips}</div>
+ <div class="chips"><span class="clab">বিষয়:</span>${subjChips}</div>
+ <p class="mut" style="margin:16px 0 0;font-weight:600">${bn(list.length)}টি বই পাওয়া গেছে${pages>1?` • পৃষ্ঠা ${bn(cur)}/${bn(pages)}`:""}</p>
+ <div class="shelfgrid">${slice.map(([b,i])=>bookCard(b,i)).join("")||"<p>কোনো বই মেলেনি। ফিল্টার বদলে আবার চেষ্টা করো।</p>"}</div>
+ ${pager}`}
 function pSearch(q){const t=(q.get("q")||"").toLowerCase();const books=filteredBooks(new URLSearchParams({q:t}));
- const chapters=[];BOOKS.forEach((b,bi)=>b.chapters.forEach((c,ci)=>{if(c.title.toLowerCase().includes(t))chapters.push([b,bi,c,ci])}));
- return `<h1>🔍 “${esc(q.get("q")||"")}” — ফলাফল</h1><h2 class="sec">বই (${bn(books.length)})</h2>
- <div class="grid">${books.slice(0,60).map(([b,i])=>bookCard(b,i)).join("")||"<p class=mut>বই মেলেনি</p>"}</div>
+ const chapters=[];if(t)BOOKS.forEach((b,bi)=>b.chapters.forEach((c,ci)=>{if(c.title.toLowerCase().includes(t))chapters.push([b,bi,c,ci])}));
+ return `<div class="pagehead"><span class="badge">🔍 খোঁজার ফলাফল</span><h1>“${esc(q.get("q")||"")}”</h1></div>
+ <form class="searchbar" onsubmit="event.preventDefault();location.hash='#/search?q='+encodeURIComponent(this.q.value)">
+  <div class="sbox"><input name="q" placeholder="বই, বিষয় বা অধ্যায় খুঁজুন..." value="${esc(q.get("q")||"")}"><button class="btn maroon sm" type="submit" style="padding:10px 22px">খুঁজুন 🔍</button></div></form>
+ <h2 class="sec">বই (${bn(books.length)})</h2>
+ <div class="shelfgrid">${books.slice(0,20).map(([b,i])=>bookCard(b,i)).join("")||"<p class=mut>বই মেলেনি</p>"}</div>
+ ${books.length>20?`<p><a class="btn ghost" href="#/library?q=${encodeURIComponent(q.get("q")||"")}">সব ${bn(books.length)}টি বই বইয়ের তাকে দেখো →</a></p>`:""}
  <h2 class="sec">অধ্যায় (${bn(chapters.length)})</h2><div class="grid">${chapters.slice(0,60).map(([b,bi,c,ci])=>`<div class="card"><span class="tag">শ্রেণি ${clabel(b.class)}</span><h3><a href="#/chapter/${bi}/${ci}">${esc(c.title)}</a></h3><p class="mut">${esc(b.book)}</p></div>`).join("")||"<p class=mut>অধ্যায় মেলেনি</p>"}</div>`}
 function pClass(c){const bs=BOOKS.map((b,i)=>[b,i]).filter(([b])=>b.class===c);if(!bs.length)return p404();
  const subs=[...new Set(bs.map(([b])=>b.subject).filter(Boolean))];
+ const junior=["1","2","3","4","5"].includes(c);
  return `${crumb([["হোম","#/"],["শ্রেণি","#/classes"],["শ্রেণি "+clabel(c)]])}
- <h1>শ্রেণি ${clabel(c)} ${["1","2","3","4","5"].includes(c)?"🎈":"📘"}</h1>
- <p class="mut">${bn(bs.length)} বই • ${bn(bs.reduce((a,[b])=>a+b.lessons,0))} পাঠ • ${bn(bs.reduce((a,[b])=>a+b.mcq,0))} MCQ</p>
- <h2 class="sec">বিষয়</h2><p>${subs.map(s=>`<a class="tag" href="#/subject/${c}/${encodeURIComponent(s)}">${esc(s)}</a>`).join(" ")}</p>
- <h2 class="sec">সব বই</h2><div class="grid">${bs.map(([b,i])=>bookCard(b,i)).join("")}</div>`}
+ <div class="pagehead"><span class="badge">${junior?"🎈 ছোটদের রঙিন পড়া":"📘 পরীক্ষা-কেন্দ্রিক পড়া"}</span>
+ <h1>শ্রেণি <span class="m">${clabel(c)}</span></h1>
+ <p class="secsub">${bn(bs.length)} বই • ${bn(bs.reduce((a,[b])=>a+b.lessons,0))} পাঠ • ${bn(bs.reduce((a,[b])=>a+b.mcq,0))} MCQ</p></div>
+ <div class="chips"><span class="clab">বিষয়:</span>${subs.map(s=>`<a class="chip" href="#/subject/${c}/${encodeURIComponent(s)}"><span class="dot" style="background:${subjStyle({subject:s,book:s}).dot}"></span>${esc(s)}</a>`).join("")}</div>
+ <h2 class="sec">সব বই</h2><div class="shelfgrid">${bs.map(([b,i])=>bookCard(b,i)).join("")}</div>`}
 function pSubject(c,s){const bs=BOOKS.map((b,i)=>[b,i]).filter(([b])=>b.class===c&&b.subject===s);
- return `${crumb([["হোম","#/"],["শ্রেণি "+clabel(c),"#/class/"+c],[s]])}<h1>${esc(s)} — শ্রেণি ${clabel(c)}</h1>
- <div class="grid">${bs.map(([b,i])=>bookCard(b,i)).join("")||"<p>বই নেই</p>"}</div>`}
-function pBook(i){const b=BOOKS[i];if(!b)return p404();const p=progress();
- return `${crumb([["হোম","#/"],["শ্রেণি "+clabel(b.class),"#/class/"+b.class],[b.book]])}
- <h1>${esc(b.book)}</h1><p><span class="tag">শ্রেণি ${clabel(b.class)}</span><span class="tag">${esc(b.version)}</span><span class="tag">${esc(b.subject||"")}</span></p>
- <p class="mut">${bn(b.chapters_count)} অধ্যায় • ${bn(b.lessons)} পাঠ • ${bn(b.mcq)} MCQ</p>
- <div class="grid">${b.chapters.map((c,ci)=>{const done=Object.keys(p).filter(k=>k.startsWith(i+"/"+ci+"/")).length;
-  return `<div class="card"><h3><a href="#/chapter/${i}/${ci}">অধ্যায় ${bn(c.number)}: ${esc(c.title)}</a></h3>
-  <p class="mut">${bn(c.lessons)} পাঠ • ${bn(c.mcq)} MCQ ${done?"• ✅ "+bn(done)+" পাঠ শেষ":""}</p>
-  <div class="bar"><i style="width:${c.lessons?Math.round(done/c.lessons*100):0}%"></i></div>
-  <p><a class="btn sm" href="#/chapter/${i}/${ci}">অধ্যায় খুলুন</a></p></div>`}).join("")}</div>`}
-async function pChapter(i,ci){const b=BOOKS[i],ch=b&&b.chapters[ci];if(!ch)return p404();
- const t=await loadChapter(i,ci);
- const head=`${crumb([["হোম","#/"],["শ্রেণি "+clabel(b.class),"#/class/"+b.class],[b.book,"#/book/"+i],["অধ্যায় "+bn(ch.number)]])}
- <h1>অধ্যায় ${bn(ch.number)}: ${esc(ch.title)}</h1><p class="mut">${esc(b.book)} • শ্রেণি ${clabel(b.class)} • ${bn(ch.lessons)} পাঠ • ${bn(ch.mcq)} MCQ</p>`;
- if(!t)return head+`<div class="notice">এই অধ্যায়ের পূর্ণ পাঠ এই preview-তে embedded নেই। সম্পূর্ণ site-এ data ফোল্ডারসহ deploy করলে সব ${bn(TOT.total_lessons)} পাঠ খুলবে (দেখুন DEPLOYMENT-GUIDE)। নমুনা হিসেবে <a href="#/chapter/${SAMPLE_FIRST[0]}/${SAMPLE_FIRST[1]}">এই অধ্যায়টি</a> পড়ে দেখুন।</div>`;
- const pc=parseChapter(t),p=progress();
- return head+`<div class="lesson">${md(pc.intro)}</div>
- <h2 class="sec">📖 পাঠসমূহ</h2><div class="grid">${pc.lessons.map((l,li)=>`<div class="card"><h3><a href="#/lesson/${i}/${ci}/${li}">${esc(l.title)}</a></h3>
- <p>${p[i+"/"+ci+"/"+li]?"✅ শেষ করেছেন":"⏳ বাকি"} </p><a class="btn sm" href="#/lesson/${i}/${ci}/${li}">পড়ুন →</a></div>`).join("")}</div>
- <h2 class="sec">❓ MCQ কুইজ (${bn(pc.mcq.length)}টি)</h2><div id="quiz">${pc.mcq.map((m,qi)=>quizQ(m,qi)).join("")||"<p class=mut>MCQ নেই</p>"}</div>
- ${pc.mcq.length?`<p><button class="btn gold" onclick="scoreQuiz(${i},${ci},${pc.mcq.length})">✅ ফলাফল দেখুন</button> <span id="qscore"></span></p>`:""}
- <h2 class="sec">✍️ ছোট প্রশ্ন (${bn(pc.short.length)})</h2>${pc.short.map(x=>qaCard(x)).join("")||"<p class=mut>নেই</p>"}
- <h2 class="sec">🧩 সৃজনশীল প্রশ্ন (${bn(pc.creative.length)})</h2>${pc.creative.map(x=>qaCard(x)).join("")||"<p class=mut>নেই</p>"}
- <p class="mut">তথ্যসূত্র: NCTB পাঠ্যক্রম অনুসরণে, ${esc(b.book)}, অধ্যায় ${bn(ch.number)}। ব্যাখ্যা Megamind Educare-এর নিজস্ব।</p>`}
-function quizQ(m,qi){return `<div class="q" data-ans="${m.ans}"><b>${bn(qi+1)}. ${esc(m.q)}</b>
+ return `${crumb([["হোম","#/"],["শ্রেণি "+clabel(c),"#/class/"+c],[s]])}
+ <div class="pagehead"><h1>${esc(s)} <span class="m">— শ্রেণি ${clabel(c)}</span></h1></div>
+ <div class="shelfgrid">${bs.map(([b,i])=>bookCard(b,i)).join("")||"<p>বই নেই</p>"}</div>`}
+function pBook(i){const b=BOOKS[i];if(!b)return p404();const p=progress();const st=subjStyle(b);const done=bookDone(i);
+ return `${crumb([["হোম","#/"],["বইয়ের তাক","#/library"],["শ্রেণি "+clabel(b.class),"#/class/"+b.class],[b.book]])}
+ <div class="card" style="display:flex;gap:24px;flex-wrap:wrap;align-items:center;padding:26px">
+  <div style="width:190px;flex:none"><div class="cover" style="background:linear-gradient(150deg,${st.c},${st.c2});min-height:230px">
+   <span class="cbadge">👤 Class ${esc(b.class)}</span><div class="cdeco">${st.deco}</div>
+   <div class="ctitle">${esc(b.book)}</div><div class="csub">${esc(b.subject||"")}</div>
+   <div class="cfoot">শ্রেণি ${clabel(b.class)} • ${esc(b.version)}</div></div></div>
+  <div style="flex:1;min-width:260px"><h1 style="margin:4px 0 8px;font-size:clamp(28px,4vw,42px)">${esc(b.book)}</h1>
+  <p><span class="tag">শ্রেণি ${clabel(b.class)}</span><span class="tag gold">${esc(b.version)}</span><span class="tag maroon">${esc(b.subject||"")}</span></p>
+  <p class="mut" style="font-size:17px">${bn(b.chapters_count)} অধ্যায় • ${bn(b.lessons)} পাঠ • ${bn(b.mcq)} MCQ</p>
+  ${done?`<div class="bar" style="max-width:420px"><i style="width:${Math.min(100,Math.round(done/b.lessons*100))}%"></i></div>
+  <p><b style="color:var(--teal)">পড়া হয়েছে ${bn(Math.min(100,Math.round(done/b.lessons*100)))}%</b> <span class="mut">(${bn(done)}/${bn(b.lessons)} পাঠ শেষ)</span></p>`:""}
+  <p><a class="btn maroon" href="#/chapter/${i}/0">${done?"পড়া চালিয়ে যান":"প্রথম অধ্যায় থেকে শুরু করুন"} →</a>
+  <a class="btn ghost" href="#/mcq?class=${b.class}">MCQ টেস্ট</a></p></div></div>
+ <h2 class="sec">অধ্যায়সমূহ</h2>
+ <div class="grid">${b.chapters.map((c,ci)=>{const d=Object.keys(p).filter(k=>k.startsWith(i+"/"+ci+"/")).length;
+  return `<div class="card chapcard"><span class="tag">অধ্যায় ${bn(c.number)}</span>
+  <h3><a href="#/chapter/${i}/${ci}">${esc(c.title)}</a></h3>
+  <p class="mut">${bn(c.lessons)} পাঠ • ${bn(c.mcq)} MCQ ${d?"• ✅ "+bn(d)+" পাঠ শেষ":""}</p>
+  <div class="bar"><i style="width:${c.lessons?Math.round(d/c.lessons*100):0}%"></i></div>
+  <a class="btn sm" href="#/chapter/${i}/${ci}">অধ্যায় খুলুন →</a></div>`}).join("")}</div>`}
+function quizQ(m,qi){return `<div class="q" data-ans="${m.ans}"><b style="font-size:17px">${bn(qi+1)}. ${esc(m.q)}</b>
  ${m.opts.map((o,oi)=>`<button class="opt" onclick="pickOpt(this,${oi})">${"কখগঘ"[oi]}) ${esc(o)}</button>`).join("")}
- <div class="exp" hidden>✅ সঠিক উত্তর: <b>${"কখগঘ"[m.ans]}) ${esc(m.opts[m.ans])}</b><br>${esc(m.exp)}</div></div>`}
+ <div class="exp" hidden>✅ সঠিক উত্তর: <b>${"কখগঘ"[m.ans]}) ${esc(m.opts[m.ans])}</b>${m.exp?"<br>"+esc(m.exp):""}</div></div>`}
 function pickOpt(btn,oi){const q=btn.closest(".q");q.dataset.pick=oi;[...q.querySelectorAll(".opt")].forEach((o,i)=>{o.classList.toggle("right",i===+q.dataset.ans);o.classList.toggle("wrong",i===oi&&oi!==+q.dataset.ans)});q.querySelector(".exp").hidden=false}
 function scoreQuiz(i,ci,total){let got=0;document.querySelectorAll("#quiz .q").forEach(q=>{if(+q.dataset.pick===+q.dataset.ans)got++});
  const pct=Math.round(got/total*100);$("qscore").innerHTML=`<b>স্কোর: ${bn(got)}/${bn(total)} (${bn(pct)}%)</b> ${pct>=80?"🎉 চমৎকার!":pct>=50?"👍 ভালো, আরেকটু অনুশীলন করুন":"💪 পাঠ আবার পড়ে চেষ্টা করুন"}`;
  const s=scores();s.push({book:BOOKS[i].book,chapter:BOOKS[i].chapters[ci].title,got,total,pct,at:new Date().toISOString()});store.set("mm_scores",s)}
 function qaCard(x){return `<div class="q"><div>${md(x.q)}</div><button class="btn sm ghost" onclick="this.nextElementSibling.hidden=!this.nextElementSibling.hidden">উত্তর দেখুন</button><div class="exp" hidden>${md(x.a)}</div></div>`}
+async function pChapter(i,ci){const b=BOOKS[i],ch=b&&b.chapters[ci];if(!ch)return p404();
+ const t=await loadChapter(i,ci);
+ const head=`${crumb([["হোম","#/"],["শ্রেণি "+clabel(b.class),"#/class/"+b.class],[b.book,"#/book/"+i],["অধ্যায় "+bn(ch.number)]])}
+ <div class="pagehead"><span class="badge">📖 ${esc(b.book)} • শ্রেণি ${clabel(b.class)}</span>
+ <h1>অধ্যায় ${bn(ch.number)}: <span class="m">${esc(ch.title)}</span></h1>
+ <p class="secsub">${bn(ch.lessons)} পাঠ • ${bn(ch.mcq)} MCQ</p></div>`;
+ if(!t)return head+`<div class="notice">এই অধ্যায়ের পাঠ এখন লোড করা যাচ্ছে না। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করো, অথবা <a href="#/book/${i}">বইয়ের পৃষ্ঠায়</a> ফিরে যাও।</div>`;
+ const pc=parseChapter(t),p=progress();
+ const intro=pc.intro.replace(/^#.*$/m,"").trim();
+ return head+`${intro?`<div class="lsec" style="margin-top:6px">${md(intro)}</div>`:""}
+ <h2 class="sec">📖 পাঠসমূহ</h2><div class="grid">${pc.lessons.map((l,li)=>`<div class="card">
+  <span class="tag ${p[i+"/"+ci+"/"+li]?"":"gold"}">${p[i+"/"+ci+"/"+li]?"✅ শেষ করেছেন":"পাঠ "+bn(li+1)}</span>
+  <h3><a href="#/lesson/${i}/${ci}/${li}">${esc(l.title.replace(/^(Lesson|পাঠ)\s*[০-৯0-9]+\s*[—–:-]\s*/,""))}</a></h3>
+  <a class="btn sm maroon" href="#/lesson/${i}/${ci}/${li}">পড়ুন →</a></div>`).join("")}</div>
+ <h2 class="sec">❓ MCQ কুইজ (${bn(pc.mcq.length)}টি)</h2><div id="quiz">${pc.mcq.map((m,qi)=>quizQ(m,qi)).join("")||"<p class=mut>MCQ নেই</p>"}</div>
+ ${pc.mcq.length?`<p><button class="btn gold" onclick="scoreQuiz(${i},${ci},${pc.mcq.length})">✅ ফলাফল দেখুন</button> <span id="qscore"></span></p>`:""}
+ <h2 class="sec">✍️ ছোট প্রশ্ন (${bn(pc.short.length)})</h2>${pc.short.map(x=>qaCard(x)).join("")||"<p class=mut>নেই</p>"}
+ <h2 class="sec">🧩 সৃজনশীল প্রশ্ন (${bn(pc.creative.length)})</h2>${pc.creative.map(x=>qaCard(x)).join("")||"<p class=mut>নেই</p>"}
+ <p class="mut">তথ্যসূত্র: NCTB সিলেবাস অনুসরণে, ${esc(b.book)}, অধ্যায় ${bn(ch.number)}। ব্যাখ্যা Megamind Educare-এর নিজস্ব ভাষায়।</p>`}
+/* MCQ test page — আসল chapter থেকে র‍্যান্ডম টেস্ট */
+async function pMcq(q){const cls=q.get("class")||"";
+ let chips=`<a class="chip ${!cls?"on":""}" href="#/mcq">সব শ্রেণি</a>`;
+ for(let n=1;n<=12;n++){const k=classKey(n);chips+=`<a class="chip ${cls===k?"on":""}" href="#/mcq?class=${k}">Class ${n}</a>`}
+ const head=`<div class="pagehead"><span class="badge">🏆 MCQ প্র্যাকটিস • ${bn(TOT.total_mcq)}টি প্রশ্ন</span>
+ <h1>MCQ <span class="m">টেস্ট</span> দাও</h1>
+ <p class="secsub">শ্রেণি বেছে নাও — যেকোনো অধ্যায় থেকে প্রশ্ন আসবে, উত্তরে সাথে সাথে ব্যাখ্যা আর শেষে স্কোর।</p></div>
+ <div class="chips">${chips}</div>
+ <p style="margin:18px 0"><button class="btn maroon" onclick="startMcqTest('${cls}')">🎲 র‍্যান্ডম টেস্ট শুরু করো</button>
+ <a class="btn ghost" href="#/library">অধ্যায় বেছে কুইজ দাও</a></p><div id="mcqtest"></div>`;
+ return head}
+async function startMcqTest(cls){const box=$("mcqtest");box.innerHTML="<p class=mut>প্রশ্ন আনা হচ্ছে…</p>";
+ const pool=BOOKS.map((b,i)=>[b,i]).filter(([b])=>!cls||b.class===cls);
+ for(let tries=0;tries<8;tries++){
+  const[b,bi]=pool[Math.floor(Math.random()*pool.length)];
+  const ci=Math.floor(Math.random()*b.chapters.length);
+  const t=await loadChapter(bi,ci);if(!t)continue;
+  const pc=parseChapter(t);if(pc.mcq.length<3)continue;
+  const qs=pc.mcq.slice(0,10);window.__mcqTest={bi,ci,total:qs.length};
+  box.innerHTML=`<div class="card" style="margin-bottom:6px"><span class="tag">শ্রেণি ${clabel(b.class)}</span>
+   <h3 style="margin:6px 0 2px">${esc(b.book)} — অধ্যায় ${bn(b.chapters[ci].number)}: ${esc(b.chapters[ci].title)}</h3>
+   <p class="mut" style="margin:0">${bn(qs.length)}টি প্রশ্ন • প্রতিটির উত্তর বেছে নাও</p></div>
+   <div id="quiz">${qs.map((m,qi)=>quizQ(m,qi)).join("")}</div>
+   <p><button class="btn gold" onclick="scoreQuiz(${bi},${ci},${qs.length})">✅ ফলাফল দেখুন</button> <span id="qscore"></span></p>
+   <p><button class="btn ghost" onclick="startMcqTest('${cls}')">🎲 আরেকটি টেস্ট</button>
+   <a class="btn ghost" href="#/chapter/${bi}/${ci}">এই অধ্যায় পড়ো</a></p>`;
+  box.scrollIntoView({behavior:"smooth"});return}
+ box.innerHTML="<div class=notice>এখন প্রশ্ন আনা যাচ্ছে না — আবার চেষ্টা করো।</div>"}
+/* ---------- lesson viewer ---------- */
+const SNUMC=["#f28bb4","#0e8574","#f2a104","#7c6bd9","#2e9e5b","#e4572e","#4361ee","#c2185b"];
+const MARKC=["#fde8a8","#c9ece4","#fbd9e8","#ddd2fb","#cdeecf","#fde0c8"];
+const WORDEMOJI=[[/গ্রাম|বাড়ি|ঘর|বিদ্যালয়|স্কুল/,"🏠"],[/পুকুর|পানি|নদী|সাঁতার/,"🦆"],[/ধান|ক্ষেত|মাঠ/,"🌾"],[/হাঁস/,"🦆"],[/গরু/,"🐄"],[/বিড়াল/,"🐱"],[/পাখি/,"🐦"],[/ফুল/,"🌸"],[/গাছ/,"🌳"],[/সূর্য/,"☀️"],[/বই|পড়া/,"📖"],[/বন্ধু/,"🤝"],[/নাম|পরিচয়/,"🪪"],[/রং/,"🎨"],[/সংখ্যা|গণনা|যোগ|বিয়োগ/,"🔢"],[/মা|বাবা|পরিবার/,"👨‍👩‍👧"]];
+function wordEmoji(w){for(const[r,e]of WORDEMOJI)if(r.test(w))return e;return "🔤"}
+function highlightWords(text,words){let h=esc(text);
+ words.slice(0,8).forEach((w,idx)=>{const word=w[0].trim();if(word.length<2)return;
+  const re=new RegExp(esc(word).replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(?=[\\s।,.!?;:]|$)","g");
+  h=h.replace(re,`<mark style="background:${MARKC[idx%MARKC.length]}">${esc(word)}</mark>`)});
+ return h.replace(/\*\*(.+?)\*\*/g,"<b>$1</b>")}
+function speakText(txt){try{const u=new SpeechSynthesisUtterance(String(txt).replace(/\*\*/g,""));
+ u.lang=/[a-zA-Z]{4,}/.test(txt)&&!/[\u0980-\u09FF]/.test(txt)?"en-US":"bn-BD";u.rate=.92;
+ speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function speakEl(btn){const el=btn.closest(".srow,.wordcard");speakText(el?el.dataset.say||el.innerText:"")}
+function speakAll(){const rows=[...document.querySelectorAll(".srow")].map(r=>r.dataset.say).filter(Boolean);
+ if(rows.length){try{speechSynthesis.cancel();
+  rows.forEach(t=>{const u=new SpeechSynthesisUtterance(t);u.lang="bn-BD";u.rate=.92;speechSynthesis.speak(u)})}catch(e){}}
+ else{const el=document.querySelector(".lessonmain");if(el)speakText(el.innerText.slice(0,1200))}}
+function adjFont(d){let s=store.get("mm_fontsize",17);s=Math.min(23,Math.max(14,s+d));store.set("mm_fontsize",s);
+ document.querySelectorAll(".stext,.lsec").forEach(el=>el.style.fontSize=s+"px")}
 async function pLesson(i,ci,li){const b=BOOKS[i],ch=b&&b.chapters[ci];if(!ch)return p404();
  const t=await loadChapter(i,ci);if(!t)return pChapter(i,ci);
  const pc=parseChapter(t),l=pc.lessons[li];if(!l)return p404();
- const key=i+"/"+ci+"/"+li,isSaved=saved().some(x=>x.key===key);
- return `${crumb([["হোম","#/"],["শ্রেণি "+clabel(b.class),"#/class/"+b.class],[b.book,"#/book/"+i],["অধ্যায় "+bn(ch.number),"#/chapter/"+i+"/"+ci],[l.title]])}
- <p class="mut">${bn(pc.lessons.length)} পাঠের ${bn(li+1)} নম্বর</p><div class="bar"><i style="width:${Math.round((li+1)/pc.lessons.length*100)}%"></i></div>
- <div class="lesson" style="margin-top:14px">${md(l.body)}</div>
- <p style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px">
- ${li>0?`<a class="btn ghost" href="#/lesson/${i}/${ci}/${li-1}">← আগের পাঠ</a>`:""}
- <button class="btn ${progress()[key]?"ghost":"gold"}" onclick="toggleDone('${key}')">${progress()[key]?"✅ শেষ (আবার খুলুন)":"✔ পাঠ শেষ করলাম"}</button>
- <button class="btn ghost" onclick='toggleSave(${JSON.stringify({key,title:l.title,book:b.book,href:"#/lesson/"+key})})'>${isSaved?"🔖 সংরক্ষিত":"🔖 সংরক্ষণ করুন"}</button>
- ${li<pc.lessons.length-1?`<a class="btn" href="#/lesson/${i}/${ci}/${li+1}">পরের পাঠ →</a>`:`<a class="btn maroon" href="#/chapter/${i}/${ci}">অধ্যায়ের কুইজ দিন ❓</a>`}</p>`}
+ const key=i+"/"+ci+"/"+li,isSaved=saved().some(x=>x.key===key),p=progress();
+ const junior=["1","2","3","4","5"].includes(b.class);
+ const cleanTitle=l.title.replace(/^(Lesson|পাঠ)\s*[০-৯0-9]+\s*[—–:-]\s*/,"").replace(/^পাঠ\s*[০-৯0-9]+\s*[:：]\s*/,"").trim();
+ window.__curLesson={key,title:cleanTitle,book:b.book,href:"#/lesson/"+key};
+ const secs=lessonSections(l.body);
+ const wordSec=secs.find(s=>/মূল শব্দ|নতুন শব্দ|শব্দার্থ|Vocabulary|Key words/i.test(s.head));
+ const words=wordSec?wordTable(wordSec.body):[];
+ const doneInChapter=pc.lessons.filter((_,x)=>p[i+"/"+ci+"/"+x]).length;
+ const pct=pc.lessons.length?Math.round(doneInChapter/pc.lessons.length*100):0;
+ const ringC=2*Math.PI*26;
+ const nextUndone=pc.lessons.findIndex((_,x)=>!p[i+"/"+ci+"/"+x]);
+ const sidebar=`<aside class="sidebar">
+  <div class="slogo">${LOGOSVG}<span class="logo"><span class="lt"><b>Megamind <span>Educare</span></b><small>শিখি • পড়ি • এগিয়ে যাই</small></span></span></div>
+  <div class="ringwrap"><svg class="ring" viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="none" stroke="#e3e8e4" stroke-width="8"/>
+   <circle cx="32" cy="32" r="26" fill="none" stroke="#0e8574" stroke-width="8" stroke-linecap="round"
+    stroke-dasharray="${ringC}" stroke-dashoffset="${ringC*(1-pct/100)}" transform="rotate(-90 32 32)"/>
+   <text x="32" y="38" text-anchor="middle" font-size="15" font-weight="700" fill="#084f45" font-family="Hind Siliguri">${bn(pct)}%</text></svg>
+   <div><b style="font-size:17px">${esc(b.subject||b.book)}</b><div class="mut" style="font-weight:600">অধ্যায় ${bn(ch.number)} অগ্রগতি<br>${bn(doneInChapter)}/${bn(pc.lessons.length)} পাঠ শেষ</div></div>
+   <span style="margin-left:auto;font-size:26px">📖</span></div>
+  <h3>☰ পাঠ তালিকা</h3>
+  ${pc.lessons.map((x,xi)=>`<a class="litem ${xi===li?"active":p[i+"/"+ci+"/"+xi]?"done":""}" href="#/lesson/${i}/${ci}/${xi}">
+   <span class="lnum">${bn(xi+1)}</span><span><small>পাঠ ${bn(xi+1)}</small><b>${esc(x.title.replace(/^(Lesson|পাঠ)\s*[০-৯0-9]+\s*[—–:-]\s*/,"").replace(/^পাঠ\s*[০-৯0-9]+\s*[:：]\s*/,""))}</b></span>
+   <span class="lst">${xi===li?"▶️":p[i+"/"+ci+"/"+xi]?"✅":"›"}</span></a>`).join("")}
+  <div class="todaycard"><b>✏️ আজকের পড়া</b>
+   <p style="margin:5px 0 10px">${nextUndone>=0?"পরের বাকি পাঠ: <b>"+esc(pc.lessons[nextUndone].title.replace(/^(Lesson|পাঠ)\s*[০-৯0-9]+\s*[—–:-]\s*/,"").replace(/^পাঠ\s*[০-৯0-9]+\s*[:：]\s*/,""))+"</b>":"এই অধ্যায়ের সব পাঠ শেষ! 🎉 এবার কুইজ দাও।"}</p>
+   <a class="btn sm maroon" href="${nextUndone>=0?"#/lesson/"+i+"/"+ci+"/"+nextUndone:"#/chapter/"+i+"/"+ci}">${nextUndone>=0?"পড়তে যাও":"কুইজ দাও"} →</a></div>
+ </aside>`;
+ const titleHtml=junior?cleanTitle.split(/\s+/).map((w,wi)=>`<span class="w${wi%4}">${esc(w)}</span>`).join(" "):esc(cleanTitle);
+ const fs=store.get("mm_fontsize",junior?19:17);
+ let bodyHtml="";
+ for(const s of secs){
+  if(wordSec&&s===wordSec)continue;
+  if(/ছবির ধারণা|svg-spec/i.test(s.head)||/^\s*svg-spec/i.test(s.body))continue;
+  const isExplain=/ব্যাখ্যা|মূল পাঠ|পাঠ্য|গল্প|Explanation/i.test(s.head);
+  if(isExplain){
+   const allLines=s.body.split("\n").map(x=>x.trim()).filter(Boolean);
+   const extra=allLines.filter(x=>/^\|/.test(x)||/^>/.test(x));
+   const lines=allLines.filter(x=>!/^\|/.test(x)&&!/^>/.test(x));
+   const sentences=[];
+   for(const line of lines){if(line.length>170&&junior){line.split(/(?<=[।.!?])\s+/).forEach(x=>x.trim()&&sentences.push(x.trim()))}
+    else sentences.push(line.replace(/^[-*]\s/,""))}
+   bodyHtml+=`<div class="sentences" style="margin-top:18px">${sentences.map((sent,si)=>
+    `<div class="srow" data-say="${esc(sent.replace(/\*\*/g,""))}"><span class="snum" style="background:${SNUMC[si%SNUMC.length]}">${bn(si+1)}</span>
+     <div class="stext" style="font-size:${fs}px">${highlightWords(sent,words)}</div>
+     <button class="spk" onclick="speakEl(this)" aria-label="শুনি">🔊</button></div>`).join("")}</div>${extra.length?`<div class="lsec" style="font-size:${fs}px">${md(extra.join("\n"))}</div>`:""}`;
+  }else{
+   const cls=/সাধারণ ভুল|সতর্ক/i.test(s.head)?" warn":/মজার|নিজে|চেষ্টা|অনুশীলন/i.test(s.head)?" fun":"";
+   const icon=/উদ্দেশ্য|শিখনফল/i.test(s.head)?"🎯 ":/উদাহরণ/i.test(s.head)?"💡 ":/সাধারণ ভুল/i.test(s.head)?"⚠️ ":/মজার/i.test(s.head)?"🎨 ":/নিজে|চেষ্টা/i.test(s.head)?"✏️ ":"";
+   bodyHtml+=`<div class="lsec${cls}" style="font-size:${fs}px">${s.head?`<h2>${icon}${esc(s.head)}</h2>`:""}${md(s.body)}</div>`;
+  }}
+ const wordsHtml=words.length?`<div class="lsec"><h2>📕 নতুন শব্দ শিখি</h2><p class="mut" style="margin-top:0">শব্দের অর্থ জানি — 🔊 চাপলে শুনতে পাবে</p>
+  <div class="wordgrid">${words.map((w,wi)=>`<div class="wordcard" data-say="${esc(w[0])}" style="background:${["#e2f5e9","#e3f0fd","#fdf0d2","#fde8ec","#efe9fd"][wi%5]}">
+   <div class="wemoji">${wordEmoji(w[0])}</div><b>${esc(w[0])}</b><small>${esc(w[1])}</small>
+   <button class="spk" onclick="speakEl(this)" aria-label="শব্দটি শুনি">🔊</button></div>`).join("")}</div></div>`:"";
+ const mini=pc.mcq.length?pc.mcq[li%pc.mcq.length]:null;
+ const miniHtml=mini?`<div class="minquiz"><h2>❓ ছোট কুইজ</h2><p class="mut" style="margin:0 0 6px">সঠিক উত্তরটি বেছে নাও (অধ্যায়ের প্রশ্ন থেকে)</p>
+  <div id="quiz">${quizQ(mini,0)}</div>
+  <p style="margin:6px 0 0"><a class="btn sm" href="#/chapter/${i}/${ci}">অধ্যায়ের সব ${bn(pc.mcq.length)}টি MCQ দাও →</a></p></div>`:"";
+ return `${crumb([["হোম","#/"],["ক্লাস "+clabel(b.class),"#/class/"+b.class],[b.subject||b.book,"#/book/"+i],["পাঠ "+bn(li+1)]])}
+ <div class="lessonlayout">${sidebar}
+ <div class="lessonmain">
+  <span class="tag maroon">ক্লাস ${clabel(b.class)} • ${esc(b.subject||b.book)} • পাঠ ${bn(li+1)}</span>
+  <h1 class="ltitle">${titleHtml}</h1>
+  <p class="mut" style="margin:2px 0 0;font-size:16.5px">📖 ${esc(b.book)} • অধ্যায় ${bn(ch.number)}: ${esc(ch.title)}</p>
+  <div class="ltools"><span class="sp"></span>
+   <button class="abtn" onclick="adjFont(-1)">A-</button><button class="abtn" onclick="adjFont(1)">A+</button>
+   <button class="abtn" onclick="speakAll()">🔊 শুনি</button>
+   <button class="btn sm" onclick="speakAll()">🔊 পুরো পাঠ শুনি ▶</button></div>
+  <div class="banner">${junior?villageBanner():subjectBanner(b)}</div>
+  ${bodyHtml}
+  ${wordsHtml}
+  ${miniHtml}
+  <div class="lnav">
+   ${li>0?`<a class="btn ghost" href="#/lesson/${i}/${ci}/${li-1}">‹ আগের পাঠ</a>`:`<a class="btn ghost" href="#/chapter/${i}/${ci}">‹ অধ্যায়</a>`}
+   <button class="btn ${p[key]?"ghost":"gold"}" onclick="toggleDone('${key}')">${p[key]?"✅ শেষ (আবার খুলুন)":"✔ পাঠ শেষ করলাম"}</button>
+   <button class="btn ghost" onclick="toggleSaveKey('${key}')">${isSaved?"🔖 সংরক্ষিত":"🔖 সংরক্ষণ করুন"}</button>
+   <span class="dots">${pc.lessons.map((_,x)=>`<i class="${x===li?"on":""}"></i>`).join("")} পৃষ্ঠা ${bn(li+1)} / ${bn(pc.lessons.length)}</span>
+   ${li<pc.lessons.length-1?`<a class="btn maroon" href="#/lesson/${i}/${ci}/${li+1}">পরের পাঠ ›</a>`:`<a class="btn maroon" href="#/chapter/${i}/${ci}">অধ্যায়ের কুইজ দিন ❓</a>`}
+  </div>
+ </div></div>`}
+/* ---------- other pages ---------- */
 function pVideos(q){const cls=q.get("class")||"";const list=[];
  BOOKS.forEach((b,bi)=>{if(cls&&b.class!==cls)return;b.chapters.slice(0,2).forEach((c,ci)=>list.push([b,bi,c,ci]))});
- return `<h1>▶️ ভিডিও লাইব্রেরি</h1><p class="mut">অধ্যায়ভিত্তিক ভিডিও ধীরে ধীরে যোগ হচ্ছে। এখন পাঠ পড়ুন, ভিডিও চাইলে অনুরোধ পাঠান — শিক্ষকরা অগ্রাধিকার দেবেন।</p>
+ return `<div class="pagehead"><span class="badge">▶️ ভিডিও লাইব্রেরি</span><h1>অধ্যায়ভিত্তিক <span class="m">ভিডিও</span></h1>
+ <p class="secsub">ভিডিও ধীরে ধীরে যোগ হচ্ছে। এখন পাঠ পড়ো, ভিডিও চাইলে অনুরোধ পাঠাও — শিক্ষকরা অগ্রাধিকার দেবেন।</p></div>
  <form class="filters" onsubmit="event.preventDefault();location.hash='#/videos?class='+this.class.value">
  <select name="class"><option value="">সব শ্রেণি</option>${CLASSES.map(c=>`<option value="${c}" ${cls===c?"selected":""}>শ্রেণি ${clabel(c)}</option>`).join("")}</select><button class="btn sm">ফিল্টার</button></form>
- <div class="grid">${list.slice(0,48).map(([b,bi,c,ci])=>`<div class="card"><div style="background:linear-gradient(135deg,var(--teal),var(--maroon));color:#fff;border-radius:12px;padding:26px;text-align:center;font-size:34px">▶️</div>
- <h3>${esc(c.title)}</h3><p class="mut">${esc(b.book)} • শ্রেণি ${clabel(b.class)}</p>
- <a class="btn sm" href="#/chapter/${bi}/${ci}">পাঠ পড়ুন</a> <button class="btn sm gold" onclick="requestVideo('${esc(b.book)}','${esc(c.title)}')">ভিডিও অনুরোধ</button></div>`).join("")}</div>`}
-function requestVideo(book,chapter){const r=store.get("mm_video_requests",[]);r.push({book,chapter,by:(me()||{}).email||"guest",at:new Date().toISOString()});store.set("mm_video_requests",r);alert("✅ ভিডিও অনুরোধ পাঠানো হয়েছে: "+chapter)}
+ <div class="grid">${list.slice(0,48).map(([b,bi,c,ci])=>`<div class="card">
+  <div style="background:linear-gradient(135deg,var(--teal),var(--maroon));color:#fff;border-radius:14px;padding:28px;text-align:center;font-size:36px">▶️</div>
+  <h3>${esc(c.title)}</h3><p class="mut">${esc(b.book)} • শ্রেণি ${clabel(b.class)}</p>
+  <a class="btn sm" href="#/chapter/${bi}/${ci}">পাঠ পড়ুন</a> <button class="btn sm gold" onclick="requestVideoIdx(${bi},${ci})">ভিডিও অনুরোধ</button></div>`).join("")}</div>`}
+function requestVideoIdx(bi,ci){const b=BOOKS[bi],c=b.chapters[ci];
+ const r=store.get("mm_video_requests",[]);r.push({book:b.book,chapter:c.title,by:(me()||{}).email||"guest",at:new Date().toISOString()});
+ store.set("mm_video_requests",r);alert("✅ ভিডিও অনুরোধ পাঠানো হয়েছে: "+c.title)}
 function pResources(q){const tab=q.get("tab")||"vocab",cls=q.get("class")||"6",t=(q.get("q")||"").toLowerCase();
  let body="";
  if(tab==="vocab"){const words=(VOCAB[cls]||[]).filter(w=>!t||w.join(" ").toLowerCase().includes(t));
   body=`<form class="filters" onsubmit="event.preventDefault();const f=new FormData(this);location.hash='#/resources?tab=vocab&'+new URLSearchParams(f)">
-  <select name="class">${Object.keys(VOCAB).map(c=>`<option ${c===cls?"selected":""}>${c}</option>`).join("")}</select>
+  <select name="class">${Object.keys(VOCAB).map(c=>`<option value="${c}" ${c===cls?"selected":""}>Class ${c}</option>`).join("")}</select>
   <input name="q" placeholder="শব্দ খুঁজুন" value="${esc(q.get("q")||"")}"><button class="btn sm">খুঁজুন</button></form>
-  <p class="mut">শ্রেণি ${clabel(cls)} — নমুনা ${bn(words.length)} শব্দ (পূর্ণ ১,৩৫০ শব্দের ফাইল deploy-এ যুক্ত হয়)</p>
-  <div class="grid">${words.map(w=>`<div class="card"><h3>${w[6]||"🔤"} ${esc(w[0])}</h3><p><b>${esc(w[1])}</b> <span class="mut">(${esc(w[2])})</span></p><p class="mut">${esc(w[3])}<br>${esc(w[4])}</p><span class="tag">${esc(w[5])}</span></div>`).join("")}</div>`}
+  <p class="mut">শ্রেণি ${clabel(cls)} — ${bn(words.length)} শব্দ (সব শ্রেণি মিলিয়ে মোট ১,৩৫০ শব্দ)</p>
+  <div class="grid">${words.map(w=>`<div class="card"><h3>${w[6]||"🔤"} ${esc(w[0])}</h3><p><b>${esc(w[1])}</b> <span class="mut">(${esc(w[2])})</span></p><p class="mut">${esc(w[3])}<br>${esc(w[4])}</p><span class="tag">${esc(w[5])}</span>
+  <button class="spk" style="float:right" onclick="speakText('${esc(w[0]).replace(/'/g,"")}')" aria-label="শুনি">🔊</button></div>`).join("")||"<p class=mut>শব্দ মেলেনি</p>"}</div>`}
  else{const fs=FORMULAS.filter(f=>!t||JSON.stringify(f).toLowerCase().includes(t));
   body=`<form class="filters" onsubmit="event.preventDefault();location.hash='#/resources?tab=formula&q='+encodeURIComponent(this.q.value)">
   <input name="q" placeholder="সূত্র খুঁজুন (যেমন: শতকরা, বিক্রিয়া)" value="${esc(q.get("q")||"")}"><button class="btn sm">খুঁজুন</button></form>
-  <p class="mut">নমুনা ${bn(fs.length)} সূত্র/বিক্রিয়া (পূর্ণ ব্যাংক: ৫৮৪ সূত্র + ১৩০ বিক্রিয়া, deploy-এ যুক্ত হয়)</p>
-  <div class="grid">${fs.map(f=>`<div class="card"><span class="tag">${esc(f.segment)}</span><span class="tag">${esc(f.chapter)}</span><h3>${esc(f.name)}</h3>
-  <p style="font-size:18px"><b>${esc(f.formula)}</b></p><p class="mut">${esc(f.variables)}<br>উদাহরণ: ${esc(f.example)}</p></div>`).join("")}</div>`}
- return `<h1>🧰 Learning Resources</h1><p><a class="btn ${tab==="vocab"?"":"ghost"}" href="#/resources?tab=vocab">🔤 Vocabulary</a>
- <a class="btn ${tab==="formula"?"":"ghost"}" href="#/resources?tab=formula">∑ Formula ও বিক্রিয়া</a></p>${body}`}
+  <p class="mut">${bn(fs.length)}টি সূত্র/বিক্রিয়া দেখানো হচ্ছে (মোট ব্যাংক: ৫৮৪ — গণিত, বিজ্ঞান, মানবিক ও রসায়ন বিক্রিয়া)</p>
+  <div class="grid">${fs.slice(0,120).map(f=>`<div class="card"><span class="tag">${esc(f.segment)}</span><span class="tag gold">${esc(f.chapter)}</span><h3>${esc(f.name)}</h3>
+  <p style="font-size:19px"><b>${esc(f.formula)}</b></p><p class="mut">${esc(f.variables)}<br>উদাহরণ: ${esc(f.example)}</p></div>`).join("")||"<p class=mut>সূত্র মেলেনি</p>"}</div>
+  ${fs.length>120?`<p class="mut">প্রথম ১২০টি দেখানো হলো — খুঁজে ছোট করো।</p>`:""}`}
+ return `<div class="pagehead"><span class="badge">🧰 Learning Resources</span>
+ <h1>Vocabulary ও <span class="m">Formula</span></h1></div>
+ <p><a class="btn ${tab==="vocab"?"maroon":"ghost"}" href="#/resources?tab=vocab">🔤 Vocabulary (১,৩৫০)</a>
+ <a class="btn ${tab==="formula"?"maroon":"ghost"}" href="#/resources?tab=formula">∑ Formula ও বিক্রিয়া (৫৮৪)</a></p>${body}`}
 function teacherCard(t,i,big){const init=t.name.split(" ").map(x=>x[0]).slice(-2).join("");
- return `<div class="card tcard"><div class="avatar">${init}<img src="${t.img}" alt="${esc(t.name)}" loading="lazy" onerror="this.remove()" style="position:absolute"></div>
- <h3>${esc(t.name)}</h3><p class="mut">${esc(t.role)}</p>${big?`<p>📚 ${esc(t.area)}<br>🏫 Megamind Educare — Since 2017<br>📍 Joramtol, Kumira, Sitakunda<br>📞 <a href="tel:+8801836923013">01836-923013</a></p>`:""}</div>`}
-function pTeachers(){return `<h1>👨‍🏫 শিক্ষক প্যানেল</h1><p class="mut">Megamind Educare-এর ১০ জন শিক্ষক</p>
+ return `<div class="card tcard" ${big?"":'style="min-width:200px"'}><div class="avatar">${init}<img src="${t.img}" alt="${esc(t.name)}" loading="lazy" onerror="this.remove()"></div>
+ <h3>${esc(t.name)}</h3><p class="mut" style="margin:0">${esc(t.role)}</p>${big?`<p>📚 ${esc(t.area)}<br>🏫 Megamind Educare — Since 2017<br>📍 Joramtol, Kumira, Sitakunda<br>📞 <a href="tel:+8801836923013">01836-923013</a></p>`:""}</div>`}
+function pTeachers(){return `<div class="pagehead"><span class="badge">👨‍🏫 শিক্ষক প্যানেল</span>
+ <h1>আমাদের <span class="m">শিক্ষকগণ</span></h1><p class="secsub">Megamind Educare-এর ১০ জন শিক্ষক</p></div>
  <div class="tgrid">${teacherCard(TEACHERS[0],0,true)}${teacherCard(TEACHERS[1],1,true)}</div>
- <div class="grid" style="margin-top:14px">${TEACHERS.slice(2).map((t,i)=>teacherCard(t,i+2)).join("")}</div>`}
-function pContact(){return `<h1>📞 যোগাযোগ</h1><div class="card" style="max-width:640px">
- <p>🏫 <b>Megamind Educare</b><br>📍 Joramtol, Kumira, Sitakunda, Chattogram<br>
+ <div class="grid" style="margin-top:16px">${TEACHERS.slice(2).map((t,i)=>teacherCard(t,i+2)).join("")}</div>
+ <div class="card" style="margin-top:20px;text-align:center"><h3>ভর্তির জন্য কল করুন</h3>
+ <p style="font-size:19px"><a href="tel:+8801836923013"><b>01836-923013</b></a> | <a href="tel:+8801854165959"><b>01854-165959</b></a></p>
+ <p class="mut">Joramtol, Kumira, Sitakunda, Chattogram</p></div>`}
+function pContact(){return `<div class="pagehead"><span class="badge">📞 যোগাযোগ</span><h1>কথা <span class="m">বলুন</span></h1></div>
+ <div class="card" style="max-width:640px">
+ <p style="font-size:17px;line-height:1.8">🏫 <b>Megamind Educare</b><br>📍 Joramtol, Kumira, Sitakunda, Chattogram<br>
  📞 <a href="tel:+8801836923013"><b>01836-923013</b></a> | <a href="tel:+8801854165959"><b>01854-165959</b></a></p>
  <form onsubmit="event.preventDefault();const f=new FormData(this);const m=store.get('mm_messages',[]);m.push(Object.fromEntries(f));store.set('mm_messages',m);this.reset();alert('✅ বার্তা পাঠানো হয়েছে (এই device-এ সংরক্ষিত; live backend যুক্ত হলে অফিসে যাবে)')">
  <div class="field"><label>নাম</label><input name="name" required></div>
  <div class="field"><label>মোবাইল</label><input name="phone" required></div>
  <div class="field"><label>বার্তা</label><textarea name="msg" rows="4" required></textarea></div>
- <button class="btn">পাঠান</button></form></div>`}
+ <button class="btn maroon">পাঠান →</button></form></div>`}
 function pLogin(){if(me())return pDashboard();
- return `<div class="card formcard"><h1>🔐 লগইন</h1>
+ return `<div class="card formcard"><div style="text-align:center">${mascotSVG(84)}</div>
+ <h1 style="text-align:center;margin:6px 0">লগইন</h1>
  <form onsubmit="doLogin(event)"><div class="field"><label>Email / মোবাইল</label><input name="email" required></div>
  <div class="field"><label>Password</label><input name="pass" type="password" required></div>
- <button class="btn" style="width:100%">লগইন করুন</button></form>
- <p class="mut">Account নেই? <a href="#/register">রেজিস্টার করুন</a> • পড়তে login লাগে না।</p><p id="lerr" style="color:#c00"></p></div>`}
+ <button class="btn maroon" style="width:100%">লগইন করুন →</button></form>
+ <p class="mut">Account নেই? <a href="#/register"><b>ফ্রি রেজিস্ট্রেশন করুন</b></a> • পড়তে login লাগে না।</p><p id="lerr" style="color:#c00"></p></div>`}
 async function doLogin(e){e.preventDefault();const f=new FormData(e.target);const h=await sha256(f.get("pass"));
  const u=users().find(x=>x.email===f.get("email").trim().toLowerCase()&&x.passHash===h);
  if(!u){$("lerr").textContent="❌ Email/password মেলেনি।";return}
  store.set("mm_session",{email:u.email});location.hash="#/dashboard";render()}
 function pRegister(){const hasAdmin=users().some(u=>u.role==="admin");
- return `<div class="card formcard"><h1>📝 রেজিস্ট্রেশন</h1>
- ${hasAdmin?"":`<div class="notice">🛠 <b>প্রথমবার setup:</b> এখনো কোনো admin নেই — নিচে role <b>Admin</b> বেছে প্রথম account-টি বানান (বিস্তারিত ADMIN-SETUP.md)।</div>`}
+ return `<div class="card formcard"><div style="text-align:center">${mascotSVG(84)}</div>
+ <h1 style="text-align:center;margin:6px 0">ফ্রি রেজিস্ট্রেশন</h1>
+ ${hasAdmin?"":`<div class="notice">🛠 <b>প্রথমবার setup:</b> এখনো কোনো admin নেই — নিচে role <b>Admin</b> বেছে প্রথম account-টি বানান।</div>`}
  <form onsubmit="doRegister(event)"><div class="field"><label>পুরো নাম</label><input name="name" required></div>
  <div class="field"><label>Email / মোবাইল</label><input name="email" required></div>
  <div class="field"><label>Password (কমপক্ষে ৬ অক্ষর)</label><input name="pass" type="password" minlength="6" required></div>
  <div class="field"><label>আমি একজন</label><select name="role"><option value="student">🎓 শিক্ষার্থী (Student)</option><option value="teacher">👨‍🏫 শিক্ষক (Teacher)</option>${hasAdmin?"":'<option value="admin">🛠 Admin (প্রথম setup)</option>'}</select></div>
  <div class="field"><label>শ্রেণি (শিক্ষার্থীর জন্য)</label><select name="class"><option value="">—</option>${CLASSES.map(c=>`<option value="${c}">শ্রেণি ${clabel(c)}</option>`).join("")}</select></div>
- <button class="btn gold" style="width:100%">Account খুলুন</button></form>
- <p class="mut">এই demo-তে account এই browser-এই থাকে (password SHA-256 hash)। Live সংস্করণে Supabase backend যুক্ত হবে — Sakib-এর Supabase account লাগবে।</p><p id="rerr" style="color:#c00"></p></div>`}
+ <button class="btn maroon" style="width:100%">Account খুলুন →</button></form>
+ <p class="mut">Account ও progress এই browser-এই থাকে (password SHA-256 hash)। ইতিমধ্যে account আছে? <a href="#/login"><b>লগইন করুন</b></a></p><p id="rerr" style="color:#c00"></p></div>`}
 async function doRegister(e){e.preventDefault();const f=new FormData(e.target);const email=f.get("email").trim().toLowerCase();
  if(users().some(u=>u.email===email)){$("rerr").textContent="❌ এই email/মোবাইলে account আছে। লগইন করুন।";return}
  const us=users();us.push({name:f.get("name"),email,passHash:await sha256(f.get("pass")),role:f.get("role"),class:f.get("class"),at:new Date().toISOString()});
  store.set("mm_users",us);store.set("mm_session",{email});location.hash="#/dashboard";render()}
-function dashShell(u,body){return `<h1>👤 ${esc(u.name)} <span class="tag">${u.role}</span></h1>
- <p><a class="btn sm ${u.role==="student"?"":"ghost"}" href="#/dashboard/student">🎓 Student</a>
- <a class="btn sm ${u.role==="teacher"?"":"ghost"}" href="#/dashboard/teacher">👨‍🏫 Teacher</a>
- <a class="btn sm ${u.role==="admin"?"":"ghost"}" href="#/dashboard/admin">🛠 Admin</a>
- <button class="btn sm maroon" onclick="logout()">লগআউট</button></p>${body}`}
+function dashShell(u,body){return `<div class="pagehead"><span class="badge">👤 আমার প্রোফাইল</span>
+ <h1>${esc(u.name)} <span class="tag maroon" style="vertical-align:middle">${u.role}</span></h1></div>
+ <p><a class="btn sm ${u.role==="student"?"maroon":"ghost"}" href="#/dashboard/student">🎓 Student</a>
+ <a class="btn sm ${u.role==="teacher"?"maroon":"ghost"}" href="#/dashboard/teacher">👨‍🏫 Teacher</a>
+ <a class="btn sm ${u.role==="admin"?"maroon":"ghost"}" href="#/dashboard/admin">🛠 Admin</a>
+ <button class="btn sm ghostm" onclick="logout()">লগআউট</button></p>${body}`}
 function pDashboard(role){const u=me();if(!u)return pLogin();role=role||u.role;
  if(role!==u.role&&u.role!=="admin")return dashShell(u,`<div class="notice">⛔ এই dashboard আপনার role (${u.role})-এর জন্য নয়।</div>`);
- const done=Object.keys(progress()).length,sv=saved(),sc=scores();
+ const done=Object.keys(progress()).length,sv=saved(),sc=scores(),last=lastLesson();
  if(role==="student")return dashShell(u,`<div class="stats"><div class="stat"><b>${bn(done)}</b>শেষ করা পাঠ</div>
   <div class="stat"><b>${bn(sv.length)}</b>সংরক্ষিত পাঠ</div><div class="stat"><b>${bn(sc.length)}</b>কুইজ দিয়েছেন</div>
   <div class="stat"><b>${sc.length?bn(Math.round(sc.reduce((a,x)=>a+x.pct,0)/sc.length))+"%":"—"}</b>গড় স্কোর</div></div>
   ${u.class?`<p><a class="btn gold" href="#/class/${u.class}">আমার শ্রেণি (${clabel(u.class)})-এর বই →</a></p>`:""}
+  ${last?`<h2 class="sec">পড়া চালিয়ে যাও</h2><div class="continuecard"><span class="playbtn">▶</span>
+   <div style="flex:1"><b>${esc(last.book.book)}</b><div class="mut">শ্রেণি ${clabel(last.book.class)} • অধ্যায় ${bn(last.ci+1)} • পাঠ ${bn(last.li+1)}</div></div>
+   <a class="btn maroon sm" href="${last.href}">চালিয়ে যাও →</a></div>`:""}
   <h2 class="sec">🔖 সংরক্ষিত পাঠ</h2><div class="grid">${sv.map(x=>`<div class="card"><h3><a href="${x.href}">${esc(x.title)}</a></h3><p class="mut">${esc(x.book)}</p></div>`).join("")||"<p class=mut>এখনো কিছু সংরক্ষণ করেননি — পাঠে 🔖 চাপুন।</p>"}</div>
-  <h2 class="sec">❓ কুইজের ফল</h2>${sc.slice().reverse().map(x=>`<div class="q"><b>${esc(x.chapter)}</b> <span class="mut">${esc(x.book)}</span><div class="bar"><i style="width:${x.pct}%"></i></div>${bn(x.got)}/${bn(x.total)} (${bn(x.pct)}%)</div>`).join("")||"<p class=mut>এখনো কুইজ দেননি।</p>"}`);
+  <h2 class="sec">❓ কুইজের ফল</h2>${sc.slice().reverse().map(x=>`<div class="q"><b>${esc(x.chapter)}</b> <span class="mut">${esc(x.book)}</span><div class="bar" style="margin:8px 0"><i style="width:${x.pct}%"></i></div>${bn(x.got)}/${bn(x.total)} (${bn(x.pct)}%)</div>`).join("")||"<p class=mut>এখনো কুইজ দেননি। <a href='#/mcq'>MCQ টেস্ট দাও →</a></p>"}`);
  if(role==="teacher"){const studs=users().filter(x=>x.role==="student");
   return dashShell(u,`<div class="stats"><div class="stat"><b>${bn(studs.length)}</b>শিক্ষার্থী (এই device)</div>
   <div class="stat"><b>${bn(store.get("mm_video_requests",[]).length)}</b>ভিডিও অনুরোধ</div>
@@ -320,7 +920,7 @@ function pDashboard(role){const u=me();if(!u)return pLogin();role=role||u.role;
  <h2 class="sec">💾 Backup / Restore (local data)</h2>
  <p><button class="btn sm" onclick="exportData()">⬇ Export JSON</button>
  <label class="btn sm ghost">⬆ Import <input type="file" accept=".json" hidden onchange="importData(this)"></label></p>
- <div class="notice">Live backend: Supabase schema তৈরি আছে (<b>supabase-schema.sql</b>)। চালু করতে Sakib-এর Supabase account-এ project খুলে schema চালাতে হবে — নির্দেশ ADMIN-SETUP.md-তে। ততদিন account/progress এই browser-এই থাকে।</div>`)}
+ <div class="notice">Account/progress আপাতত এই browser-এই থাকে। Live backend (Supabase) যুক্ত হলে সব device-এ sync হবে।</div>`)}
 function noticeForm(){const ns=store.get("mm_notices",[]);
  return `<form onsubmit="event.preventDefault();const f=new FormData(this);const n=store.get('mm_notices',[]);n.unshift({title:f.get('title'),body:f.get('body'),at:new Date().toISOString()});store.set('mm_notices',n);render()">
  <div class="field"><input name="title" placeholder="নোটিশের শিরোনাম" required></div>
@@ -332,12 +932,15 @@ function delUser(i){if(!confirm("এই ব্যবহারকারী মু
 function exportData(){const data={};["mm_users","mm_progress","mm_saved","mm_scores","mm_notices","mm_messages","mm_video_requests"].forEach(k=>data[k]=store.get(k,null));
  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));a.download="megamind-backup.json";a.click()}
 function importData(inp){const f=inp.files[0];if(!f)return;f.text().then(t=>{const d=JSON.parse(t);Object.keys(d).forEach(k=>{if(k.startsWith("mm_"))store.set(k,d[k])});alert("✅ Import হয়েছে");render()})}
-function pPrivacy(){return `<h1>গোপনীয়তা নীতি (Privacy)</h1><div class="card"><p>পড়ার জন্য কোনো তথ্য লাগে না। Account খুললে নাম, email/মোবাইল, শ্রেণি ও progress সংরক্ষিত হয় — শুধু আপনার পড়ার অগ্রগতি দেখানোর জন্য। শিশুদের ক্ষেত্রে নাম ও শ্রেণির বাইরে অতিরিক্ত ব্যক্তিগত তথ্য নেওয়া হয় না। তথ্য তৃতীয় পক্ষের কাছে বিক্রি/শেয়ার করা হয় না। এই demo সংস্করণে তথ্য আপনার browser-এই থাকে; live সংস্করণে Supabase-এ RLS (Row Level Security) দিয়ে সুরক্ষিত থাকবে। যোগাযোগ: 01836-923013।</p></div>`}
-function pTerms(){return `<h1>শর্তাবলি (Terms)</h1><div class="card"><p>এই সাইটের পাঠ Megamind Educare-এর শিক্ষার্থী ও সবার পড়ার জন্য free। ব্যাখ্যা ও প্রশ্ন নিজস্ব ভাষায় লেখা; বাণিজ্যিক পুনঃপ্রকাশে অনুমতি লাগবে। ভুল পেলে জানান — যাচাই করে ঠিক করা হবে (content এখনো QC পর্যায়ে, ধীরে ধীরে verified হচ্ছে)। Account-এর password নিজের দায়িত্বে রাখুন।</p></div>`}
-function p404(){return `<div style="text-align:center;padding:50px 0"><div style="font-size:70px">🧭</div><h1>৪০৪ — পৃষ্ঠা পাওয়া যায়নি</h1>
-<p class="mut">ঠিকানাটা ভুল হতে পারে।</p><a class="btn gold" href="#/">🏠 হোমে ফিরুন</a> <a class="btn ghost" href="#/library">📚 বইঘর</a></div>`}
+function pPrivacy(){return `<div class="pagehead"><h1>গোপনীয়তা <span class="m">নীতি</span></h1></div>
+ <div class="card" style="line-height:1.85"><p>পড়ার জন্য কোনো তথ্য লাগে না। Account খুললে নাম, email/মোবাইল, শ্রেণি ও progress সংরক্ষিত হয় — শুধু আপনার পড়ার অগ্রগতি দেখানোর জন্য, এই browser-এই। শিশুদের ক্ষেত্রে নাম ও শ্রেণির বাইরে কোনো তথ্য নেওয়া হয় না। তথ্য বিক্রি বা বিজ্ঞাপনে ব্যবহার করা হয় না।</p>
+ <p>যোগাযোগ: <a href="tel:+8801836923013">01836-923013</a></p></div>`}
+function pTerms(){return `<div class="pagehead"><h1><span class="m">শর্তাবলি</span></h1></div>
+ <div class="card" style="line-height:1.85"><p>এই সাইটের পাঠ Megamind Educare-এর শিক্ষার্থী ও সবার পড়ার জন্য free। ব্যাখ্যা ও প্রশ্ন নিজস্ব ভাষায় লেখা; বাণিজ্যিক পুনঃপ্রকাশে অনুমতি লাগবে। পাঠ NCTB সিলেবাস অনুসরণে তৈরি, মূল পাঠ্যবইয়ের বিকল্প নয়। ভুল পেলে জানান — যাচাই করে ঠিক করা হবে।</p>
+ <p>যোগাযোগ: <a href="tel:+8801836923013">01836-923013</a> | Joramtol, Kumira, Sitakunda</p></div>`}
+function p404(){return `<div style="text-align:center;padding:50px 0">${mascotSVG(120)}<h1>৪০৪ — পৃষ্ঠা পাওয়া যায়নি</h1>
+<p class="mut">ঠিকানাটা ভুল হতে পারে।</p><a class="btn maroon" href="#/">🏠 হোমে ফিরুন</a> <a class="btn ghost" href="#/library">📚 বইয়ের তাক</a></div>`}
 /* ---------- router ---------- */
-const SAMPLE_FIRST=[87, 0];
 async function render(){paintNav();const raw=(location.hash||"#/").slice(2);const[path,qs]=raw.split("?");
  const q=new URLSearchParams(qs||"");const seg=path.split("/").filter(Boolean);let html;
  try{
@@ -351,6 +954,7 @@ async function render(){paintNav();const raw=(location.hash||"#/").slice(2);cons
   else if(seg[0]==="book")html=pBook(+seg[1]);
   else if(seg[0]==="chapter")html=await pChapter(+seg[1],+seg[2]);
   else if(seg[0]==="lesson")html=await pLesson(+seg[1],+seg[2],+seg[3]);
+  else if(seg[0]==="mcq")html=await pMcq(q);
   else if(seg[0]==="videos")html=pVideos(q);
   else if(seg[0]==="resources")html=pResources(q);
   else if(seg[0]==="teachers")html=pTeachers();
@@ -365,4 +969,5 @@ async function render(){paintNav();const raw=(location.hash||"#/").slice(2);cons
  $("app").innerHTML=html;window.scrollTo(0,0);paintNav()}
 window.addEventListener("hashchange",render);render();
 if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}
+
 </script></body></html>
