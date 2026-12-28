@@ -2,7 +2,7 @@
    কৌশল: app shell cache-first; books-index ও অধ্যায়ের .md network-first,
    সফল হলে cache-এ রাখা হয় যাতে একবার খোলা অধ্যায় offline-এও পড়া যায়।
    Version বদলালে পুরনো cache মুছে যায়। */
-var CACHE = "megamind-vocabulary-2026-12-28h";
+var CACHE = "megamind-formula-mcq-2026-12-28i";
 var SHELL = ["./", "./index.html", "./manifest.webmanifest", "./assets/megamind-logo.png"];
 self.addEventListener("install", function (e) {
   e.waitUntil(
@@ -21,7 +21,7 @@ self.addEventListener("fetch", function (e) {
   if (req.method !== "GET") return;
   var url = new URL(req.url);
   if (url.origin !== location.origin) return; /* বাইরের (font/YouTube) cache নয় */
-  var isData = /books-index\.json$/.test(url.pathname) || /\.md$/.test(url.pathname) || req.mode === "navigate" || /index\.html$/.test(url.pathname) || url.pathname.endsWith("/");
+  var isData = /(books-index|formula-[a-z]+|reactions-chemistry)\.json$/.test(url.pathname) || /\.md$/.test(url.pathname) || req.mode === "navigate" || /index\.html$/.test(url.pathname) || url.pathname.endsWith("/");
   if (isData) {
     /* network-first: নতুন data আগে, offline হলে cache */
     e.respondWith(

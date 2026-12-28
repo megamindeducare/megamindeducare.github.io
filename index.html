@@ -405,7 +405,7 @@ footer a{color:#d8c9ae}
 <div class="topbar"><div class="wrap"><span>🎓 প্রথম থেকে দ্বাদশ শ্রেণির পাঠ্যবই · সম্পূর্ণ বাংলায় · বিনামূল্যে</span><span><b>১৭,১৫৮টি</b> পাঠ</span><span>·</span><span><b>৪৭,১৪৫টি</b> MCQ</span></div></div>
 <header><div class="wrap nav">
 <a class="logo" href="#top" aria-label="Megamind Educare — হোমে ফিরুন"><span class="logoMark"><img src="assets/megamind-logo.png" alt="Megamind Educare লোগো" width="54" height="54"></span><span><b>Megamind</b><small>Educare</small></span></a>
-<nav aria-label="প্রধান মেনু"><a href="#top">হোম</a><a href="#shelf">বইয়ের তাক</a><a href="#vocabulary" onclick="vbOpen(curClass);return false">Vocabulary</a><a href="#teachers">Teacher Panel</a><a href="#dashboard">আমার ড্যাশবোর্ড</a><a href="#parents">অভিভাবক ও শিক্ষক</a><a href="#notice">নোটিশ ও ভর্তি</a><a href="#contact">যোগাযোগ</a></nav>
+<nav aria-label="প্রধান মেনু"><a href="#top">হোম</a><a href="#shelf">বইয়ের তাক</a><a href="#vocabulary" onclick="vbOpen(curClass);return false">Vocabulary</a><a href="#formula" onclick="fmOpen();return false">Formula</a><a href="#mcqtest" onclick="mtOpen();return false">MCQ Test</a><a href="#teachers">Teacher Panel</a><a href="#dashboard">আমার ড্যাশবোর্ড</a><a href="#parents">অভিভাবক ও শিক্ষক</a><a href="#notice">নোটিশ ও ভর্তি</a><a href="#contact">যোগাযোগ</a></nav>
 <a class="btn btnP" href="#shelf">পড়া শুরু করো</a>
 </div></header>
 <div id="homeView">
@@ -415,7 +415,7 @@ footer a{color:#d8c9ae}
 <span class="heroKicker">প্রথম থেকে দ্বাদশ শ্রেণি · সম্পূর্ণ বাংলায়</span>
 <h1>পাঠ্যবই এবার <em>ডিজিটালে</em> পড়ো, বুঝো, পরীক্ষা দাও</h1>
 <p class="sub">Megamind Educare-এ প্রতিটি বই সাজানো অধ্যায়, পাঠ, অনুশীলনী আর MCQ পরীক্ষা দিয়ে। ধাপে ধাপে, সহজ বাংলায় — Class 1–12-এর সব ৩০৮ বই — বাংলা মাধ্যম ও English Version — এখনই পড়া যাচ্ছে: ১৭,১৫৮ পাঠ আর ৪৭,১৪৫ MCQ।</p>
-<div class="heroBtns"><a class="btn heroCta" href="#shelf">বইয়ের তাক খুলে দেখো</a> <button class="btn heroCta" type="button" onclick="abOpen()">সব ৩০৮ বই পড়ো</button> <button class="btn heroCta" type="button" onclick="vbOpen(curClass)">🔤 English Vocabulary</button></div>
+<div class="heroBtns"><a class="btn heroCta" href="#shelf">বইয়ের তাক খুলে দেখো</a> <button class="btn heroCta" type="button" onclick="abOpen()">সব ৩০৮ বই পড়ো</button> <button class="btn heroCta" type="button" onclick="vbOpen(curClass)">🔤 English Vocabulary</button> <button class="btn heroCta" type="button" onclick="fmOpen()">📐 Formula</button> <button class="btn heroCta" type="button" onclick="mtOpen()">📝 MCQ Test</button></div>
 <div class="heroStats"><span><b>১২</b>টি শ্রেণি</span><span><b>১৭,১৫৮</b>টি পাঠ</span><span><b>৪৭,১৪৫</b>টি MCQ</span></div>
 </div>
 <div class="shelfArt" aria-hidden="true"><span class="floatIc fi1">🔬</span><span class="floatIc fi2">🧊</span><span class="floatIc fi3">▶️</span><span class="floatIc fi4">✅</span>
@@ -464,6 +464,18 @@ footer a{color:#d8c9ae}
 <span>🔤 ENGLISH VOCABULARY</span><h2>শব্দভাণ্ডার — প্রতি শ্রেণির নিজের শব্দ</h2>
 <p>প্রথম থেকে দ্বাদশ শ্রেণি পর্যন্ত মোট ১,৩৫০টি English শব্দ — বাংলা অর্থ, উচ্চারণ আর উদাহরণসহ। ছোটদের ছবি (emoji) দিয়ে সহজ শব্দ, বড়দের পরীক্ষা ও ভর্তির গুরুত্বপূর্ণ শব্দ। Search, category, flashcard আর quiz-ও আছে। নিজের শ্রেণিতে চাপ দাও:</p>
 <div class="vocabCls"><button type="button" onclick="vbOpen(1)">প্রথম শ্রেণি</button><button type="button" onclick="vbOpen(2)">দ্বিতীয় শ্রেণি</button><button type="button" onclick="vbOpen(3)">তৃতীয় শ্রেণি</button><button type="button" onclick="vbOpen(4)">চতুর্থ শ্রেণি</button><button type="button" onclick="vbOpen(5)">পঞ্চম শ্রেণি</button><button type="button" onclick="vbOpen(6)">ষষ্ঠ শ্রেণি</button><button type="button" onclick="vbOpen(7)">সপ্তম শ্রেণি</button><button type="button" onclick="vbOpen(8)">অষ্টম শ্রেণি</button><button type="button" onclick="vbOpen(9)">নবম শ্রেণি</button><button type="button" onclick="vbOpen(10)">দশম শ্রেণি</button><button type="button" onclick="vbOpen(11)">একাদশ শ্রেণি</button><button type="button" onclick="vbOpen(12)">দ্বাদশ শ্রেণি</button></div>
+</div></div></section>
+
+<section id="formula" style="padding-top:0"><div class="wrap"><div class="vocabBand" style="background:linear-gradient(135deg,#0e7490,#4c1d95)">
+<span>📐 FORMULA</span><h2>সব সূত্র এক জায়গায় — ৫৮৪টি সূত্র ও বিক্রিয়া</h2>
+<p>সাধারণ গণিত, উচ্চতর গণিত, পদার্থবিজ্ঞান, রসায়ন, রসায়নের বিক্রিয়া, মানবিক, ICT আর হিসাববিজ্ঞান — চলকের অর্থ, একক/শর্ত আর উদাহরণসহ। স্তর (6–8 / 9–10 / 11–12) আর অধ্যায় বেছে পড়ো, নাম লিখে খুঁজোও যায়।</p>
+<div class="vocabCls"><button type="button" onclick="fmOpen('General Math')">📐 সাধারণ গণিত · ১০৬</button><button type="button" onclick="fmOpen('Higher Math')">উচ্চতর গণিত · ৪৯</button><button type="button" onclick="fmOpen('Physics')">🔬 পদার্থ · ১১৮</button><button type="button" onclick="fmOpen('Chemistry')">🧪 রসায়ন · ৪৪</button><button type="button" onclick="fmOpen('Chemistry Reactions')">⚗️ রসায়নের বিক্রিয়া · ১৩০</button><button type="button" onclick="fmOpen('Humanities')">🌍 মানবিক · ৭৬</button><button type="button" onclick="fmOpen('ICT')">💻 ICT · ২৭</button><button type="button" onclick="fmOpen('Accounting')">🧾 হিসাববিজ্ঞান · ৩৪</button></div>
+</div></div></section>
+
+<section id="mcqtest" style="padding-top:0"><div class="wrap"><div class="vocabBand" style="background:linear-gradient(135deg,#9d2449,#b45309)">
+<span>📝 MCQ TEST</span><h2>MCQ Test — timer-সহ নিজেকে যাচাই করো</h2>
+<p>প্রথম থেকে দ্বাদশ শ্রেণির যেকোনো বই বেছে নাও — সেই বইয়ের MCQ থেকে random ১০/২০/৩০টি প্রশ্ন, প্রশ্নপ্রতি ১ মিনিট সময়। শেষে score, সঠিক উত্তর আর ব্যাখ্যা। নিজের শ্রেণিতে চাপ দাও:</p>
+<div class="vocabCls"><button type="button" onclick="mtOpen(1)">প্রথম শ্রেণি</button><button type="button" onclick="mtOpen(2)">দ্বিতীয় শ্রেণি</button><button type="button" onclick="mtOpen(3)">তৃতীয় শ্রেণি</button><button type="button" onclick="mtOpen(4)">চতুর্থ শ্রেণি</button><button type="button" onclick="mtOpen(5)">পঞ্চম শ্রেণি</button><button type="button" onclick="mtOpen(6)">ষষ্ঠ শ্রেণি</button><button type="button" onclick="mtOpen(7)">সপ্তম শ্রেণি</button><button type="button" onclick="mtOpen(8)">অষ্টম শ্রেণি</button><button type="button" onclick="mtOpen(9)">নবম শ্রেণি</button><button type="button" onclick="mtOpen(10)">দশম শ্রেণি</button><button type="button" onclick="mtOpen(11)">একাদশ শ্রেণি</button><button type="button" onclick="mtOpen(12)">দ্বাদশ শ্রেণি</button></div>
 </div></div></section>
 
 <section id="teacherBand" style="padding-top:0"><div class="wrap">
@@ -6249,6 +6261,470 @@ document.getElementById("vbSearch").addEventListener("input",function(){vbFlashI
 window.addEventListener("popstate",function(){
  var v=document.getElementById("vocabView");
  if(v&&v.style.display==="block"){v.style.display="none";document.body.style.overflow=""}
+});
+})();
+</script>
+
+<!-- Formula + MCQ Test 2026-12-28 -->
+<style>
+#formulaView,#mcqView{display:none;position:fixed;inset:0;z-index:9998;overflow-y:auto;-webkit-overflow-scrolling:touch;background:#fdf8ee;padding:16px 12px 100px}
+#formulaView .vbWrap,#mcqView .vbWrap{max-width:980px;margin:auto}
+.fmHead{background:linear-gradient(135deg,#0e7490,#4c1d95);color:#fff;border-radius:20px;padding:24px 22px;margin-bottom:16px}
+.fmHead h2,.mtHead h2{margin:4px 0 6px;font-size:clamp(26px,5vw,38px)}
+.fmHead p,.mtHead p{margin:0;opacity:.94;font-size:16.5px;line-height:1.55}
+.mtHead{background:linear-gradient(135deg,#9d2449,#b45309);color:#fff;border-radius:20px;padding:24px 22px;margin-bottom:16px}
+.fmGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;margin:12px 0 22px}
+.fmCard{background:#fff;border:1px solid #ead9c2;border-radius:16px;padding:16px;box-shadow:0 4px 14px rgba(76,29,149,.06)}
+.fmCard h3{margin:0 0 8px;font-size:19px;color:#2a0a4a;line-height:1.4}
+.fmFormula{background:#e0f2fe;border:1.5px solid #bae6fd;border-radius:12px;padding:12px 14px;font-size:20px;font-weight:800;color:#0c4a6e;line-height:1.5;word-break:break-word;margin-bottom:10px}
+.fmCard p{margin:6px 0;font-size:15.5px;line-height:1.6;color:#333}
+.fmCard p b{color:#7a1f4d}
+.fmChap{font-size:22px;color:#4c1d95;margin:24px 0 4px;border-bottom:3px solid #e9d5ff;padding-bottom:6px}
+.fmSelect{font-family:inherit;font-size:16px;font-weight:700;color:#3b1166;background:#fff;border:2px solid #d9cbf5;border-radius:12px;padding:10px 12px;max-width:100%}
+.mtBookGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin:14px 0}
+.mtBook{text-align:left;background:#fff;border:2px solid #ead9c2;border-radius:16px;padding:15px 16px;cursor:pointer;font-family:inherit;box-shadow:0 4px 14px rgba(76,29,149,.05)}
+.mtBook:hover{border-color:#9d2449}
+.mtBook b{display:block;font-size:18px;color:#2a0a4a;line-height:1.4;margin-bottom:4px}
+.mtBook span{font-size:14.5px;color:#665;line-height:1.5}
+.mtQ{background:#fff;border:1px solid #ead9c2;border-radius:18px;padding:22px;margin:16px 0}
+.mtQ h3{font-size:clamp(19px,3.4vw,24px);line-height:1.55;margin:10px 0 14px;color:#2a0a4a}
+.mtOpt{display:block;width:100%;text-align:left;background:#fdf8ee;border:2px solid #ead9c2;border-radius:12px;padding:13px 16px;font-size:17.5px;font-weight:700;margin:9px 0;cursor:pointer;font-family:inherit;line-height:1.5}
+.mtOpt.sel{background:#e0f2fe;border-color:#0284c7;color:#0c4a6e}
+.mtOpt.right{background:#dcfce7;border-color:#16a34a;color:#14532d}
+.mtOpt.wrong{background:#fee2e2;border-color:#dc2626;color:#7f1d1d}
+.mtTimer{font-size:21px;font-weight:800;color:#9d2449;background:#fff;border:2px solid #fbcfe8;border-radius:999px;padding:7px 18px}
+.mtTimer.low{color:#fff;background:#dc2626;border-color:#dc2626}
+.mtProg{height:12px;background:#f3e8ff;border-radius:999px;overflow:hidden;margin:10px 0}
+.mtProg i{display:block;height:100%;background:linear-gradient(90deg,#9d2449,#b45309);border-radius:999px;transition:width .3s}
+.mtReview{background:#fff;border:1px solid #ead9c2;border-radius:16px;padding:16px 18px;margin:12px 0}
+.mtReview h4{margin:0 0 8px;font-size:17.5px;line-height:1.55;color:#2a0a4a}
+.mtReview p{margin:5px 0;font-size:15.5px;line-height:1.6}
+.mtScore{font-size:clamp(24px,5vw,34px);font-weight:800;color:#4c1d95;margin:6px 0}
+</style>
+<div id="formulaView" role="dialog" aria-label="Formula"><div class="vbWrap">
+<div class="vbBar"><button class="vbBtn alt" onclick="fmClose()">← হোমে ফিরুন</button></div>
+<div class="fmHead"><span>📐 MEGAMIND EDUCARE · FORMULA</span><h2>Formula — সব সূত্র এক জায়গায়</h2><p>গণিত, উচ্চতর গণিত, পদার্থ, রসায়ন, রসায়নের বিক্রিয়া, মানবিক, ICT আর হিসাববিজ্ঞান — মোট ৫৮৪টি সূত্র ও বিক্রিয়া, চলকের অর্থ, একক/শর্ত আর উদাহরণসহ। Segment, স্তর আর অধ্যায় বেছে পড়ো, নাম বা সূত্র লিখে খুঁজো।</p></div>
+<div class="vbBar" id="fmSegBar" aria-label="Segment বেছে নাও"></div>
+<div class="vbBar" id="fmLevelBar" aria-label="স্তর বেছে নাও"></div>
+<div class="vbBar">
+<select class="fmSelect" id="fmChapter" aria-label="অধ্যায় বেছে নাও" onchange="fmPickChapter(this.value)"></select>
+<label class="vbSearch">🔎<input id="fmSearch" type="search" placeholder="সূত্র খুঁজো… যেমন: বেগ, pH, ক্ষেত্রফল"></label>
+</div>
+<p class="vbCount" id="fmCount"></p>
+<div id="fmBody"></div>
+</div></div>
+<div id="mcqView" role="dialog" aria-label="MCQ Test"><div class="vbWrap">
+<div class="vbBar"><button class="vbBtn alt" onclick="mtClose()">← হোমে ফিরুন</button></div>
+<div class="mtHead"><span>📝 MEGAMIND EDUCARE · MCQ TEST</span><h2>MCQ Test — নিজেকে যাচাই করো</h2><p>শ্রেণি আর বই বেছে নাও, তারপর সেই বইয়ের MCQ থেকে random প্রশ্নে timer-সহ পরীক্ষা দাও। শেষে score, প্রতিটি প্রশ্নের সঠিক উত্তর আর ব্যাখ্যা দেখতে পাবে।</p></div>
+<div id="mtBody"></div>
+</div></div>
+<script>
+(function(){
+var BN="০১২৩৪৫৬৭৮৯";
+function bn(n){return String(n).replace(/\d/g,function(d){return BN[d]})}
+function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+var CLS=["","প্রথম","দ্বিতীয়","তৃতীয়","চতুর্থ","পঞ্চম","ষষ্ঠ","সপ্তম","অষ্টম","নবম","দশম","একাদশ","দ্বাদশ"];
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+
+/* ================= Formula ================= */
+var FM_FILES=["formula-math.json","formula-science.json","formula-humanities.json","reactions-chemistry.json"];
+var FM_SEGS=[
+ {id:"General Math",label:"📐 সাধারণ গণিত (General Math)"},
+ {id:"Higher Math",label:"📐 উচ্চতর গণিত (Higher Math)"},
+ {id:"Physics",label:"🔬 পদার্থবিজ্ঞান (Physics)"},
+ {id:"Chemistry",label:"🧪 রসায়ন (Chemistry)"},
+ {id:"Chemistry Reactions",label:"⚗️ রসায়নের বিক্রিয়া (Reactions)"},
+ {id:"Humanities",label:"🌍 মানবিক (Humanities)"},
+ {id:"ICT",label:"💻 ICT"},
+ {id:"Accounting",label:"🧾 হিসাববিজ্ঞান (Accounting)"}
+];
+var FM_LEVELS=[{id:"all",label:"সব স্তর"},{id:"6-8",label:"ষষ্ঠ–অষ্টম (6–8)"},{id:"9-10",label:"নবম–দশম (9–10)"},{id:"11-12",label:"একাদশ–দ্বাদশ (11–12)"}];
+var FM=null,fmSeg="General Math",fmLevel="all",fmChapter="all";
+function fmSegLabel(id){for(var i=0;i<FM_SEGS.length;i++)if(FM_SEGS[i].id===id)return FM_SEGS[i].label;return id}
+function fmLevelLabel(id){return id==="6-8"?"ষষ্ঠ–অষ্টম":id==="9-10"?"নবম–দশম (SSC)":"একাদশ–দ্বাদশ (HSC)"}
+function fmFiltered(){
+ var q=(document.getElementById("fmSearch").value||"").trim().toLowerCase();
+ return FM.filter(function(it){
+  if(it.segment!==fmSeg)return false;
+  if(fmLevel!=="all"&&it.level!==fmLevel)return false;
+  if(fmChapter!=="all"&&it.chapter!==fmChapter)return false;
+  if(!q)return true;
+  return (it.name+" "+it.formula+" "+it.chapter+" "+(it.variables||"")).toLowerCase().indexOf(q)>-1;
+ });
+}
+function fmRenderBars(){
+ var h="";
+ FM_SEGS.forEach(function(s){
+  var n=FM?FM.filter(function(it){return it.segment===s.id}).length:0;
+  h+='<button class="vbChip'+(s.id===fmSeg?" on":"")+'" onclick="fmPickSeg(this.dataset.s)" data-s="'+esc(s.id)+'">'+esc(s.label)+(FM?" · "+bn(n):"")+'</button>';
+ });
+ document.getElementById("fmSegBar").innerHTML=h;
+ var h2="";
+ FM_LEVELS.forEach(function(l){
+  h2+='<button class="vbChip'+(l.id===fmLevel?" on":"")+'" onclick="fmPickLevel(\''+l.id+'\')">'+esc(l.label)+'</button>';
+ });
+ document.getElementById("fmLevelBar").innerHTML=h2;
+ var chapters=[],seen={};
+ if(FM)FM.forEach(function(it){
+  if(it.segment!==fmSeg)return;
+  if(fmLevel!=="all"&&it.level!==fmLevel)return;
+  if(!seen[it.chapter]){seen[it.chapter]=1;chapters.push(it.chapter)}
+ });
+ if(fmChapter!=="all"&&chapters.indexOf(fmChapter)<0)fmChapter="all";
+ var sel=document.getElementById("fmChapter");
+ sel.innerHTML='<option value="all">সব অধ্যায়</option>'+chapters.map(function(c){
+  return '<option value="'+esc(c)+'"'+(c===fmChapter?" selected":"")+'>'+esc(c)+'</option>';
+ }).join("");
+}
+function fmCard(it){
+ return '<div class="fmCard"><h3>'+esc(it.name)+'</h3>'+
+ '<div class="fmFormula">'+esc(it.formula)+'</div>'+
+ (it.variables?'<p><b>চলকের অর্থ:</b> '+esc(it.variables)+'</p>':"")+
+ (it.unit?'<p><b>একক / শর্ত:</b> '+esc(it.unit)+'</p>':"")+
+ (it.example?'<p><b>উদাহরণ / ব্যাখ্যা:</b> '+esc(it.example)+'</p>':"")+
+ '<span class="vbTag">'+esc(fmLevelLabel(it.level))+'</span></div>';
+}
+function fmRender(){
+ fmRenderBars();
+ var body=document.getElementById("fmBody");
+ if(!FM){document.getElementById("fmCount").textContent="";return}
+ var list=fmFiltered();
+ var segTotal=FM.filter(function(it){return it.segment===fmSeg}).length;
+ document.getElementById("fmCount").textContent=fmSegLabel(fmSeg)+" — মোট "+bn(segTotal)+"টি"+(list.length!==segTotal?" · এখন দেখাচ্ছে "+bn(list.length)+"টি":"");
+ if(!list.length){
+  body.innerHTML='<p style="font-size:17px;font-weight:700">এই বাছাইয়ে কোনো সূত্র পাওয়া গেল না — স্তর, অধ্যায় বা খোঁজ বদলে দেখো।</p>';
+  return;
+ }
+ var groups=[],gmap={};
+ list.forEach(function(it){
+  if(!gmap[it.chapter]){gmap[it.chapter]=[];groups.push(it.chapter)}
+  gmap[it.chapter].push(it);
+ });
+ body.innerHTML=groups.map(function(ch){
+  return '<h3 class="fmChap">📖 '+esc(ch)+' <small style="font-size:15px;color:#7a1f4d">('+bn(gmap[ch].length)+'টি)</small></h3>'+
+   '<div class="fmGrid">'+gmap[ch].map(fmCard).join("")+'</div>';
+ }).join("");
+}
+window.fmRender=fmRender;
+window.fmPickSeg=function(s){fmSeg=s;fmChapter="all";fmRender();document.getElementById("formulaView").scrollTop=0};
+window.fmPickLevel=function(l){fmLevel=l;fmChapter="all";fmRender()};
+window.fmPickChapter=function(c){fmChapter=c;fmRender()};
+function fmLoad(){
+ if(FM){fmRender();return}
+ document.getElementById("fmBody").innerHTML='<p style="font-size:17px;font-weight:700">সূত্র load হচ্ছে…</p>';
+ fmRenderBars();
+ Promise.all(FM_FILES.map(function(f){
+  return fetch(f).then(function(r){if(!r.ok)throw new Error(f);return r.json()});
+ })).then(function(parts){
+  FM=[];
+  parts.forEach(function(p){if(Array.isArray(p))FM=FM.concat(p)});
+  fmRender();
+ }).catch(function(){
+  document.getElementById("fmBody").innerHTML='<p style="font-size:17px;font-weight:700">সূত্রের তালিকা load হয়নি — internet চালু আছে কিনা দেখে আবার চেষ্টা করো।</p><button class="vbBtn" onclick="fmRetry()">আবার চেষ্টা করো</button>';
+ });
+}
+window.fmRetry=function(){FM=null;fmLoad()};
+window.fmOpen=function(seg){
+ if(seg)fmSeg=seg;
+ fmLevel="all";fmChapter="all";
+ var s=document.getElementById("fmSearch");if(s)s.value="";
+ var v=document.getElementById("formulaView");
+ v.style.display="block";v.scrollTop=0;document.body.style.overflow="hidden";
+ try{history.pushState({view:"formula"},"")}catch(e){}
+ fmLoad();
+};
+window.fmClose=function(){
+ document.getElementById("formulaView").style.display="none";
+ document.body.style.overflow="";
+};
+document.getElementById("fmSearch").addEventListener("input",function(){if(FM)fmRender()});
+
+/* ================= MCQ parser (বইয়ের chapter .md থেকে) ================= */
+function mtClean(s){
+  return String(s||"").replace(/\*\*/g,"").replace(/`/g,"")
+    .replace(/\s+/g," ").trim().replace(/\s+[-–—]$/,"").trim();
+}
+function mtParseMCQ(text, chapterTitle){
+  var out=[];
+  if(!text) return out;
+  var lines=String(text).split(/\r?\n/);
+  var start=-1;
+  for(var i=0;i<lines.length;i++){
+    if(/^#{1,3}\s+/.test(lines[i]) && /(MCQ|বহুনির্বাচনি|Multiple [Cc]hoice)/.test(lines[i])){ start=i+1; break; }
+  }
+  if(start<0) return out;
+  var sec=[];
+  for(var j=start;j<lines.length;j++){
+    if(/^#{1,3}\s+/.test(lines[j]) && !/(MCQ|বহুনির্বাচনি|Multiple [Cc]hoice)/.test(lines[j])) break;
+    sec.push(lines[j]);
+  }
+  var keyMap={}, keyAt=-1;
+  for(var ki=0;ki<sec.length;ki++){
+    if(/(Answer Key|উত্তরমালা|উত্তরপত্র)/.test(sec[ki])){ keyAt=ki; break; }
+  }
+  if(keyAt>=0){
+    var BND="০১২৩৪৫৬৭৮৯";
+    for(var kj=keyAt+1;kj<sec.length;kj++){
+      var km=sec[kj].match(/^\s*(?:\*\*)?(?:MCQ\s*)?([0-9০-৯]+)\s*[.)।:](?:\*\*)?\s*\*{0,2}\(?([a-dA-Dকখগঘ])\)?[.)।]?\*{0,2}\s*[—–\-:]?\s*(.*)$/);
+      if(km){
+        var num=parseInt(km[1].replace(/[০-৯]/g,function(d){return BND.indexOf(d)}),10);
+        keyMap[num]={letter:km[2], expl:km[3]||""};
+      }
+    }
+    sec=sec.slice(0,keyAt);
+  }
+  var body=sec.join("\n");
+  body=body.replace(/\*{0,2}(?:Correct [Aa]nswer|Answer|সঠিক উত্তর|সঠিক|উত্তর)\*{0,2}\s*[:：]\s*\*{0,2}\s*\(?([a-dA-Dকখগঘ])\)?[.)।]?\*{0,2}/g,
+    "\n@@ANS@@ $1 ");
+  var blocks=body.split(/\n(?=\s*(?:\*\*)?(?:MCQ\s*)?[0-9০-৯]+\s*[.)।:](?:\*\*)?\s)/);
+  var BNL="কখগঘ", ENL="abcd";
+  blocks.forEach(function(block){
+    var ai=block.indexOf("@@ANS@@");
+    var head, am;
+    if(ai>=0){
+      head=block.slice(0,ai);
+      am=block.slice(ai+7).match(/^\s*([a-dA-Dকখগঘ])\s*([\s\S]*)$/);
+      if(!am) return;
+    }else{
+      var qm=block.match(/^\s*(?:\*\*)?(?:MCQ\s*)?([0-9০-৯]+)\s*[.)।:]/);
+      if(!qm) return;
+      var BND2="০১২৩৪৫৬৭৮৯";
+      var qnum=parseInt(qm[1].replace(/[০-৯]/g,function(d){return BND2.indexOf(d)}),10);
+      if(!keyMap[qnum]) return;
+      head=block; am=[null,keyMap[qnum].letter,keyMap[qnum].expl];
+    }
+    var ansIdx=BNL.indexOf(am[1])>=0?BNL.indexOf(am[1]):ENL.indexOf(am[1].toLowerCase());
+    if(ansIdx<0) return;
+    var rest=am[2]||"";
+    function findSeq(letters, paren){
+      var pos=[], from=0;
+      for(var k=0;k<letters.length;k++){
+        var re=paren?new RegExp("\\("+letters[k]+"\\)\\s*","i")
+                    :new RegExp("(?:^|\\s)(?:\\*\\*)?"+letters[k]+"[.)]\\s+","i");
+        var m=re.exec(head.slice(from));
+        if(!m) break;
+        var at=from+m.index+((!paren&&/^\s/.test(m[0]))?1:0);
+        pos.push({at:at, end:from+m.index+m[0].length});
+        from=from+m.index+m[0].length;
+      }
+      return pos;
+    }
+    var seq=findSeq(["ক","খ","গ","ঘ"],false);
+    if(seq.length<3) seq=findSeq(["a","b","c","d"],false);
+    if(seq.length<3) seq=findSeq(["ক","খ","গ","ঘ"],true);
+    if(seq.length<3) seq=findSeq(["a","b","c","d"],true);
+    if(seq.length<3 || ansIdx>=seq.length) return;
+    var q=mtClean(head.slice(0,seq[0].at).replace(/^\s*(?:\*\*)?(?:MCQ\s*)?[0-9০-৯]+\s*[.)।:](?:\*\*)?\s*/,""));
+    var opts=[];
+    for(var k2=0;k2<seq.length;k2++){
+      var end=(k2+1<seq.length)?seq[k2+1].at:head.length;
+      opts.push(mtClean(head.slice(seq[k2].end,end)));
+    }
+    if(q.length<3) return;
+    if(opts.some(function(o){return !o})) return;
+    var expl=mtClean(rest).replace(/^(?:ব্যাখ্যা|Explanation)\s*[:：]\s*/,"");
+    var correct=opts[ansIdx];
+    var dash=expl.match(/^(.{1,80}?)\s*[—–]\s*([\s\S]+)$/);
+    if(dash){
+      var before=dash[1].trim();
+      if(correct.indexOf(before)===0 || before.indexOf(correct)===0) expl=dash[2].trim();
+    }else if(expl.indexOf(correct)===0){
+      expl=expl.slice(correct.length).replace(/^[\s—–\-:।.]+/,"").trim();
+    }
+    expl=expl.replace(/^[\s—–\-:।.]+/,"").replace(/^(?:ব্যাখ্যা|Explanation)\s*[:：]\s*/,"").trim();
+    if(expl===correct) expl="";
+    if(expl.length>700) expl=expl.slice(0,700)+"…";
+    out.push({q:q, opts:opts, ans:ansIdx, expl:expl, chapter:chapterTitle||""});
+  });
+  return out;
+}
+
+/* ================= MCQ Test ================= */
+var MT_INDEX=null,mtClass=6,mtBooks=[],mtBook=null,mtCount=10,mtTest=null,mtTimerId=null;
+function mtClassKey(c){return c<=8?String(c):(c<=10?"9-10":"11-12")}
+function mtStopTimer(){if(mtTimerId){clearInterval(mtTimerId);mtTimerId=null}}
+function mtBody(){return document.getElementById("mtBody")}
+function mtLoadIndex(cb){
+ if(MT_INDEX){cb();return}
+ mtBody().innerHTML='<p style="font-size:17px;font-weight:700">বইয়ের তালিকা load হচ্ছে…</p>';
+ fetch("books-index.json").then(function(r){if(!r.ok)throw new Error("index");return r.json()})
+ .then(function(d){MT_INDEX=d;cb()})
+ .catch(function(){
+  mtBody().innerHTML='<p style="font-size:17px;font-weight:700">বইয়ের তালিকা load হয়নি — internet চালু আছে কিনা দেখে আবার চেষ্টা করো।</p><button class="vbBtn" onclick="mtRetryIndex()">আবার চেষ্টা করো</button>';
+ });
+}
+window.mtRetryIndex=function(){MT_INDEX=null;mtLoadIndex(mtRenderPick)};
+function mtRenderPick(){
+ mtStopTimer();mtTest=null;
+ var key=mtClassKey(mtClass);
+ mtBooks=(MT_INDEX.books||[]).filter(function(b){return b.class===key&&(b.mcq||0)>0});
+ var h='<div class="vbBar" aria-label="শ্রেণি বেছে নাও">';
+ for(var c=1;c<=12;c++)h+='<button class="vbChip'+(c===mtClass?" on":"")+'" onclick="mtPickClass('+c+')">'+CLS[c]+' শ্রেণি</button>';
+ h+='</div>';
+ if(mtClass>=9)h+='<p style="font-size:15.5px;font-weight:700;color:#7a1f4d">'+(mtClass<=10?"নবম ও দশম শ্রেণির বই একই (SSC) — দুই শ্রেণিতেই এই বইগুলো থেকে প্রশ্ন আসবে।":"একাদশ ও দ্বাদশ শ্রেণির বই একই (HSC) — দুই শ্রেণিতেই এই বইগুলো থেকে প্রশ্ন আসবে।")+'</p>';
+ h+='<div class="vbBar"><label class="vbSearch">🔎<input id="mtBookSearch" type="search" placeholder="বই / বিষয় খুঁজো… যেমন: গণিত, রসায়ন, English"></label></div>';
+ h+='<p class="vbCount">'+CLS[mtClass]+' শ্রেণি — '+bn(mtBooks.length)+'টি বই থেকে test দেওয়া যাবে। বই বেছে নাও:</p>';
+ h+='<div id="mtBookList"></div>';
+ mtBody().innerHTML=h;
+ document.getElementById("mtBookSearch").addEventListener("input",mtRenderBookList);
+ mtRenderBookList();
+}
+function mtRenderBookList(){
+ var q=(document.getElementById("mtBookSearch").value||"").trim().toLowerCase();
+ var list=mtBooks.map(function(b,i){return {b:b,i:i}}).filter(function(x){
+  if(!q)return true;
+  return (x.b.book+" "+(x.b.subject||"")).toLowerCase().indexOf(q)>-1;
+ });
+ var el=document.getElementById("mtBookList");
+ if(!list.length){el.innerHTML='<p style="font-size:17px;font-weight:700">এই নামে কোনো বই পাওয়া গেল না — অন্য নাম লিখে দেখো।</p>';return}
+ el.innerHTML='<div class="mtBookGrid">'+list.map(function(x){
+  var b=x.b;
+  var ver=b.version==="Bangla Version"?"বাংলা মাধ্যম":(b.version||"");
+  return '<button class="mtBook" onclick="mtPickBook('+x.i+')"><b>'+esc(b.book)+'</b><span>'+
+   esc([b.subject,ver].filter(Boolean).join(" · "))+(b.subject||ver?"<br>":"")+
+   '📝 '+bn(b.mcq||0)+'টি MCQ · '+bn((b.chapters||[]).length)+'টি অধ্যায়</span></button>';
+ }).join("")+'</div>';
+}
+window.mtPickClass=function(c){mtClass=c;mtBook=null;mtRenderPick();document.getElementById("mcqView").scrollTop=0};
+window.mtPickBook=function(i){mtBook=mtBooks[i];mtRenderSetup();document.getElementById("mcqView").scrollTop=0};
+window.mtBackToBooks=function(){mtStopTimer();mtTest=null;mtRenderPick();document.getElementById("mcqView").scrollTop=0};
+function mtRenderSetup(){
+ var b=mtBook;
+ var ver=b.version==="Bangla Version"?"বাংলা মাধ্যম":(b.version||"");
+ var h='<button class="vbBtn alt" onclick="mtBackToBooks()">← অন্য বই বেছে নাও</button>';
+ h+='<div class="mtQ"><span class="vbTag">'+CLS[mtClass]+' শ্রেণি'+(ver?" · "+esc(ver):"")+'</span>';
+ h+='<h3>'+esc(b.book)+'</h3>';
+ h+='<p style="font-size:16.5px;line-height:1.6;margin:0 0 14px">এই বইয়ে মোট '+bn(b.mcq||0)+'টি MCQ আছে। কয়টি প্রশ্নের test দেবে? প্রশ্নপ্রতি ১ মিনিট করে সময় পাবে — সময় শেষ হলে test নিজে নিজেই জমা হয়ে যাবে।</p>';
+ h+='<div class="vbBar" aria-label="প্রশ্ন সংখ্যা">';
+ [10,20,30].forEach(function(n){
+  h+='<button class="vbChip'+(n===mtCount?" on":"")+'" onclick="mtPickCount('+n+')">'+bn(n)+'টি প্রশ্ন · '+bn(n)+' মিনিট</button>';
+ });
+ h+='</div><div class="vbBar"><button class="vbBtn" style="font-size:18px;padding:13px 26px" onclick="mtStart()">▶️ Test শুরু করো</button></div></div>';
+ mtBody().innerHTML=h;
+}
+window.mtPickCount=function(n){mtCount=n;mtRenderSetup()};
+window.mtStart=function(){
+ var b=mtBook,chapters=b.chapters||[];
+ mtBody().innerHTML='<p style="font-size:17px;font-weight:700" id="mtLoadMsg">প্রশ্ন সাজানো হচ্ছে… অধ্যায় load হচ্ছে ০ / '+bn(chapters.length)+'</p>';
+ var done=0,failed=0,pool=[];
+ var jobs=chapters.map(function(ch){
+  return fetch(b.path+"/"+ch.file).then(function(r){if(!r.ok)throw new Error(ch.file);return r.text()})
+   .then(function(t){pool=pool.concat(mtParseMCQ(t,ch.title))})
+   .catch(function(){failed++})
+   .then(function(){
+    done++;
+    var m=document.getElementById("mtLoadMsg");
+    if(m)m.textContent="প্রশ্ন সাজানো হচ্ছে… অধ্যায় load হচ্ছে "+bn(done)+" / "+bn(chapters.length);
+   });
+ });
+ Promise.all(jobs).then(function(){
+  var seen={},uniq=[];
+  pool.forEach(function(q){if(!seen[q.q]){seen[q.q]=1;uniq.push(q)}});
+  if(uniq.length<5){
+   mtBody().innerHTML='<p style="font-size:17px;font-weight:700">দুঃখিত — এই বই থেকে যথেষ্ট প্রশ্ন সাজানো গেল না'+(failed?" ("+bn(failed)+"টি অধ্যায় load হয়নি — internet দেখে আবার চেষ্টা করো)":"")+'। অন্য বই বেছে test দাও।</p>'+
+    '<div class="vbBar"><button class="vbBtn" onclick="mtStart()">আবার চেষ্টা করো</button><button class="vbBtn alt" onclick="mtBackToBooks()">অন্য বই বেছে নাও</button></div>';
+   return;
+  }
+  var n=Math.min(mtCount,uniq.length);
+  var qs=shuffle(uniq.slice()).slice(0,n).map(function(q){
+   var opts=q.opts.map(function(o,i){return {text:o,ok:i===q.ans}});
+   shuffle(opts);
+   return {q:q.q,opts:opts,expl:q.expl,chapter:q.chapter,picked:-1};
+  });
+  mtTest={qs:qs,i:0,left:n*60,total:n*60,done:false,timeUp:false,poolSize:uniq.length,asked:mtCount};
+  mtRenderQ();
+  mtStopTimer();
+  mtTimerId=setInterval(function(){
+   if(!mtTest||mtTest.done){mtStopTimer();return}
+   mtTest.left--;
+   var t=document.getElementById("mtTimer");
+   if(t){t.textContent="⏱️ "+mtFmtTime(mtTest.left);if(mtTest.left<60)t.classList.add("low")}
+   if(mtTest.left<=0){mtTest.timeUp=true;mtFinish()}
+  },1000);
+ });
+};
+function mtFmtTime(s){s=Math.max(0,s);var m=Math.floor(s/60),r=s%60;return bn(m)+":"+(r<10?"০":"")+bn(r)}
+function mtRenderQ(){
+ var t=mtTest,q=t.qs[t.i];
+ var answered=t.qs.filter(function(x){return x.picked>=0}).length;
+ var h='<div class="vbBar" style="justify-content:space-between"><span class="vbCount">প্রশ্ন '+bn(t.i+1)+' / '+bn(t.qs.length)+' · উত্তর দিয়েছ '+bn(answered)+'টি</span>'+
+  '<span class="mtTimer'+(t.left<60?" low":"")+'" id="mtTimer">⏱️ '+mtFmtTime(t.left)+'</span></div>';
+ h+='<div class="mtProg"><i style="width:'+Math.round(100*(t.i+1)/t.qs.length)+'%"></i></div>';
+ if(t.asked>t.qs.length)h+='<p style="font-size:15px;font-weight:700;color:#7a1f4d">এই বই থেকে '+bn(t.poolSize)+'টি প্রশ্ন সাজানো গেছে, তাই test হচ্ছে '+bn(t.qs.length)+'টি প্রশ্নের।</p>';
+ h+='<div class="mtQ">'+(q.chapter?'<span class="vbTag">📖 '+esc(q.chapter)+'</span>':"")+'<h3>'+esc(q.q)+'</h3>';
+ var letters=["ক","খ","গ","ঘ"];
+ h+=q.opts.map(function(o,oi){
+  return '<button class="mtOpt'+(q.picked===oi?" sel":"")+'" onclick="mtPickOpt('+oi+')">'+letters[oi]+') '+esc(o.text)+'</button>';
+ }).join("");
+ h+='<div class="vbBar" style="margin-top:16px">';
+ if(t.i>0)h+='<button class="vbBtn alt" onclick="mtMove(-1)">← আগের প্রশ্ন</button>';
+ if(t.i+1<t.qs.length)h+='<button class="vbBtn" onclick="mtMove(1)">পরের প্রশ্ন →</button>';
+ else h+='<button class="vbBtn" style="font-size:17px" onclick="mtFinish()">✅ Test জমা দাও</button>';
+ h+='</div>';
+ if(t.i+1<t.qs.length)h+='<p style="font-size:14.5px;color:#665;margin:8px 0 0">উত্তর না দিয়েও পরের প্রশ্নে যাওয়া যাবে — আগের প্রশ্নে ফিরে উত্তর বদলাতেও পারবে।</p>';
+ h+='</div>';
+ mtBody().innerHTML=h;
+}
+window.mtPickOpt=function(oi){if(!mtTest||mtTest.done)return;mtTest.qs[mtTest.i].picked=oi;mtRenderQ()};
+window.mtMove=function(d){
+ if(!mtTest||mtTest.done)return;
+ mtTest.i=Math.min(mtTest.qs.length-1,Math.max(0,mtTest.i+d));
+ mtRenderQ();document.getElementById("mcqView").scrollTop=0;
+};
+window.mtFinish=function(){
+ if(!mtTest||mtTest.done)return;
+ mtTest.done=true;mtStopTimer();
+ var t=mtTest;
+ var score=t.qs.filter(function(q){return q.picked>=0&&q.opts[q.picked].ok}).length;
+ var used=t.total-Math.max(0,t.left);
+ var pct=Math.round(100*score/t.qs.length);
+ var msg=pct===100?"সব ঠিক — অসাধারণ! 🎉":pct>=80?"খুব ভালো হয়েছে! 🎉":pct>=60?"ভালো — আরেকটু অনুশীলন করলেই সেরা হবে।":pct>=40?"অধ্যায়গুলো আবার পড়ে আরেকবার test দাও।":"মন খারাপ কোরো না — বইয়ের পাঠ পড়ে আবার চেষ্টা করো, পারবে।";
+ var h='<div class="mtQ"><span class="vbTag">'+CLS[mtClass]+' শ্রেণি · '+esc(mtBook.book)+'</span>';
+ h+='<p class="mtScore">🎉 তোমার score: '+bn(score)+' / '+bn(t.qs.length)+' ('+bn(pct)+'%)</p>';
+ h+='<p style="font-size:16.5px;line-height:1.6;margin:0 0 6px">'+msg+'</p>';
+ h+='<p style="font-size:15.5px;color:#665;margin:0 0 14px">সময় লেগেছে '+mtFmtTime(used)+' মিনিট'+(t.timeUp?" · ⏱️ সময় শেষ হয়ে যাওয়ায় test নিজে নিজেই জমা হয়েছে":"")+'</p>';
+ h+='<div class="vbBar"><button class="vbBtn" onclick="mtStart()">🔁 আবার test দাও (নতুন প্রশ্ন)</button>'+
+    '<button class="vbBtn alt" onclick="mtBackToBooks()">অন্য বই বেছে নাও</button>'+
+    '<button class="vbBtn alt" onclick="mtClose()">← হোমে ফিরুন</button></div></div>';
+ h+='<h3 class="fmChap">📋 উত্তর মিলিয়ে দেখো</h3>';
+ var letters=["ক","খ","গ","ঘ"];
+ h+=t.qs.map(function(q,qi){
+  var correctIdx=-1;
+  q.opts.forEach(function(o,oi){if(o.ok)correctIdx=oi});
+  var right=q.picked>=0&&q.opts[q.picked].ok;
+  var s='<div class="mtReview"><h4>'+(right?"✅":"❌")+' '+bn(qi+1)+'. '+esc(q.q)+'</h4>';
+  if(q.chapter)s+='<p style="color:#665;font-size:14.5px">📖 '+esc(q.chapter)+'</p>';
+  s+=q.opts.map(function(o,oi){
+   var cls="mtOpt"+(o.ok?" right":(oi===q.picked?" wrong":""));
+   return '<div class="'+cls+'" style="cursor:default">'+letters[oi]+') '+esc(o.text)+(o.ok?" ✓ সঠিক উত্তর":(oi===q.picked?" — তোমার উত্তর":""))+'</div>';
+  }).join("");
+  if(q.picked<0)s+='<p><b>তুমি এই প্রশ্নের উত্তর দাওনি।</b></p>';
+  if(q.expl)s+='<p><b>ব্যাখ্যা:</b> '+esc(q.expl)+'</p>';
+  return s+'</div>';
+ }).join("");
+ h+='<div class="vbBar"><button class="vbBtn" onclick="mtStart()">🔁 আবার test দাও (নতুন প্রশ্ন)</button><button class="vbBtn alt" onclick="mtBackToBooks()">অন্য বই বেছে নাও</button></div>';
+ mtBody().innerHTML=h;
+ document.getElementById("mcqView").scrollTop=0;
+};
+window.mtOpen=function(c){
+ if(c&&c>=1&&c<=12)mtClass=c;
+ else if(typeof curClass!=="undefined"&&curClass>=1&&curClass<=12)mtClass=curClass;
+ var v=document.getElementById("mcqView");
+ v.style.display="block";v.scrollTop=0;document.body.style.overflow="hidden";
+ try{history.pushState({view:"mcqtest",cls:mtClass},"")}catch(e){}
+ mtLoadIndex(mtRenderPick);
+};
+window.mtClose=function(){
+ mtStopTimer();
+ document.getElementById("mcqView").style.display="none";
+ document.body.style.overflow="";
+};
+window.addEventListener("popstate",function(){
+ ["formulaView","mcqView"].forEach(function(id){
+  var v=document.getElementById(id);
+  if(v&&v.style.display==="block"){v.style.display="none";document.body.style.overflow=""}
+ });
+ mtStopTimer();
 });
 })();
 </script>

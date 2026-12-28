@@ -1,0 +1,1622 @@
+[
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "ভৌত রাশি ও পরিমাপ",
+    "name": "ঘনত্ব",
+    "formula": "ρ = m / V",
+    "variables": "ρ = ঘনত্ব, m = ভর, V = আয়তন",
+    "unit": "kg/m³",
+    "example": "m = 2 kg, V = 0.001 m³ হলে ρ = 2 ÷ 0.001 = 2000 kg/m³"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "ভৌত রাশি ও পরিমাপ",
+    "name": "আয়তক্ষেত্রের ক্ষেত্রফল",
+    "formula": "A = l × w",
+    "variables": "A = ক্ষেত্রফল, l = দৈর্ঘ্য, w = প্রস্থ",
+    "unit": "m²",
+    "example": "l = 5 m, w = 3 m হলে A = 5 × 3 = 15 m²"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "ভৌত রাশি ও পরিমাপ",
+    "name": "ঘনকের আয়তন",
+    "formula": "V = a³",
+    "variables": "V = আয়তন, a = বাহুর দৈর্ঘ্য",
+    "unit": "m³",
+    "example": "a = 2 m হলে V = 2³ = 8 m³"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "ভৌত রাশি ও পরিমাপ",
+    "name": "আপেক্ষিক ত্রুটি",
+    "formula": "আপেক্ষিক ত্রুটি (%) = (Δx / x) × 100",
+    "variables": "Δx = পরিমাপের ত্রুটি, x = প্রকৃত মান",
+    "unit": "%",
+    "example": "Δx = 0.1, x = 10 হলে ত্রুটি = (0.1 ÷ 10) × 100 = 1%"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "গতি",
+    "name": "সুষম বেগ",
+    "formula": "v = s / t",
+    "variables": "v = বেগ, s = দূরত্ব, t = সময়",
+    "unit": "m/s",
+    "example": "s = 100 m, t = 20 s হলে v = 100 ÷ 20 = 5 m/s"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "গতি",
+    "name": "ত্বরণ",
+    "formula": "a = (v − u) / t",
+    "variables": "a = ত্বরণ, v = শেষ বেগ, u = আদি বেগ, t = সময়",
+    "unit": "m/s²",
+    "example": "u = 5 m/s, v = 20 m/s, t = 3 s হলে a = 15 ÷ 3 = 5 m/s²"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "গতি",
+    "name": "শেষ বেগের সমীকরণ",
+    "formula": "v = u + at",
+    "variables": "v = শেষ বেগ, u = আদি বেগ, a = ত্বরণ, t = সময়",
+    "unit": "m/s",
+    "example": "u = 5 m/s, a = 2 m/s², t = 4 s হলে v = 5 + 2×4 = 13 m/s"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "গতি",
+    "name": "সরণের সমীকরণ",
+    "formula": "s = ut + ½at²",
+    "variables": "s = সরণ, u = আদি বেগ, a = ত্বরণ, t = সময়",
+    "unit": "m",
+    "example": "u = 0, a = 2 m/s², t = 3 s হলে s = ½ × 2 × 9 = 9 m"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "গতি",
+    "name": "বেগ-সরণ সমীকরণ",
+    "formula": "v² = u² + 2as",
+    "variables": "v = শেষ বেগ, u = আদি বেগ, a = ত্বরণ, s = সরণ",
+    "unit": "m/s",
+    "example": "u = 3 m/s, a = 2 m/s², s = 4 m হলে v² = 9 + 16 = 25, তাই v = 5 m/s"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "গতি",
+    "name": "গড় বেগ",
+    "formula": "v̄ = (u + v) / 2",
+    "variables": "v̄ = গড় বেগ, u = আদি বেগ, v = শেষ বেগ (সুষম ত্বরণে)",
+    "unit": "m/s",
+    "example": "u = 4 m/s, v = 12 m/s হলে গড় বেগ = 16 ÷ 2 = 8 m/s"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "গতি",
+    "name": "মুক্ত পতনে বেগ",
+    "formula": "v = gt",
+    "variables": "v = বেগ, g = অভিকর্ষজ ত্বরণ (9.8 m/s²), t = সময়",
+    "unit": "m/s",
+    "example": "t = 2 s হলে v = 9.8 × 2 = 19.6 m/s"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "গতি",
+    "name": "মুক্ত পতনে উচ্চতা",
+    "formula": "h = ½gt²",
+    "variables": "h = অতিক্রান্ত উচ্চতা, g = 9.8 m/s², t = সময়",
+    "unit": "m",
+    "example": "t = 2 s হলে h = ½ × 9.8 × 4 = 19.6 m"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "বল",
+    "name": "নিউটনের দ্বিতীয় সূত্র",
+    "formula": "F = ma",
+    "variables": "F = বল, m = ভর, a = ত্বরণ",
+    "unit": "N",
+    "example": "m = 5 kg, a = 2 m/s² হলে F = 5 × 2 = 10 N"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "বল",
+    "name": "ওজন",
+    "formula": "W = mg",
+    "variables": "W = ওজন, m = ভর, g = 9.8 m/s²",
+    "unit": "N",
+    "example": "m = 10 kg হলে W = 10 × 9.8 = 98 N"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "বল",
+    "name": "ভরবেগ",
+    "formula": "p = mv",
+    "variables": "p = ভরবেগ, m = ভর, v = বেগ",
+    "unit": "kg·m/s",
+    "example": "m = 2 kg, v = 3 m/s হলে p = 2 × 3 = 6 kg·m/s"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "বল",
+    "name": "বলের ঘাত",
+    "formula": "J = FΔt",
+    "variables": "J = ঘাত, F = বল, Δt = বল ক্রিয়ার সময়",
+    "unit": "N·s",
+    "example": "F = 10 N, Δt = 0.5 s হলে J = 10 × 0.5 = 5 N·s"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "বল",
+    "name": "ঘর্ষণ বল",
+    "formula": "f = μN",
+    "variables": "f = ঘর্ষণ বল, μ = ঘর্ষণ গুণাঙ্ক, N = লম্ব প্রতিক্রিয়া বল",
+    "unit": "N",
+    "example": "μ = 0.2, N = 50 N হলে f = 0.2 × 50 = 10 N"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "বল",
+    "name": "হুকের সূত্র (স্প্রিং)",
+    "formula": "F = kx",
+    "variables": "F = স্প্রিংয়ের বল, k = স্প্রিং ধ্রুবক, x = প্রসারণ",
+    "unit": "N",
+    "example": "k = 100 N/m, x = 0.05 m হলে F = 100 × 0.05 = 5 N"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "কাজ-শক্তি-ক্ষমতা",
+    "name": "কাজ",
+    "formula": "W = Fs",
+    "variables": "W = কাজ, F = বল, s = বলের দিকে সরণ",
+    "unit": "J",
+    "example": "F = 10 N, s = 5 m হলে W = 10 × 5 = 50 J"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "কাজ-শক্তি-ক্ষমতা",
+    "name": "গতিশক্তি",
+    "formula": "Eₖ = ½mv²",
+    "variables": "Eₖ = গতিশক্তি, m = ভর, v = বেগ",
+    "unit": "J",
+    "example": "m = 2 kg, v = 3 m/s হলে Eₖ = ½ × 2 × 9 = 9 J"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "কাজ-শক্তি-ক্ষমতা",
+    "name": "বিভব শক্তি",
+    "formula": "Eₚ = mgh",
+    "variables": "Eₚ = বিভব শক্তি, m = ভর, g = 9.8 m/s², h = উচ্চতা",
+    "unit": "J",
+    "example": "m = 2 kg, h = 5 m হলে Eₚ = 2 × 9.8 × 5 = 98 J"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "কাজ-শক্তি-ক্ষমতা",
+    "name": "ক্ষমতা",
+    "formula": "P = W / t",
+    "variables": "P = ক্ষমতা, W = কাজ, t = সময়",
+    "unit": "W",
+    "example": "W = 100 J, t = 5 s হলে P = 100 ÷ 5 = 20 W"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "কাজ-শক্তি-ক্ষমতা",
+    "name": "বল ও বেগ দিয়ে ক্ষমতা",
+    "formula": "P = Fv",
+    "variables": "P = ক্ষমতা, F = বল, v = বেগ",
+    "unit": "W",
+    "example": "F = 10 N, v = 3 m/s হলে P = 10 × 3 = 30 W"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "কাজ-শক্তি-ক্ষমতা",
+    "name": "দক্ষতা",
+    "formula": "দক্ষতা (%) = (কার্যকর শক্তি / মোট শক্তি) × 100",
+    "variables": "কার্যকর শক্তি = কাজে লাগা শক্তি, মোট শক্তি = সরবরাহকৃত শক্তি",
+    "unit": "%",
+    "example": "কার্যকর 80 J, মোট 100 J হলে দক্ষতা = 80%"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "কাজ-শক্তি-ক্ষমতা",
+    "name": "যান্ত্রিক শক্তি",
+    "formula": "E = Eₖ + Eₚ",
+    "variables": "E = মোট যান্ত্রিক শক্তি, Eₖ = গতিশক্তি, Eₚ = বিভব শক্তি",
+    "unit": "J",
+    "example": "Eₖ = 9 J, Eₚ = 98 J হলে E = 9 + 98 = 107 J"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "পদার্থের অবস্থা ও চাপ",
+    "name": "চাপ",
+    "formula": "P = F / A",
+    "variables": "P = চাপ, F = বল, A = ক্ষেত্রফল",
+    "unit": "Pa",
+    "example": "F = 100 N, A = 0.5 m² হলে P = 100 ÷ 0.5 = 200 Pa"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "পদার্থের অবস্থা ও চাপ",
+    "name": "তরলের চাপ",
+    "formula": "P = hρg",
+    "variables": "P = চাপ, h = গভীরতা, ρ = তরলের ঘনত্ব, g = 9.8 m/s²",
+    "unit": "Pa",
+    "example": "h = 2 m, ρ = 1000 kg/m³ হলে P = 2 × 1000 × 9.8 = 19600 Pa"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "পদার্থের অবস্থা ও চাপ",
+    "name": "প্লবতা (আর্কিমিডিস)",
+    "formula": "Fᵦ = Vρg",
+    "variables": "Fᵦ = প্লবতা, V = অপসারিত তরলের আয়তন, ρ = তরলের ঘনত্ব, g = 9.8 m/s²",
+    "unit": "N",
+    "example": "V = 0.001 m³, ρ = 1000 kg/m³ হলে Fᵦ = 0.001 × 1000 × 9.8 = 9.8 N"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "পদার্থের অবস্থা ও চাপ",
+    "name": "প্যাসকেলের সূত্র (হাইড্রলিক প্রেস)",
+    "formula": "F₁/A₁ = F₂/A₂",
+    "variables": "F₁, F₂ = ছোট ও বড় পিস্টনের বল, A₁, A₂ = তাদের ক্ষেত্রফল",
+    "unit": "N",
+    "example": "F₁ = 10 N, A₁ = 0.01 m², A₂ = 0.1 m² হলে F₂ = 10 × (0.1 ÷ 0.01) = 100 N"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "পদার্থের অবস্থা ও চাপ",
+    "name": "আপেক্ষিক ঘনত্ব",
+    "formula": "আপেক্ষিক ঘনত্ব = ρ / ρপানি",
+    "variables": "ρ = পদার্থের ঘনত্ব, ρপানি = পানির ঘনত্ব (1000 kg/m³)",
+    "unit": "— (একক নেই)",
+    "example": "ρ = 2000 kg/m³ হলে আপেক্ষিক ঘনত্ব = 2000 ÷ 1000 = 2"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "পদার্থের অবস্থা ও চাপ",
+    "name": "বয়েলের সূত্র",
+    "formula": "P₁V₁ = P₂V₂",
+    "variables": "P₁, P₂ = আদি ও শেষ চাপ, V₁, V₂ = আদি ও শেষ আয়তন (তাপমাত্রা স্থির)",
+    "unit": "Pa",
+    "example": "P₁ = 100 kPa, V₁ = 2 L, V₂ = 1 L হলে P₂ = 100 × 2 ÷ 1 = 200 kPa"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "তাপ",
+    "name": "তাপের পরিমাণ",
+    "formula": "Q = mcΔT",
+    "variables": "Q = তাপ, m = ভর, c = আপেক্ষিক তাপ, ΔT = তাপমাত্রার পরিবর্তন",
+    "unit": "J",
+    "example": "m = 2 kg, c = 4200 J/kg·K, ΔT = 10 K হলে Q = 2 × 4200 × 10 = 84000 J"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "তাপ",
+    "name": "সুপ্ত তাপ",
+    "formula": "Q = mL",
+    "variables": "Q = তাপ, m = ভর, L = আপেক্ষিক সুপ্ত তাপ",
+    "unit": "J",
+    "example": "বরফ গলনে L = 3.34×10⁵ J/kg, m = 0.5 kg হলে Q = 0.5 × 334000 = 167000 J"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "তাপ",
+    "name": "সেলসিয়াস থেকে কেলভিন",
+    "formula": "T(K) = T(°C) + 273",
+    "variables": "T(K) = কেলভিন তাপমাত্রা, T(°C) = সেলসিয়াস তাপমাত্রা",
+    "unit": "K",
+    "example": "27°C হলে T = 27 + 273 = 300 K"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "তাপ",
+    "name": "সেলসিয়াস থেকে ফারেনহাইট",
+    "formula": "T(°F) = (9/5)T(°C) + 32",
+    "variables": "T(°F) = ফারেনহাইট, T(°C) = সেলসিয়াস তাপমাত্রা",
+    "unit": "°F",
+    "example": "25°C হলে T = (9/5)×25 + 32 = 45 + 32 = 77°F"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "তাপ",
+    "name": "দৈর্ঘ্য প্রসারণ",
+    "formula": "ΔL = αLΔT",
+    "variables": "ΔL = দৈর্ঘ্য বৃদ্ধি, α = দৈর্ঘ্য প্রসারণ গুণাঙ্ক, L = আদি দৈর্ঘ্য, ΔT = তাপমাত্রা বৃদ্ধি",
+    "unit": "m",
+    "example": "α = 12×10⁻⁶ /K, L = 10 m, ΔT = 50 K হলে ΔL = 12×10⁻⁶ × 10 × 50 = 0.006 m = 6 mm"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "তাপ",
+    "name": "তাপ ধারণ ক্ষমতা",
+    "formula": "C = Q / ΔT",
+    "variables": "C = তাপ ধারণ ক্ষমতা, Q = গৃহীত তাপ, ΔT = তাপমাত্রা বৃদ্ধি",
+    "unit": "J/K",
+    "example": "Q = 8400 J, ΔT = 10 K হলে C = 8400 ÷ 10 = 840 J/K"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "তরঙ্গ ও শব্দ",
+    "name": "তরঙ্গের বেগ",
+    "formula": "v = fλ",
+    "variables": "v = তরঙ্গের বেগ, f = কম্পাঙ্ক, λ = তরঙ্গদৈর্ঘ্য",
+    "unit": "m/s",
+    "example": "f = 50 Hz, λ = 2 m হলে v = 50 × 2 = 100 m/s"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "তরঙ্গ ও শব্দ",
+    "name": "পর্যায়কাল",
+    "formula": "T = 1 / f",
+    "variables": "T = পর্যায়কাল, f = কম্পাঙ্ক",
+    "unit": "s",
+    "example": "f = 20 Hz হলে T = 1 ÷ 20 = 0.05 s"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "তরঙ্গ ও শব্দ",
+    "name": "প্রতিধ্বনির দূরত্ব",
+    "formula": "d = vt / 2",
+    "variables": "d = প্রতিফলকের দূরত্ব, v = শব্দের বেগ (340 m/s), t = প্রতিধ্বনি ফিরতে সময়",
+    "unit": "m",
+    "example": "t = 2 s হলে d = 340 × 2 ÷ 2 = 340 m"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "তরঙ্গ ও শব্দ",
+    "name": "কম্পাঙ্ক",
+    "formula": "f = n / t",
+    "variables": "f = কম্পাঙ্ক, n = কম্পনের সংখ্যা, t = সময়",
+    "unit": "Hz",
+    "example": "n = 100, t = 5 s হলে f = 100 ÷ 5 = 20 Hz"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "তরঙ্গ ও শব্দ",
+    "name": "শব্দের তীব্রতা",
+    "formula": "I = P / A",
+    "variables": "I = তীব্রতা, P = শব্দের ক্ষমতা, A = ক্ষেত্রফল",
+    "unit": "W/m²",
+    "example": "P = 10 W, A = 2 m² হলে I = 10 ÷ 2 = 5 W/m²"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "আলো",
+    "name": "প্রতিফলনের সূত্র",
+    "formula": "∠i = ∠r",
+    "variables": "∠i = আপতন কোণ, ∠r = প্রতিফলন কোণ (অভিলম্বের সাপেক্ষে)",
+    "unit": "° (ডিগ্রি)",
+    "example": "আপতন কোণ 30° হলে প্রতিফলন কোণও 30°"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "আলো",
+    "name": "প্রতিসরাঙ্ক",
+    "formula": "n = c / v",
+    "variables": "n = প্রতিসরাঙ্ক, c = শূন্যে আলোর বেগ (3×10⁸ m/s), v = মাধ্যমে আলোর বেগ",
+    "unit": "— (একক নেই)",
+    "example": "v = 2×10⁸ m/s হলে n = 3×10⁸ ÷ 2×10⁸ = 1.5"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "আলো",
+    "name": "লেন্সের সূত্র",
+    "formula": "1/f = 1/v + 1/u",
+    "variables": "f = ফোকাস দূরত্ব, v = প্রতিবিম্বের দূরত্ব, u = বস্তুর দূরত্ব",
+    "unit": "m",
+    "example": "u = 20 cm, v = 20 cm হলে 1/f = 1/20 + 1/20 = 1/10, তাই f = 10 cm"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "আলো",
+    "name": "বিবর্ধন",
+    "formula": "m = v / u",
+    "variables": "m = বিবর্ধন, v = প্রতিবিম্বের দূরত্ব, u = বস্তুর দূরত্ব",
+    "unit": "— (একক নেই)",
+    "example": "v = 30 cm, u = 15 cm হলে m = 30 ÷ 15 = 2 গুণ"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "আলো",
+    "name": "গোলীয় দর্পণের ফোকাস",
+    "formula": "f = R / 2",
+    "variables": "f = ফোকাস দূরত্ব, R = বক্রতার ব্যাসার্ধ",
+    "unit": "m",
+    "example": "R = 40 cm হলে f = 40 ÷ 2 = 20 cm"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "আলো",
+    "name": "লেন্সের ক্ষমতা",
+    "formula": "P = 1 / f",
+    "variables": "P = লেন্সের ক্ষমতা, f = ফোকাস দূরত্ব (মিটারে)",
+    "unit": "D (ডায়াপ্টার)",
+    "example": "f = 0.5 m হলে P = 1 ÷ 0.5 = 2 D"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "স্থির ও চল বিদ্যুৎ",
+    "name": "তড়িৎ আধান",
+    "formula": "Q = It",
+    "variables": "Q = আধান, I = তড়িৎপ্রবাহ, t = সময়",
+    "unit": "C",
+    "example": "I = 2 A, t = 10 s হলে Q = 2 × 10 = 20 C"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "স্থির ও চল বিদ্যুৎ",
+    "name": "ওহমের সূত্র",
+    "formula": "V = IR",
+    "variables": "V = বিভব পার্থক্য, I = তড়িৎপ্রবাহ, R = রোধ",
+    "unit": "V",
+    "example": "I = 2 A, R = 5 Ω হলে V = 2 × 5 = 10 V"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "স্থির ও চল বিদ্যুৎ",
+    "name": "রোধ ও রোধকত্ব",
+    "formula": "R = ρL / A",
+    "variables": "R = রোধ, ρ = রোধকত্ব, L = তারের দৈর্ঘ্য, A = প্রস্থচ্ছেদের ক্ষেত্রফল",
+    "unit": "Ω",
+    "example": "ρ = 1.7×10⁻⁸ Ω·m, L = 10 m, A = 1×10⁻⁶ m² হলে R = 1.7×10⁻⁷ ÷ 1×10⁻⁶ = 0.17 Ω"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "স্থির ও চল বিদ্যুৎ",
+    "name": "তড়িৎ ক্ষমতা",
+    "formula": "P = VI",
+    "variables": "P = ক্ষমতা, V = বিভব পার্থক্য, I = তড়িৎপ্রবাহ",
+    "unit": "W",
+    "example": "V = 12 V, I = 2 A হলে P = 12 × 2 = 24 W"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "স্থির ও চল বিদ্যুৎ",
+    "name": "তড়িৎ শক্তি",
+    "formula": "E = VIt",
+    "variables": "E = শক্তি, V = বিভব পার্থক্য, I = তড়িৎপ্রবাহ, t = সময়",
+    "unit": "J",
+    "example": "V = 12 V, I = 2 A, t = 3600 s হলে E = 12 × 2 × 3600 = 86400 J"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "স্থির ও চল বিদ্যুৎ",
+    "name": "শ্রেণি সংযোগে রোধ",
+    "formula": "R = R₁ + R₂",
+    "variables": "R = তুল্য রোধ, R₁, R₂ = পৃথক রোধ",
+    "unit": "Ω",
+    "example": "R₁ = 3 Ω, R₂ = 5 Ω হলে R = 3 + 5 = 8 Ω"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "স্থির ও চল বিদ্যুৎ",
+    "name": "সমান্তরাল সংযোগে রোধ",
+    "formula": "1/R = 1/R₁ + 1/R₂",
+    "variables": "R = তুল্য রোধ, R₁, R₂ = পৃথক রোধ",
+    "unit": "Ω",
+    "example": "R₁ = 6 Ω, R₂ = 3 Ω হলে 1/R = 1/6 + 1/3 = 1/2, তাই R = 2 Ω"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "স্থির ও চল বিদ্যুৎ",
+    "name": "কুলম্বের সূত্র",
+    "formula": "F = kq₁q₂ / r²",
+    "variables": "F = স্থির তড়িৎ বল, k = 9×10⁹ N·m²/C², q₁, q₂ = আধান, r = দূরত্ব",
+    "unit": "N",
+    "example": "q₁ = q₂ = 1×10⁻⁶ C, r = 0.1 m হলে F = 9×10⁹ × 1×10⁻¹² ÷ 0.01 = 0.9 N"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "চুম্বক",
+    "name": "চৌম্বক ক্ষেত্রে তারের ওপর বল",
+    "formula": "F = BIL",
+    "variables": "F = বল, B = চৌম্বক ক্ষেত্র, I = তড়িৎপ্রবাহ, L = তারের দৈর্ঘ্য",
+    "unit": "N",
+    "example": "B = 0.5 T, I = 2 A, L = 0.1 m হলে F = 0.5 × 2 × 0.1 = 0.1 N"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "চুম্বক",
+    "name": "চলন্ত আধানের ওপর বল",
+    "formula": "F = qvB",
+    "variables": "F = বল, q = আধান, v = বেগ, B = চৌম্বক ক্ষেত্র (লম্বভাবে চললে)",
+    "unit": "N",
+    "example": "ইলেকট্রন q = 1.6×10⁻¹⁹ C, v = 1×10⁶ m/s, B = 0.1 T হলে F = 1.6×10⁻¹⁹ × 1×10⁶ × 0.1 = 1.6×10⁻¹⁴ N"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "চুম্বক",
+    "name": "চৌম্বক ফ্লাক্স",
+    "formula": "Φ = BA cosθ",
+    "variables": "Φ = ফ্লাক্স, B = চৌম্বক ক্ষেত্র, A = ক্ষেত্রফল, θ = B ও অভিলম্বের মধ্যবর্তী কোণ",
+    "unit": "Wb",
+    "example": "B = 0.5 T, A = 0.02 m², θ = 0° হলে Φ = 0.5 × 0.02 = 0.01 Wb"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "আধুনিক পদার্থ",
+    "name": "ভর-শক্তি সমীকরণ (আইনস্টাইন)",
+    "formula": "E = mc²",
+    "variables": "E = শক্তি, m = ভর, c = আলোর বেগ (3×10⁸ m/s)",
+    "unit": "J",
+    "example": "m = 1 kg হলে E = 1 × (3×10⁸)² = 9×10¹⁶ J"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "আধুনিক পদার্থ",
+    "name": "ফোটনের শক্তি",
+    "formula": "E = hf",
+    "variables": "E = ফোটনের শক্তি, h = প্ল্যাংকের ধ্রুবক (6.626×10⁻³⁴ J·s), f = কম্পাঙ্ক",
+    "unit": "J",
+    "example": "f = 5×10¹⁴ Hz হলে E = 6.626×10⁻³⁴ × 5×10¹⁴ = 3.313×10⁻¹⁹ J"
+  },
+  {
+    "segment": "Physics",
+    "level": "9-10",
+    "chapter": "আধুনিক পদার্থ",
+    "name": "অর্ধায়ু",
+    "formula": "N = N₀ × (½)^(t/T)",
+    "variables": "N = অবশিষ্ট পরমাণু, N₀ = আদি পরমাণু, t = সময়, T = অর্ধায়ু",
+    "unit": "— (সংখ্যা)",
+    "example": "N₀ = 80, t = 2T হলে N = 80 × (½)² = 80 ÷ 4 = 20"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "ভেক্টর",
+    "name": "ভেক্টরের মান",
+    "formula": "|A| = √(Aₓ² + Aᵧ²)",
+    "variables": "|A| = ভেক্টরের মান, Aₓ, Aᵧ = x ও y উপাংশ",
+    "unit": "— (ভেক্টরের একক)",
+    "example": "Aₓ = 3, Aᵧ = 4 হলে |A| = √(9 + 16) = 5"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "ভেক্টর",
+    "name": "ডট গুণন",
+    "formula": "A·B = AB cosθ",
+    "variables": "A, B = ভেক্টরদ্বয়ের মান, θ = মধ্যবর্তী কোণ",
+    "unit": "— (এককদ্বয়ের গুণফল)",
+    "example": "A = 5, B = 4, θ = 60° হলে A·B = 5 × 4 × 0.5 = 10"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "ভেক্টর",
+    "name": "ক্রস গুণনের মান",
+    "formula": "|A×B| = AB sinθ",
+    "variables": "A, B = ভেক্টরদ্বয়ের মান, θ = মধ্যবর্তী কোণ",
+    "unit": "— (এককদ্বয়ের গুণফল)",
+    "example": "A = 5, B = 4, θ = 90° হলে |A×B| = 5 × 4 × 1 = 20"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "ভেক্টর",
+    "name": "একক ভেক্টর",
+    "formula": "â = A / |A|",
+    "variables": "â = একক ভেক্টর, A = ভেক্টর, |A| = তার মান",
+    "unit": "— (একক নেই)",
+    "example": "A = (3, 4), |A| = 5 হলে â = (3/5, 4/5) = (0.6, 0.8)"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "ভেক্টর",
+    "name": "দুই ভেক্টরের লব্ধি",
+    "formula": "R = √(A² + B² + 2AB cosθ)",
+    "variables": "R = লব্ধির মান, A, B = ভেক্টরদ্বয়ের মান, θ = মধ্যবর্তী কোণ",
+    "unit": "— (ভেক্টরের একক)",
+    "example": "A = 3, B = 4, θ = 90° হলে R = √(9 + 16) = 5"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "নিউটনীয় বলবিদ্যা",
+    "name": "বল ও ভরবেগের পরিবর্তন",
+    "formula": "F = Δp / Δt",
+    "variables": "F = বল, Δp = ভরবেগের পরিবর্তন, Δt = সময়",
+    "unit": "N",
+    "example": "Δp = 20 kg·m/s, Δt = 2 s হলে F = 20 ÷ 2 = 10 N"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "নিউটনীয় বলবিদ্যা",
+    "name": "কেন্দ্রমুখী বল",
+    "formula": "F = mv² / r",
+    "variables": "F = কেন্দ্রমুখী বল, m = ভর, v = বেগ, r = বৃত্তের ব্যাসার্ধ",
+    "unit": "N",
+    "example": "m = 2 kg, v = 3 m/s, r = 3 m হলে F = 2 × 9 ÷ 3 = 6 N"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "নিউটনীয় বলবিদ্যা",
+    "name": "কৌণিক ভরবেগ",
+    "formula": "L = mvr",
+    "variables": "L = কৌণিক ভরবেগ, m = ভর, v = বেগ, r = ব্যাসার্ধ",
+    "unit": "kg·m²/s",
+    "example": "m = 2 kg, v = 3 m/s, r = 0.5 m হলে L = 2 × 3 × 0.5 = 3 kg·m²/s"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "নিউটনীয় বলবিদ্যা",
+    "name": "টর্ক",
+    "formula": "τ = rF sinθ",
+    "variables": "τ = টর্ক, r = অক্ষ থেকে দূরত্ব, F = বল, θ = r ও F-এর মধ্যবর্তী কোণ",
+    "unit": "N·m",
+    "example": "r = 0.5 m, F = 10 N, θ = 90° হলে τ = 0.5 × 10 = 5 N·m"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "নিউটনীয় বলবিদ্যা",
+    "name": "জড়তার ভ্রামক (বিন্দু ভর)",
+    "formula": "I = mr²",
+    "variables": "I = জড়তার ভ্রামক, m = ভর, r = অক্ষ থেকে দূরত্ব",
+    "unit": "kg·m²",
+    "example": "m = 2 kg, r = 0.5 m হলে I = 2 × 0.25 = 0.5 kg·m²"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "নিউটনীয় বলবিদ্যা",
+    "name": "রাস্তার ব্যাংকিং কোণ",
+    "formula": "tanθ = v² / (rg)",
+    "variables": "θ = ব্যাংকিং কোণ, v = নিরাপদ বেগ, r = বাঁকের ব্যাসার্ধ, g = 9.8 m/s²",
+    "unit": "° (ডিগ্রি)",
+    "example": "v = 14 m/s, r = 20 m হলে tanθ = 196 ÷ (20 × 9.8) = 1, তাই θ = 45°"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "নিউটনীয় বলবিদ্যা",
+    "name": "ভরবেগ সংরক্ষণ (সংঘর্ষ)",
+    "formula": "m₁u₁ + m₂u₂ = (m₁ + m₂)v",
+    "variables": "m₁, m₂ = ভর, u₁, u₂ = আদি বেগ, v = আটকে যাওয়ার পর যৌথ বেগ",
+    "unit": "m/s",
+    "example": "2 kg বস্তু 3 m/s বেগে স্থির 1 kg বস্তুকে আঘাত করে আটকে গেলে v = (2×3) ÷ 3 = 2 m/s"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "কাজ-শক্তি",
+    "name": "কাজ (কোণসহ)",
+    "formula": "W = Fs cosθ",
+    "variables": "W = কাজ, F = বল, s = সরণ, θ = বল ও সরণের মধ্যবর্তী কোণ",
+    "unit": "J",
+    "example": "F = 10 N, s = 5 m, θ = 60° হলে W = 10 × 5 × 0.5 = 25 J"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "কাজ-শক্তি",
+    "name": "স্প্রিংয়ের বিভব শক্তি",
+    "formula": "U = ½kx²",
+    "variables": "U = বিভব শক্তি, k = স্প্রিং ধ্রুবক, x = প্রসারণ",
+    "unit": "J",
+    "example": "k = 200 N/m, x = 0.1 m হলে U = ½ × 200 × 0.01 = 1 J"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "কাজ-শক্তি",
+    "name": "ঘূর্ণন ক্ষমতা",
+    "formula": "P = τω",
+    "variables": "P = ক্ষমতা, τ = টর্ক, ω = কৌণিক বেগ",
+    "unit": "W",
+    "example": "τ = 10 N·m, ω = 5 rad/s হলে P = 10 × 5 = 50 W"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "কাজ-শক্তি",
+    "name": "ঘূর্ণন গতিশক্তি",
+    "formula": "Eₖ = ½Iω²",
+    "variables": "Eₖ = গতিশক্তি, I = জড়তার ভ্রামক, ω = কৌণিক বেগ",
+    "unit": "J",
+    "example": "I = 2 kg·m², ω = 3 rad/s হলে Eₖ = ½ × 2 × 9 = 9 J"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "কাজ-শক্তি",
+    "name": "শক্তি সংরক্ষণ (পতন)",
+    "formula": "mgh = ½mv²",
+    "variables": "m = ভর, g = 9.8 m/s², h = উচ্চতা, v = ভূমিতে বেগ",
+    "unit": "m/s",
+    "example": "h = 5 m থেকে পড়লে v = √(2 × 9.8 × 5) = √98 ≈ 9.9 m/s"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "মহাকর্ষ",
+    "name": "মহাকর্ষ বল",
+    "formula": "F = Gm₁m₂ / r²",
+    "variables": "F = মহাকর্ষ বল, G = 6.67×10⁻¹¹ N·m²/kg², m₁, m₂ = ভর, r = দূরত্ব",
+    "unit": "N",
+    "example": "m₁ = m₂ = 10 kg, r = 1 m হলে F = 6.67×10⁻¹¹ × 100 = 6.67×10⁻⁹ N"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "মহাকর্ষ",
+    "name": "অভিকর্ষজ ত্বরণ",
+    "formula": "g = GM / R²",
+    "variables": "g = অভিকর্ষজ ত্বরণ, G = মহাকর্ষ ধ্রুবক, M = গ্রহের ভর, R = গ্রহের ব্যাসার্ধ",
+    "unit": "m/s²",
+    "example": "ব্যাসার্ধ দ্বিগুণ হলে g হয় এক-চতুর্থাংশ: 9.8 ÷ 4 = 2.45 m/s²"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "মহাকর্ষ",
+    "name": "মুক্তিবেগ",
+    "formula": "vₑ = √(2gR)",
+    "variables": "vₑ = মুক্তিবেগ, g = 9.8 m/s², R = পৃথিবীর ব্যাসার্ধ (6.4×10⁶ m)",
+    "unit": "m/s",
+    "example": "vₑ = √(2 × 9.8 × 6.4×10⁶) = √(1.2544×10⁸) ≈ 11200 m/s = 11.2 km/s"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "মহাকর্ষ",
+    "name": "কক্ষীয় বেগ (ভূপৃষ্ঠের কাছে)",
+    "formula": "v₀ = √(gR)",
+    "variables": "v₀ = কক্ষীয় বেগ, g = 9.8 m/s², R = 6.4×10⁶ m",
+    "unit": "m/s",
+    "example": "v₀ = √(9.8 × 6.4×10⁶) = √(6.272×10⁷) ≈ 7920 m/s = 7.92 km/s"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "মহাকর্ষ",
+    "name": "কেপলারের তৃতীয় সূত্র",
+    "formula": "T² ∝ r³",
+    "variables": "T = আবর্তনকাল, r = কক্ষপথের ব্যাসার্ধ",
+    "unit": "s",
+    "example": "r চার গুণ হলে T² হয় 64 গুণ, তাই T হয় √64 = 8 গুণ"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "মহাকর্ষ",
+    "name": "মহাকর্ষ বিভব",
+    "formula": "V = −GM / r",
+    "variables": "V = মহাকর্ষ বিভব, G = মহাকর্ষ ধ্রুবক, M = গ্রহের ভর, r = কেন্দ্র থেকে দূরত্ব",
+    "unit": "J/kg",
+    "example": "পৃথিবীর পৃষ্ঠে V = −gR = −9.8 × 6.4×10⁶ ≈ −6.27×10⁷ J/kg"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "পর্যায়বৃত্ত গতি",
+    "name": "সরল ছন্দিত গতির সরণ",
+    "formula": "x = A sin(ωt + φ)",
+    "variables": "x = সরণ, A = বিস্তার, ω = কৌণিক কম্পাঙ্ক, t = সময়, φ = আদি দশা",
+    "unit": "m",
+    "example": "A = 0.1 m হলে sin-এর মান 1 হলে সর্বোচ্চ সরণ x = 0.1 m"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "পর্যায়বৃত্ত গতি",
+    "name": "স্প্রিং-ভরের পর্যায়কাল",
+    "formula": "T = 2π√(m/k)",
+    "variables": "T = পর্যায়কাল, m = ভর, k = স্প্রিং ধ্রুবক",
+    "unit": "s",
+    "example": "m = 1 kg, k = 39.5 N/m (≈4π²) হলে T = 2π × √(1/39.5) ≈ 1 s"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "পর্যায়বৃত্ত গতি",
+    "name": "সরল দোলকের পর্যায়কাল",
+    "formula": "T = 2π√(L/g)",
+    "variables": "T = পর্যায়কাল, L = দোলকের দৈর্ঘ্য, g = 9.8 m/s²",
+    "unit": "s",
+    "example": "L = 1 m হলে T = 2π × √(1/9.8) ≈ 2.01 s"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "পর্যায়বৃত্ত গতি",
+    "name": "কৌণিক কম্পাঙ্ক",
+    "formula": "ω = 2πf",
+    "variables": "ω = কৌণিক কম্পাঙ্ক, f = কম্পাঙ্ক",
+    "unit": "rad/s",
+    "example": "f = 5 Hz হলে ω = 2 × 3.14 × 5 = 31.4 rad/s"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "পর্যায়বৃত্ত গতি",
+    "name": "সরল ছন্দিত গতিতে সর্বোচ্চ বেগ",
+    "formula": "vₘₐₓ = Aω",
+    "variables": "vₘₐₓ = সর্বোচ্চ বেগ, A = বিস্তার, ω = কৌণিক কম্পাঙ্ক",
+    "unit": "m/s",
+    "example": "A = 0.1 m, ω = 10 rad/s হলে vₘₐₓ = 0.1 × 10 = 1 m/s"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "তাপ ও গতিতত্ত্ব",
+    "name": "আদর্শ গ্যাসের সমীকরণ",
+    "formula": "PV = nRT",
+    "variables": "P = চাপ, V = আয়তন, n = মোল সংখ্যা, R = 8.314 J/mol·K, T = তাপমাত্রা (K)",
+    "unit": "Pa·m³",
+    "example": "n = 1 mol, T = 300 K হলে PV = 1 × 8.314 × 300 = 2494.2 Pa·m³"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "তাপ ও গতিতত্ত্ব",
+    "name": "অণুর গড় গতিশক্তি",
+    "formula": "Ēₖ = (3/2)kT",
+    "variables": "Ēₖ = প্রতি অণুর গড় গতিশক্তি, k = 1.38×10⁻²³ J/K, T = তাপমাত্রা",
+    "unit": "J",
+    "example": "T = 300 K হলে Ēₖ = 1.5 × 1.38×10⁻²³ × 300 = 6.21×10⁻²¹ J"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "তাপ ও গতিতত্ত্ব",
+    "name": "rms বেগ",
+    "formula": "vᵣₘₛ = √(3RT/M)",
+    "variables": "vᵣₘₛ = মূল গড় বর্গ বেগ, R = 8.314 J/mol·K, T = তাপমাত্রা, M = মোলার ভর (kg/mol)",
+    "unit": "m/s",
+    "example": "অক্সিজেন M = 0.032 kg/mol, T = 300 K হলে v = √(7482.6 ÷ 0.032) ≈ 484 m/s"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "তাপ ও গতিতত্ত্ব",
+    "name": "তাপগতিবিদ্যার প্রথম সূত্র",
+    "formula": "ΔU = Q − W",
+    "variables": "ΔU = অন্তঃশক্তির পরিবর্তন, Q = গৃহীত তাপ, W = সিস্টেমের কৃতকাজ",
+    "unit": "J",
+    "example": "Q = 500 J, W = 200 J হলে ΔU = 500 − 200 = 300 J"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "তাপ ও গতিতত্ত্ব",
+    "name": "কার্নো চক্রের দক্ষতা",
+    "formula": "η = 1 − T₂/T₁",
+    "variables": "η = দক্ষতা, T₁ = উৎসের তাপমাত্রা, T₂ = গ্রাহকের তাপমাত্রা (K)",
+    "unit": "— (ভগ্নাংশ)",
+    "example": "T₁ = 600 K, T₂ = 300 K হলে η = 1 − 0.5 = 0.5 = 50%"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "তাপ ও গতিতত্ত্ব",
+    "name": "মেয়ারের সম্পর্ক",
+    "formula": "Cₚ − Cᵥ = R",
+    "variables": "Cₚ = স্থির চাপে মোলার আপেক্ষিক তাপ, Cᵥ = স্থির আয়তনে, R = 8.314 J/mol·K",
+    "unit": "J/mol·K",
+    "example": "Cₚ = 29.1, Cᵥ = 20.8 হলে পার্থক্য = 29.1 − 20.8 = 8.3 ≈ R"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "স্থির তড়িৎ",
+    "name": "তড়িৎ প্রাবল্য",
+    "formula": "E = F / q",
+    "variables": "E = তড়িৎ প্রাবল্য, F = বল, q = পরীক্ষামূলক আধান",
+    "unit": "N/C",
+    "example": "F = 0.02 N, q = 0.001 C হলে E = 0.02 ÷ 0.001 = 20 N/C"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "স্থির তড়িৎ",
+    "name": "বিন্দু আধানের প্রাবল্য",
+    "formula": "E = kq / r²",
+    "variables": "E = প্রাবল্য, k = 9×10⁹ N·m²/C², q = আধান, r = দূরত্ব",
+    "unit": "N/C",
+    "example": "q = 1×10⁻⁹ C, r = 0.1 m হলে E = 9×10⁹ × 1×10⁻⁹ ÷ 0.01 = 900 N/C"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "স্থির তড়িৎ",
+    "name": "তড়িৎ বিভব",
+    "formula": "V = kq / r",
+    "variables": "V = বিভব, k = 9×10⁹ N·m²/C², q = আধান, r = দূরত্ব",
+    "unit": "V",
+    "example": "q = 1×10⁻⁶ C, r = 0.9 m হলে V = 9000 ÷ 0.9 = 10000 V"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "স্থির তড়িৎ",
+    "name": "ধারকত্ব",
+    "formula": "C = Q / V",
+    "variables": "C = ধারকত্ব, Q = আধান, V = বিভব পার্থক্য",
+    "unit": "F",
+    "example": "Q = 0.001 C, V = 10 V হলে C = 0.001 ÷ 10 = 0.0001 F = 100 μF"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "স্থির তড়িৎ",
+    "name": "ধারকে সঞ্চিত শক্তি",
+    "formula": "U = ½CV²",
+    "variables": "U = শক্তি, C = ধারকত্ব, V = বিভব পার্থক্য",
+    "unit": "J",
+    "example": "C = 100 μF = 1×10⁻⁴ F, V = 10 V হলে U = ½ × 1×10⁻⁴ × 100 = 0.005 J"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "স্থির তড়িৎ",
+    "name": "সমান্তরালে ধারক",
+    "formula": "C = C₁ + C₂",
+    "variables": "C = তুল্য ধারকত্ব, C₁, C₂ = পৃথক ধারকত্ব",
+    "unit": "F",
+    "example": "C₁ = 2 μF, C₂ = 3 μF হলে C = 2 + 3 = 5 μF"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "চল তড়িৎ",
+    "name": "তড়িৎ ঘনত্ব",
+    "formula": "J = I / A",
+    "variables": "J = তড়িৎ ঘনত্ব, I = তড়িৎপ্রবাহ, A = প্রস্থচ্ছেদের ক্ষেত্রফল",
+    "unit": "A/m²",
+    "example": "I = 2 A, A = 1×10⁻⁶ m² হলে J = 2 ÷ 1×10⁻⁶ = 2×10⁶ A/m²"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "চল তড়িৎ",
+    "name": "রোধের তাপমাত্রা নির্ভরতা",
+    "formula": "Rₜ = R₀(1 + αt)",
+    "variables": "Rₜ = t°C-এ রোধ, R₀ = 0°C-এ রোধ, α = তাপমাত্রা গুণাঙ্ক, t = তাপমাত্রা",
+    "unit": "Ω",
+    "example": "R₀ = 100 Ω, α = 0.004 /°C, t = 50°C হলে Rₜ = 100 × (1 + 0.2) = 120 Ω"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "চল তড়িৎ",
+    "name": "কির্চহফের প্রথম সূত্র",
+    "formula": "ΣI = 0 (জংশনে)",
+    "variables": "ΣI = জংশনে প্রবাহের বীজগাণিতিক যোগফল (আগত ধনাত্মক, নির্গত ঋণাত্মক)",
+    "unit": "A",
+    "example": "জংশনে 5 A ঢুকলে বের হওয়া প্রবাহ 2 A + 3 A = 5 A, যোগফল শূন্য"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "চল তড়িৎ",
+    "name": "হুইটস্টোন ব্রিজ",
+    "formula": "P/Q = R/S",
+    "variables": "P, Q, R, S = ব্রিজের চার বাহুর রোধ (ভারসাম্যে)",
+    "unit": "Ω",
+    "example": "P = 10 Ω, Q = 20 Ω, R = 15 Ω হলে S = 15 × 20 ÷ 10 = 30 Ω"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "চল তড়িৎ",
+    "name": "জুলের তাপ",
+    "formula": "H = I²Rt",
+    "variables": "H = উৎপন্ন তাপ, I = তড়িৎপ্রবাহ, R = রোধ, t = সময়",
+    "unit": "J",
+    "example": "I = 2 A, R = 5 Ω, t = 10 s হলে H = 4 × 5 × 10 = 200 J"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "চল তড়িৎ",
+    "name": "কোষের প্রান্তীয় বিভব",
+    "formula": "V = E − Ir",
+    "variables": "V = প্রান্তীয় বিভব, E = তড়িচ্চালক বল, I = প্রবাহ, r = অভ্যন্তরীণ রোধ",
+    "unit": "V",
+    "example": "E = 12 V, I = 2 A, r = 0.5 Ω হলে V = 12 − 2×0.5 = 11 V"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "ভৌত আলোকবিজ্ঞান",
+    "name": "ইয়ং-এর ব্যতিচার: ডোরার প্রস্থ",
+    "formula": "β = λD / d",
+    "variables": "β = ডোরার প্রস্থ, λ = তরঙ্গদৈর্ঘ্য, D = পর্দার দূরত্ব, d = চিরদ্বয়ের ব্যবধান",
+    "unit": "m",
+    "example": "λ = 600 nm = 6×10⁻⁷ m, D = 1 m, d = 0.001 m হলে β = 6×10⁻⁷ ÷ 0.001 = 0.6 mm"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "ভৌত আলোকবিজ্ঞান",
+    "name": "একক চিরে অপবর্তন",
+    "formula": "a sinθ = mλ",
+    "variables": "a = চিরের প্রস্থ, θ = অপবর্তন কোণ, m = ক্রম, λ = তরঙ্গদৈর্ঘ্য",
+    "unit": "m",
+    "example": "λ = 500 nm, a = 0.01 mm, m = 1 হলে sinθ = 5×10⁻⁷ ÷ 1×10⁻⁵ = 0.05, θ ≈ 2.87°"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "ভৌত আলোকবিজ্ঞান",
+    "name": "ম্যালাসের সূত্র (সমবর্তন)",
+    "formula": "I = I₀ cos²θ",
+    "variables": "I = নির্গত তীব্রতা, I₀ = আপতিত তীব্রতা, θ = সমবর্তকদ্বয়ের কোণ",
+    "unit": "W/m²",
+    "example": "I₀ = 100 W/m², θ = 60° হলে I = 100 × 0.25 = 25 W/m²"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "ভৌত আলোকবিজ্ঞান",
+    "name": "ব্র্যাগের সূত্র",
+    "formula": "2d sinθ = mλ",
+    "variables": "d = কেলাস তলের ব্যবধান, θ = আপতন কোণ, m = ক্রম, λ = তরঙ্গদৈর্ঘ্য",
+    "unit": "m",
+    "example": "d = 0.2 nm, θ = 30°, m = 1 হলে λ = 2 × 0.2 × 0.5 = 0.2 nm"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "আধুনিক পদার্থবিজ্ঞান",
+    "name": "ফটোতড়িৎ ক্রিয়া",
+    "formula": "Kₘₐₓ = hf − φ",
+    "variables": "Kₘₐₓ = নির্গত ইলেকট্রনের সর্বোচ্চ গতিশক্তি, hf = ফোটনের শক্তি, φ = কার্য অপেক্ষক",
+    "unit": "J (বা eV)",
+    "example": "hf = 5 eV, φ = 2 eV হলে Kₘₐₓ = 5 − 2 = 3 eV"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "আধুনিক পদার্থবিজ্ঞান",
+    "name": "ডি ব্রগলি তরঙ্গদৈর্ঘ্য",
+    "formula": "λ = h / (mv)",
+    "variables": "λ = তরঙ্গদৈর্ঘ্য, h = 6.626×10⁻³⁴ J·s, m = ভর, v = বেগ",
+    "unit": "m",
+    "example": "ইলেকট্রন m = 9.11×10⁻³¹ kg, v = 1×10⁶ m/s হলে λ = 6.626×10⁻³⁴ ÷ 9.11×10⁻²⁵ ≈ 7.27×10⁻¹⁰ m"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "আধুনিক পদার্থবিজ্ঞান",
+    "name": "বোরের শক্তিস্তর (হাইড্রোজেন)",
+    "formula": "Eₙ = −13.6 / n² eV",
+    "variables": "Eₙ = n-তম কক্ষপথে শক্তি, n = প্রধান কোয়ান্টাম সংখ্যা",
+    "unit": "eV",
+    "example": "n = 2 হলে E₂ = −13.6 ÷ 4 = −3.4 eV"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "আধুনিক পদার্থবিজ্ঞান",
+    "name": "ভর ঘাটতির শক্তি",
+    "formula": "ΔE = Δmc²",
+    "variables": "ΔE = নির্গত শক্তি, Δm = ভর ঘাটতি, c = 3×10⁸ m/s",
+    "unit": "J",
+    "example": "Δm = 0.001 kg হলে ΔE = 0.001 × 9×10¹⁶ = 9×10¹³ J"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "আধুনিক পদার্থবিজ্ঞান",
+    "name": "তেজস্ক্রিয় ক্ষয় সূত্র",
+    "formula": "N = N₀e^(−λt)",
+    "variables": "N = অবশিষ্ট পরমাণু, N₀ = আদি পরমাণু, λ = ক্ষয় ধ্রুবক, t = সময়",
+    "unit": "— (সংখ্যা)",
+    "example": "λt = ln2 ≈ 0.693 হলে N = N₀ × ½; N₀ = 100 হলে N = 50"
+  },
+  {
+    "segment": "Physics",
+    "level": "11-12",
+    "chapter": "আধুনিক পদার্থবিজ্ঞান",
+    "name": "হাইজেনবার্গ অনিশ্চয়তা নীতি",
+    "formula": "Δx·Δp ≥ h / (4π)",
+    "variables": "Δx = অবস্থানের অনিশ্চয়তা, Δp = ভরবেগের অনিশ্চয়তা, h = প্ল্যাংকের ধ্রুবক",
+    "unit": "kg·m/s",
+    "example": "Δx = 1×10⁻¹⁰ m হলে Δp ≥ 5.27×10⁻³⁵ ÷ 1×10⁻¹⁰ = 5.27×10⁻²⁵ kg·m/s"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "9-10",
+    "chapter": "মোলের ধারণা",
+    "name": "মোল সংখ্যা",
+    "formula": "n = m / M",
+    "variables": "n = মোল সংখ্যা, m = ভর (g), M = মোলার ভর (g/mol)",
+    "unit": "mol",
+    "example": "18 g পানি (M = 18 g/mol) হলে n = 18 ÷ 18 = 1 mol"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "9-10",
+    "chapter": "মোলের ধারণা",
+    "name": "কণার সংখ্যা",
+    "formula": "N = n × Nₐ",
+    "variables": "N = কণার সংখ্যা, n = মোল সংখ্যা, Nₐ = অ্যাভোগাড্রো সংখ্যা (6.022×10²³ /mol)",
+    "unit": "— (সংখ্যা)",
+    "example": "n = 2 mol হলে N = 2 × 6.022×10²³ = 1.204×10²⁴ টি কণা"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "9-10",
+    "chapter": "মোলের ধারণা",
+    "name": "মোলার আয়তন (STP)",
+    "formula": "V = n × 22.4 L",
+    "variables": "V = গ্যাসের আয়তন, n = মোল সংখ্যা (0°C, 1 atm-এ)",
+    "unit": "L",
+    "example": "n = 0.5 mol হলে V = 0.5 × 22.4 = 11.2 L"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "9-10",
+    "chapter": "মোলের ধারণা",
+    "name": "মৌলের শতকরা সংযুক্তি",
+    "formula": "% = (মৌলের মোট ভর / যৌগের মোলার ভর) × 100",
+    "variables": "মৌলের মোট ভর = যৌগে ওই মৌলের সব পরমাণুর ভর",
+    "unit": "%",
+    "example": "পানিতে হাইড্রোজেন: (2 ÷ 18) × 100 ≈ 11.11%"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "9-10",
+    "chapter": "মোলের ধারণা",
+    "name": "আণবিক ভর",
+    "formula": "আণবিক ভর = সব পরমাণুর পারমাণবিক ভরের যোগফল",
+    "variables": "প্রতিটি মৌলের পারমাণবিক ভর × পরমাণুর সংখ্যা যোগ করতে হয়",
+    "unit": "g/mol",
+    "example": "CO₂: 12 + 2×16 = 12 + 32 = 44 g/mol"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "9-10",
+    "chapter": "ঘনমাত্রা",
+    "name": "মোলারিটি",
+    "formula": "M = n / V",
+    "variables": "M = মোলারিটি, n = দ্রাবের মোল, V = দ্রবণের আয়তন (L)",
+    "unit": "mol/L",
+    "example": "n = 0.5 mol, V = 0.25 L হলে M = 0.5 ÷ 0.25 = 2 mol/L"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "9-10",
+    "chapter": "ঘনমাত্রা",
+    "name": "ভর ঘনমাত্রা",
+    "formula": "ঘনমাত্রা = m / V",
+    "variables": "m = দ্রাবের ভর (g), V = দ্রবণের আয়তন (L)",
+    "unit": "g/L",
+    "example": "m = 10 g, V = 0.5 L হলে ঘনমাত্রা = 10 ÷ 0.5 = 20 g/L"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "9-10",
+    "chapter": "ঘনমাত্রা",
+    "name": "লঘুকরণ সূত্র",
+    "formula": "M₁V₁ = M₂V₂",
+    "variables": "M₁, V₁ = আদি ঘনমাত্রা ও আয়তন, M₂, V₂ = লঘুকরণের পরের মান",
+    "unit": "mol/L",
+    "example": "2 M দ্রবণের 50 mL-কে 200 mL করলে M₂ = 2 × 50 ÷ 200 = 0.5 M"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "9-10",
+    "chapter": "ঘনমাত্রা",
+    "name": "ppm ঘনমাত্রা",
+    "formula": "ppm ≈ দ্রাবের ভর (mg) / দ্রবণের আয়তন (L)",
+    "variables": "পানির ক্ষেত্রে 1 L ≈ 1 kg ধরা হয়",
+    "unit": "ppm",
+    "example": "1 L পানিতে 5 mg দ্রাব থাকলে ঘনমাত্রা = 5 ppm"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "9-10",
+    "chapter": "pH",
+    "name": "pH-এর সংজ্ঞা",
+    "formula": "pH = −log[H⁺]",
+    "variables": "pH = অম্লতার মাত্রা, [H⁺] = হাইড্রোজেন আয়নের ঘনমাত্রা (mol/L)",
+    "unit": "— (একক নেই)",
+    "example": "[H⁺] = 1×10⁻³ mol/L হলে pH = −log(10⁻³) = 3"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "9-10",
+    "chapter": "pH",
+    "name": "pOH-এর সংজ্ঞা",
+    "formula": "pOH = −log[OH⁻]",
+    "variables": "pOH = ক্ষারতার মাত্রা, [OH⁻] = হাইড্রক্সাইড আয়নের ঘনমাত্রা",
+    "unit": "— (একক নেই)",
+    "example": "[OH⁻] = 1×10⁻⁴ mol/L হলে pOH = 4, তাই pH = 14 − 4 = 10"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "9-10",
+    "chapter": "pH",
+    "name": "pH ও pOH-এর সম্পর্ক",
+    "formula": "pH + pOH = 14 (25°C-এ)",
+    "variables": "pH = অম্লতার মাত্রা, pOH = ক্ষারতার মাত্রা",
+    "unit": "— (একক নেই)",
+    "example": "pH = 5 হলে pOH = 14 − 5 = 9"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "9-10",
+    "chapter": "গ্যাসের সূত্র",
+    "name": "বয়েলের সূত্র",
+    "formula": "P₁V₁ = P₂V₂",
+    "variables": "P₁, P₂ = চাপ, V₁, V₂ = আয়তন (তাপমাত্রা স্থির)",
+    "unit": "atm",
+    "example": "1 atm চাপে 2 L গ্যাসকে 1 L-এ সংকুচিত করলে P₂ = 1 × 2 ÷ 1 = 2 atm"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "9-10",
+    "chapter": "গ্যাসের সূত্র",
+    "name": "চার্লসের সূত্র",
+    "formula": "V₁/T₁ = V₂/T₂",
+    "variables": "V₁, V₂ = আয়তন, T₁, T₂ = কেলভিন তাপমাত্রা (চাপ স্থির)",
+    "unit": "L",
+    "example": "V₁ = 300 mL, T₁ = 300 K, T₂ = 600 K হলে V₂ = 300 × 600 ÷ 300 = 600 mL"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "9-10",
+    "chapter": "গ্যাসের সূত্র",
+    "name": "অ্যাভোগাড্রোর সূত্র",
+    "formula": "V ∝ n (P, T স্থির)",
+    "variables": "V = গ্যাসের আয়তন, n = মোল সংখ্যা",
+    "unit": "L",
+    "example": "STP-তে 1 mol গ্যাস 22.4 L, তাই 2 mol গ্যাস = 44.8 L"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "9-10",
+    "chapter": "গ্যাসের সূত্র",
+    "name": "সম্মিলিত গ্যাস সূত্র",
+    "formula": "P₁V₁/T₁ = P₂V₂/T₂",
+    "variables": "P = চাপ, V = আয়তন, T = কেলভিন তাপমাত্রা",
+    "unit": "L",
+    "example": "P₁ = 1 atm, V₁ = 1 L, T₁ = 273 K; P₂ = 2 atm, T₂ = 546 K হলে V₂ = (1×1×546) ÷ (273×2) = 1 L"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "9-10",
+    "chapter": "রাসায়নিক সাম্য",
+    "name": "সাম্য ধ্রুবক (সরল বিক্রিয়া)",
+    "formula": "Kc = [B] / [A]",
+    "variables": "Kc = সাম্য ধ্রুবক, [A], [B] = সাম্যে A ও B-এর ঘনমাত্রা (A ⇌ B বিক্রিয়ায়)",
+    "unit": "— (একক নেই)",
+    "example": "[B] = 0.8, [A] = 0.4 mol/L হলে Kc = 0.8 ÷ 0.4 = 2"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "9-10",
+    "chapter": "তড়িৎ রসায়ন",
+    "name": "তড়িৎ আধান",
+    "formula": "Q = It",
+    "variables": "Q = আধান, I = তড়িৎপ্রবাহ, t = সময়",
+    "unit": "C",
+    "example": "I = 2 A, t = 965 s হলে Q = 2 × 965 = 1930 C"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "9-10",
+    "chapter": "তড়িৎ রসায়ন",
+    "name": "ফ্যারাডের প্রথম সূত্র",
+    "formula": "m = (Q/F) × (M/z)",
+    "variables": "m = জমা ধাতুর ভর, Q = আধান, F = 96500 C/mol, M = মোলার ভর, z = আয়নের চার্জ",
+    "unit": "g",
+    "example": "Cu²⁺ (M = 63.5, z = 2), Q = 96500 C হলে m = 1 × (63.5 ÷ 2) = 31.75 g"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "9-10",
+    "chapter": "তড়িৎ রসায়ন",
+    "name": "কোষ বিভব",
+    "formula": "E°কোষ = E°ক্যাথোড − E°অ্যানোড",
+    "variables": "E° = প্রমাণ তড়িৎদ্বার বিভব",
+    "unit": "V",
+    "example": "ড্যানিয়েল কোষ: 0.34 − (−0.76) = 1.10 V"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "মোলের ধারণা",
+    "name": "মোল ভগ্নাংশ",
+    "formula": "xₐ = nₐ / (nₐ + nᵦ)",
+    "variables": "xₐ = A-এর মোল ভগ্নাংশ, nₐ, nᵦ = A ও B-এর মোল সংখ্যা",
+    "unit": "— (একক নেই)",
+    "example": "nₐ = 1, nᵦ = 3 হলে xₐ = 1 ÷ 4 = 0.25"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "মোলের ধারণা",
+    "name": "সমতুল্য ভর",
+    "formula": "সমতুল্য ভর = M / z",
+    "variables": "M = মোলার ভর, z = যোজনী বা স্থানান্তরিত ইলেকট্রন সংখ্যা",
+    "unit": "g/equiv",
+    "example": "CaCO₃: M = 100 g/mol, z = 2 হলে সমতুল্য ভর = 100 ÷ 2 = 50 g/equiv"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "মোলের ধারণা",
+    "name": "মোল অনুপাত (স্টয়কিওমেট্রি)",
+    "formula": "বিক্রিয়ক ও উৎপাদের মোল অনুপাত = সমীকরণের সহগের অনুপাত",
+    "variables": "সমতাকৃত সমীকরণের সহগই মোল অনুপাত নির্দেশ করে",
+    "unit": "mol",
+    "example": "2H₂ + O₂ → 2H₂O: 2 mol H₂ ও 1 mol O₂ থেকে 2 mol H₂O তৈরি হয়"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "ঘনমাত্রা",
+    "name": "মোলালিটি",
+    "formula": "m = n / দ্রাবকের ভর (kg)",
+    "variables": "m = মোলালিটি, n = দ্রাবের মোল",
+    "unit": "mol/kg",
+    "example": "n = 0.5 mol, দ্রাবক 0.5 kg হলে m = 0.5 ÷ 0.5 = 1 mol/kg"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "ঘনমাত্রা",
+    "name": "নরমালিটি",
+    "formula": "N = M × z",
+    "variables": "N = নরমালিটি, M = মোলারিটি, z = যোজনী/ক্ষারকত্ব",
+    "unit": "equiv/L",
+    "example": "0.5 M H₂SO₄ (z = 2) হলে N = 0.5 × 2 = 1 N"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "ঘনমাত্রা",
+    "name": "ভর শতকরা (w/w)",
+    "formula": "% (w/w) = (দ্রাবের ভর / দ্রবণের ভর) × 100",
+    "variables": "দ্রবণের ভর = দ্রাব + দ্রাবকের ভর",
+    "unit": "%",
+    "example": "10 g লবণ + 90 g পানি হলে % = (10 ÷ 100) × 100 = 10%"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "ঘনমাত্রা",
+    "name": "টাইট্রেশন সমীকরণ (1:1 বিক্রিয়া)",
+    "formula": "MₐVₐ = MᵦVᵦ",
+    "variables": "Mₐ, Vₐ = অ্যাসিডের ঘনমাত্রা ও আয়তন, Mᵦ, Vᵦ = ক্ষারের",
+    "unit": "mol/L",
+    "example": "25 mL HCl প্রশমিত করতে 0.1 M NaOH-এর 25 mL লাগলে Mₐ = 0.1 × 25 ÷ 25 = 0.1 M"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "ঘনমাত্রা",
+    "name": "সম্পৃক্ত দ্রবণের শতকরা ঘনমাত্রা",
+    "formula": "% = (দ্রাব্যতা / (100 + দ্রাব্যতা)) × 100",
+    "variables": "দ্রাব্যতা = 100 g দ্রাবকে দ্রবীভূত সর্বোচ্চ দ্রাব (g)",
+    "unit": "%",
+    "example": "দ্রাব্যতা 36 g/100 g পানি হলে % = (36 ÷ 136) × 100 ≈ 26.5%"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "pH",
+    "name": "দুর্বল অ্যাসিডের [H⁺]",
+    "formula": "[H⁺] = √(Ka × C)",
+    "variables": "[H⁺] = হাইড্রোজেন আয়নের ঘনমাত্রা, Ka = অ্যাসিড বিয়োজন ধ্রুবক, C = অ্যাসিডের ঘনমাত্রা",
+    "unit": "mol/L",
+    "example": "অ্যাসিটিক অ্যাসিড Ka = 1.8×10⁻⁵, C = 0.1 M হলে [H⁺] = √(1.8×10⁻⁶) ≈ 1.34×10⁻³ M, pH ≈ 2.87"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "pH",
+    "name": "বাফার দ্রবণ (হেন্ডারসন সমীকরণ)",
+    "formula": "pH = pKa + log([A⁻]/[HA])",
+    "variables": "pKa = −log Ka, [A⁻] = লবণের ঘনমাত্রা, [HA] = অ্যাসিডের ঘনমাত্রা",
+    "unit": "— (একক নেই)",
+    "example": "[A⁻] = [HA] হলে log(1) = 0, তাই pH = pKa = 4.74 (অ্যাসিটিক অ্যাসিড)"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "pH",
+    "name": "পানির আয়নিক গুণফল",
+    "formula": "Kw = [H⁺][OH⁻] = 1×10⁻¹⁴ (25°C)",
+    "variables": "Kw = পানির আয়নিক গুণফল, [H⁺], [OH⁻] = আয়নের ঘনমাত্রা",
+    "unit": "mol²/L²",
+    "example": "[H⁺] = 1×10⁻⁵ হলে [OH⁻] = 1×10⁻¹⁴ ÷ 1×10⁻⁵ = 1×10⁻⁹ mol/L"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "pH",
+    "name": "অ্যাসিড বিয়োজন ধ্রুবক",
+    "formula": "Ka = [H⁺][A⁻] / [HA]",
+    "variables": "Ka = বিয়োজন ধ্রুবক, [HA] = অবিয়োজিত অ্যাসিডের ঘনমাত্রা",
+    "unit": "mol/L",
+    "example": "[H⁺] = [A⁻] = 1×10⁻³, [HA] = 0.1 হলে Ka = 1×10⁻⁶ ÷ 0.1 = 1×10⁻⁵"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "গ্যাসের সূত্র",
+    "name": "আদর্শ গ্যাস সমীকরণ",
+    "formula": "PV = nRT",
+    "variables": "P = চাপ (atm), V = আয়তন (L), n = মোল, R = 0.0821 L·atm/mol·K, T = তাপমাত্রা (K)",
+    "unit": "L·atm",
+    "example": "n = 1 mol, T = 273 K, P = 1 atm হলে V = 0.0821 × 273 ≈ 22.4 L"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "গ্যাসের সূত্র",
+    "name": "ডাল্টনের আংশিক চাপ সূত্র",
+    "formula": "Pমোট = Pₐ + Pᵦ + …",
+    "variables": "Pমোট = মোট চাপ, Pₐ, Pᵦ = প্রতিটি গ্যাসের আংশিক চাপ",
+    "unit": "atm",
+    "example": "Pₐ = 0.3 atm, Pᵦ = 0.7 atm হলে Pমোট = 0.3 + 0.7 = 1.0 atm"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "গ্যাসের সূত্র",
+    "name": "গ্রাহামের ব্যাপন সূত্র",
+    "formula": "r₁/r₂ = √(M₂/M₁)",
+    "variables": "r₁, r₂ = ব্যাপনের হার, M₁, M₂ = মোলার ভর",
+    "unit": "— (অনুপাত)",
+    "example": "H₂ (M = 2) ও O₂ (M = 32): r(H₂)/r(O₂) = √(32 ÷ 2) = √16 = 4 গুণ"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "গ্যাসের সূত্র",
+    "name": "গ্যাসের মোলার গতিশক্তি",
+    "formula": "Eₖ = (3/2)RT",
+    "variables": "Eₖ = প্রতি মোল গ্যাসের গড় গতিশক্তি, R = 8.314 J/mol·K, T = তাপমাত্রা",
+    "unit": "J/mol",
+    "example": "T = 300 K হলে Eₖ = 1.5 × 8.314 × 300 = 3741 J/mol"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "রাসায়নিক সাম্য",
+    "name": "সাম্য ধ্রুবক Kc",
+    "formula": "Kc = [C]ᶜ[D]ᵈ / ([A]ᵃ[B]ᵇ)",
+    "variables": "Kc = সাম্য ধ্রুবক, [ ] = সাম্যে ঘনমাত্রা, a, b, c, d = সমীকরণের সহগ",
+    "unit": "— (বিক্রিয়াভেদে একক)",
+    "example": "A + B ⇌ C: [C] = 0.6, [A] = 0.2, [B] = 0.3 হলে Kc = 0.6 ÷ 0.06 = 10"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "রাসায়নিক সাম্য",
+    "name": "Kp ও Kc-এর সম্পর্ক",
+    "formula": "Kp = Kc(RT)^Δn",
+    "variables": "Kp = চাপভিত্তিক সাম্য ধ্রুবক, Δn = গ্যাসীয় উৎপাদ − বিক্রিয়কের মোল পার্থক্য",
+    "unit": "—",
+    "example": "Δn = 0 হলে Kp = Kc; Kc = 5 হলে Kp = 5"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "রাসায়নিক সাম্য",
+    "name": "মুক্ত শক্তি ও সাম্য ধ্রুবক",
+    "formula": "ΔG° = −RT lnK",
+    "variables": "ΔG° = প্রমাণ মুক্ত শক্তি পরিবর্তন, R = 8.314 J/mol·K, T = তাপমাত্রা, K = সাম্য ধ্রুবক",
+    "unit": "J/mol",
+    "example": "K = 10, T = 298 K হলে ΔG° = −8.314 × 298 × 2.303 ≈ −5706 J/mol ≈ −5.71 kJ/mol"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "রাসায়নিক সাম্য",
+    "name": "বিক্রিয়া ভাগফল Q",
+    "formula": "Q < K হলে বিক্রিয়া সম্মুখ দিকে, Q > K হলে পশ্চাৎ দিকে",
+    "variables": "Q = যেকোনো মুহূর্তে ঘনমাত্রা অনুপাত, K = সাম্য ধ্রুবক",
+    "unit": "—",
+    "example": "Q = 2, K = 10 হলে Q < K, তাই বিক্রিয়া উৎপাদের দিকে এগোবে"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "তড়িৎ রসায়ন",
+    "name": "নার্নস্ট সমীকরণ",
+    "formula": "E = E° − (0.0591/n) logQ (25°C)",
+    "variables": "E = কোষ বিভব, E° = প্রমাণ বিভব, n = ইলেকট্রন সংখ্যা, Q = বিক্রিয়া ভাগফল",
+    "unit": "V",
+    "example": "E° = 0.80 V, n = 1, Q = 10 হলে E = 0.80 − 0.0591 ≈ 0.74 V"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "তড়িৎ রসায়ন",
+    "name": "মুক্ত শক্তি ও কোষ বিভব",
+    "formula": "ΔG° = −nFE°",
+    "variables": "ΔG° = মুক্ত শক্তি পরিবর্তন, n = ইলেকট্রন সংখ্যা, F = 96500 C/mol, E° = প্রমাণ কোষ বিভব",
+    "unit": "J/mol",
+    "example": "n = 2, E° = 1.10 V হলে ΔG° = −2 × 96500 × 1.10 = −212300 J/mol = −212.3 kJ/mol"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "তড়িৎ রসায়ন",
+    "name": "ফ্যারাডের দ্বিতীয় সূত্র",
+    "formula": "m₁/m₂ = E₁/E₂",
+    "variables": "m₁, m₂ = জমা ধাতুর ভর, E₁, E₂ = সমতুল্য ভর (একই আধানে)",
+    "unit": "g",
+    "example": "একই আধানে Cu জমে 3.175 g হলে Ag (সমতুল্য ভর 107.9 বনাম 31.75) জমবে 3.175 × (107.9 ÷ 31.75) ≈ 10.79 g"
+  },
+  {
+    "segment": "Chemistry",
+    "level": "11-12",
+    "chapter": "তড়িৎ রসায়ন",
+    "name": "পরিবাহিতা",
+    "formula": "κ = G × কোষ ধ্রুবক",
+    "variables": "κ = পরিবাহিতা, G = পরিবাহিত্ব (1/R), কোষ ধ্রুবক = l/A",
+    "unit": "S/cm",
+    "example": "R = 100 Ω হলে G = 0.01 S; কোষ ধ্রুবক 1 cm⁻¹ হলে κ = 0.01 × 1 = 0.01 S/cm"
+  }
+]
